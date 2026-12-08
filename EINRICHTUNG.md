@@ -39,13 +39,15 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 - [ ] Website-Code als Repo `dma-website` nach GitHub (playbooks/web.md)
 - [ ] Metricool: falsches TikTok-Konto ("siprego") an der Marke DMA Augsburg trennen
 - [ ] Sperr-Regel für Probestunden (playbooks/kursplan.md)
-- [ ] Betriebsurlaub 27.12. bis 05.01.: Augsburg war am 08.12. für den 28.12. noch buchbar
 - [ ] Foundation-Preis: SimplyBook und Notion widersprechen sich
 - [ ] Tagesbudget und Zielkosten je Probestunde (playbooks/ads.md)
-- [ ] Bestandsaufnahme je Agent (erster Lauf des Managers)
+- [ ] Bestandsaufnahme newsletter (wartet auf Brevo-Zugang) und kommunikation (wartet auf Kanal)
+- [ ] Betriebsurlaub: offene Tage in SimplyBook sperren (wartet auf Damians Antwort, Liste im Postfach)
+- [ ] Meta Ads: seit 01.12. läuft keine Werbung (wartet auf Damians Antwort)
 
 ## Erledigt
 
 - [x] 08.12.2026 Repo angelegt (Damian), Grundgerüst gepusht
 - [x] 08.12.2026 Umgebung, Sitzung "DMA Manager" und geplante Aufgabe angelegt
 - [x] 08.12.2026 Fakten aus Notion, SimplyBook, Metricool, Meta, Framer und den öffentlichen Seiten gelesen und in die Playbooks eingetragen
+- [x] 08.12.2026 Erster Lauf des Managers: Selbsttest der Connectoren, Bestandsaufnahme kursplan, social, ads, web (Berichte in manager/postfach.md)
