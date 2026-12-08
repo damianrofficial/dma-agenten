@@ -18,19 +18,19 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 | Sitzung "DMA Manager" | session_0147tbo4Hdc33yb9r1hXa8kj | angelegt 08.12.2026, erster Lauf gestartet |
 | Geplante Aufgabe "DMA Manager" | trig_017jp7k7AYyPUotccpEqGL4A | CRON_TZ=Europe/Berlin 47 7 * * 1-6, feuert in die Sitzung, erster Lauf Mi 09.12.2026 07:47 |
 
-## Connectoren (Stand 08.12.2026 in der Einrichtungs-Sitzung)
+## Connectoren (Selbsttest der Manager-Sitzung, 08.12.2026 20:30)
 
 | Connector | Stand | Für |
 | --- | --- | --- |
-| Notion | verbunden | alle (Faktenquelle), kommunikation (Briefkasten) |
-| SimplyBook MCP | verbunden (am 08.12. neu angemeldet) | kursplan |
-| Metricool | verbunden, Marke 8674590 sichtbar | social |
-| Meta MCP | verbunden, Konto 301180716 lesbar | ads |
-| Brevo | Anmeldung abgelaufen, gehört zu Siprego | newsletter: erst Konto-Frage klären |
-| Framer | verbunden, Projekt "DMA Redesign" sichtbar | web |
-| Gmail, Google Drive, Canva | verbunden | bei Bedarf |
-
-In der Manager-Sitzung im ersten Lauf erneut prüfen (Schritt 1 in manager/ablauf.md).
+| Notion | ok, DMA Wiki lesbar | alle (Faktenquelle), kommunikation (Briefkasten) |
+| SimplyBook MCP | ok, Konto "DMA Dance Studios" (Login dmadancecenter) | kursplan |
+| Metricool | ok, Marke 8674590 sichtbar (Instagram dmadancestudios, Facebook 262952680387443, TikTok weiterhin falsch "siprego") | social |
+| Meta MCP | ok, Konto 301180716 ACTIVE und abfragbar | ads |
+| Brevo | fehlt: Connector verlangt neue Anmeldung und gehört zu Siprego | newsletter: erst Konto-Frage klären, keine Bestandsaufnahme möglich |
+| Framer | ok, Projekt "DMA Redesign" Sn82WIRBuRKHCU0IlHmd sichtbar | web |
+| Gmail | ok (privates Konto von Damian, nur bei Bedarf) | bei Bedarf |
+| Google Drive | ok | bei Bedarf, social (Rohmaterial, sobald Ordner genannt) |
+| Canva | Tools vorhanden, nicht getestet | bei Bedarf |
 
 ## Offen
 
