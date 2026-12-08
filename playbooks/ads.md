@@ -24,15 +24,120 @@ Angelegt 08.12.2026. Der Ads-Agent ergänzt, der Manager trägt Damians Entschei
 
 Summe 7.100,63 €. Im Konto liegen dazu rund 65 ältere, pausierte Kampagnen seit 2018 (darunter Neu-Ulm, Lauingen, Kaufering), ohne Ausgaben im Zeitraum. Die Kampagnennamen oben sind wörtlich aus dem Konto übernommen.
 
+## Bestandsaufnahme 08.12.2026 (letzte 90 Tage, nur gelesen)
+
+**Lieferung heute: nichts läuft.** Alle Anzeigengruppen hatten das Enddatum 30.11.2026. Letzte Abbuchung 01.12.2026. Die Kampagne RETARGETING steht zwar auf "aktiv", ihre Lieferung ist aber "completed" (beide Anzeigengruppen abgelaufen). Die Zeile "aktiv" in der Tabelle oben heißt also nicht, dass Geld ausgegeben wird.
+
+Nur 4 Kampagnen hatten in 90 Tagen Ausgaben, Summe 15.729,66 €:
+
+| Kampagne (ID) | Standort | Ziel | Tagesbudget | Laufzeit | Ausgaben | Reichweite | Frequenz | Link-Klicks | Seitenaufrufe (LPV) | Ergebnisse | Kosten je Ergebnis |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| New Season Deal 2026-09 (52525793572506) | Augsburg | OUTCOME_LEADS | 140 € | 14.09. bis 30.11. | 12.156,18 € | 139.030 | 6,71 | 9.257 | 628 | 95 Website-Leads | 127,96 € |
+| New Dance Season Deal 2026-11 - Landsberg (52537508894506) | Landsberg | OUTCOME_LEADS | 50 € | 06.11. bis 30.11. | 1.592,84 € | 34.250 | 3,40 | 2.720 | 146 | 12 Website-Leads | 132,74 € |
+| New Season Deal 2026 RETARGETING (52531368657106) | Augsburg (Name), Gebiet ganz DE | OUTCOME_LEADS | 30 € | 10.10. bis 30.11. | 1.543,90 € | 12.656 | 8,15 | 496 | 54 | 15 Website-Leads | 102,93 € |
+| ThruPlay Reels 2026-11 - Augsburg + Landsberg (52537509757106) | beide | OUTCOME_ENGAGEMENT | 30 € | 06.11. bis 30.11. | 436,74 € | 31.494 | 3,01 | 99 | fehlt | 68.825 ThruPlays | 0,01 € |
+
+Budget liegt auf Kampagnenebene (Tagesbudget, Gebotsstrategie "Highest volume"). Stand November zusammen 250 € je Tag (Lead-Kampagnen 220 €, ThruPlay 30 €).
+
+Je Standort (90 Tage): Augsburg 13.700,08 € (Cold plus Retargeting, 110 Leads, 124,55 € je Lead), Landsberg 1.592,84 € (12 Leads, 132,74 €), gemischt 436,74 € (ThruPlay). Alle Lead-Kampagnen zusammen: 15.292,92 €, 122 Leads, 125,35 € je Lead.
+
+### Anzeigengruppen
+
+| Anzeigengruppe (ID) | Kampagne | Optimierung | Zielgruppe | Ausgaben | Frequenz | Ergebnisse |
+| --- | --- | --- | --- | --- | --- | --- |
+| Augsburg Cold (52525793572706) | New Season Deal 2026-09 | OFFSITE_CONVERSIONS, Ereignis LEAD | Augsburg plus 25 km, 18 bis 65, Advantage-Zielgruppe an, ohne Interessen | 12.156,18 € | 6,71 | 95 |
+| Landsberg Cold (52537508895906) | Landsberg | OFFSITE_CONVERSIONS, Ereignis LEAD | Landsberg plus 25 km, Stadt Augsburg ausgeschlossen, 18 bis 65, Interessen Tanz/Hip-Hop, Eltern von 9 bis 17-Jährigen, Advantage an | 1.592,84 € | 3,40 | 12 |
+| Augsburg Retargeting (52531368657906) | RETARGETING | OFFSITE_CONVERSIONS, Ereignis LEAD | ganz DE, Video Views 50 % 90 T, IG- und FB-Interaktionen 90 T, LP-Besucher 60 T; ausgeschlossen: Schedule 180 T und Mitgliederliste | 1.272,39 € | 6,85 | 13 |
+| Online Vertrag (52534714481706) | RETARGETING | OFFSITE_CONVERSIONS, Ereignis LEAD | wie Augsburg Retargeting | 271,51 € | 3,92 | 2 |
+| Reels ThruPlay - Augsburg + Landsberg 25km (52537509757306) | ThruPlay | THRUPLAY | Augsburg und Landsberg je 25 km, 18 bis 65, Advantage an | 436,74 € | 3,01 | 68.825 |
+
+Zuordnung (Attribution) der Lead-Gruppen: 7 Tage Klick, 1 Tag View, 1 Tag Engaged View. ThruPlay: 7 Tage Klick, 1 Tag View.
+
+### Anzeigen mit Ausgaben (90 Tage)
+
+| Anzeige (ID) | Gruppe | Status | Ausgaben | Frequenz | Leads | Kosten je Lead |
+| --- | --- | --- | --- | --- | --- | --- |
+| Urban Foundation 2026-09 - Jonas (52526280650106) | Augsburg Cold | pausiert | 3.195,31 € | 3,89 | 29 | 110,18 € |
+| NDSD 2026-11 - Reel Dance The Night (52537517912706) | Augsburg Cold | an (Kampagne aus) | 2.584,53 € | 3,07 | 19 | 136,03 € |
+| New Season 2026-09 - Jonas (52525793572306) | Augsburg Cold | pausiert | 2.268,21 € | 3,69 | 28 | 81,01 € |
+| New Season 2026-09 - Lessisa (52528682776906) | Augsburg Cold | pausiert | 2.193,53 € | 3,02 | 12 | 182,79 € |
+| New Season 2026-09 - Jonas Kopie (52537506934306) | Augsburg Cold | an (Kampagne aus) | 1.068,49 € | 2,30 | 6 | 178,08 € |
+| NDSD 2026-11 - Reel Kiss Kiss (52537517912906) | Augsburg Cold | pausiert | 306,19 € | 2,17 | 1 | 306,19 € |
+| New Season Deal Static Ad 2026 (52534784196506) | Augsburg Cold | pausiert | 252,53 € | 2,31 | 0 | fehlt |
+| New Season 2026-09 - Jonas Kopie 2 (52537517913106) | Augsburg Cold | pausiert | 160,65 € | 1,99 | 0 | fehlt |
+| New Season 2026-09 - Jonas Kopie (52537506934506) | Augsburg Cold | pausiert | 126,74 € | 1,93 | 0 | fehlt |
+| LL 2026-11 - Reel Dance The Night (52537518535106) | Landsberg Cold | an (Kampagne aus) | 909,51 € | 2,47 | 6 | 151,59 € |
+| New Season 2026-09 - Jonas Kopie (52537508895506) | Landsberg Cold | an (Kampagne aus) | 466,40 € | 2,14 | 5 | 93,28 € |
+| LL 2026-11 - Reel Kiss Kiss (52537518534906) | Landsberg Cold | pausiert | 104,67 € | 1,69 | 1 | 104,67 € |
+| New Season 2026-09 - Jonas Kopie 2 (52537518535306) | Landsberg Cold | pausiert | 48,51 € | 1,94 | 0 | fehlt |
+| New Season 2026-09 - Jonas Kopie (52537508895706) | Landsberg Cold | pausiert | 33,55 € | 1,82 | 0 | fehlt |
+| New Season Deal Static Ad 2026 (52537508895306) | Landsberg Cold | pausiert | 30,20 € | 2,42 | 0 | fehlt |
+| News Season Static Ad 2026-10-10 (52531368657306) | Augsburg Retargeting | an (abgelaufen) | 1.272,39 € | 6,85 | 13 | 97,88 € |
+| News Season Static Ad 2026-10-26 (52534714481906) | Online Vertrag | an (abgelaufen) | 271,51 € | 3,92 | 2 | 135,76 € |
+| Neue Anzeige für Interaktionen Kopie (52537510230106) | ThruPlay | an (Kampagne aus) | 168,06 € | 9,20 | 27.632 ThruPlays | 0,01 € |
+| Neue Anzeige für Interaktionen (52537509757506) | ThruPlay | an (Kampagne aus) | 167,59 € | 5,29 | 27.575 ThruPlays | 0,01 € |
+| ThruPlay - Reel Heels Beautiful Liar (52537510229706) | ThruPlay | an (Kampagne aus) | 98,76 € | 1,27 | 13.309 ThruPlays | 0,01 € |
+| ThruPlay - Reel Dance The Night (52537510229906) | ThruPlay | an (Kampagne aus) | 2,33 € | 1,45 | 309 ThruPlays | 0,01 € |
+
+Achtung beim Wiedereinschalten: In den pausierten Kampagnen stehen Anzeigen und Anzeigengruppen noch auf "an". Wer nur die Kampagne aktiviert und das Enddatum verlängert, schaltet diese Anzeigen sofort mit. Alle Deal-Texte nennen "nur bis 30.11." und sind damit abgelaufen.
+
+### Letzte Änderungen im Konto (Aktivitätsprotokoll, zählt für die 7-Tage-Regel)
+
+- 30.11.2026 07:12: Kampagne New Season Deal 2026-09 pausiert (Ads Manager App).
+- 29.11.2026 09:58: Kampagne Landsberg pausiert (Ads Manager App).
+- 17.11.2026 20:06 bis 20:09: 9 Anzeigen in Augsburg Cold und Landsberg Cold pausiert, Kampagne ThruPlay pausiert (über den Meta-Connector, frühere Sitzung).
+- 06.11.2026: Landsberg und ThruPlay angelegt, neue Anzeigen in Augsburg, letzte wesentliche Bearbeitung aller Anzeigengruppen.
+- Seit 30.11. keine Änderung. Die 7-Tage-Sperre ist für alle Kampagnen abgelaufen.
+
 ## Ziele und Budget
 
-- Tagesbudget gesamt: fehlt (Frage an Damian).
+- Tagesbudget gesamt: fehlt (Frage an Damian). Letzter Stand im Konto: 250 € je Tag im November, seit 01.12. 0 €.
 - Zielkosten je Probestunde: fehlt (Frage an Damian).
 - Kennzahl des Geschäfts: Abschlussquote mindestens 50 %. Eine billige Probestunde, die nicht abschließt, ist nichts wert. Sobald Abschlüsse je Standort vorliegen, zusätzlich Kosten je Abschluss rechnen.
 
 ## Messung
 
-fehlt, kommt mit der Bestandsaufnahme (Pixel, Ereignisse, Zielseiten, Zielgruppen). Bekannt: Buchung über probestunde.dma.dance (SimplyBook), Online-Vertrag über checkout.moresports.io, PixelYourSite auf dma.dance.
+Bekannt: Buchung über probestunde.dma.dance (SimplyBook), Online-Vertrag über checkout.moresports.io, PixelYourSite auf dma.dance.
+
+Stand 08.12.2026 (gelesen über den Connector):
+
+- **Pixel (Dataset): "DMA Pixel", ID 553068528208679**, aktiv, feuert im Browser und über den Server, zuletzt 08.12.2026. Zweites Dataset "Shopify" 1213566848808737: zuletzt 2019 gefeuert, ohne Bedeutung.
+- **Alle Lead-Kampagnen optimieren auf das Standardereignis Lead** dieses Pixels (promoted_object custom_event_type LEAD). Ergebnisfeld in Meta: `actions:offsite_conversion.fb_pixel_lead` ("Website leads").
+- Lead feuert auf der URL `https://probestunde.dma.dance/` (Startseite). Was genau es auslöst (Formular abgeschickt, Buchung fertig, Klick), ist über den Connector nicht zu sehen: fehlt, Prüfung durch den Web-Agenten nötig.
+- Ereignisse des Pixels 11.11. bis 08.12.2026 (28 Tage): PageView rund 28.000, ViewContent rund 6.300, InitiateCheckout rund 1.050, **Lead 307**, Contact 14, **Schedule 2**, AddToCart 23 und Purchase 4 (beide erst ab 07.12.). Hosts: probestunde.dma.dance und dma.dance, wenige Treffer von dmadancecenter.simplybook.it und www.dma-dancecenter.de, am 02.12. 22 Treffer von "localhost" (Testbetrieb).
+- Lead ohne Werbung: 01.12. bis 08.12. rund 60 bis 70 Lead-Ereignisse bei 0 € Ausgaben. Meta schreibt den Anzeigen in 90 Tagen nur 122 Leads zu. Lead im Pixel ist also nicht gleich "Probestunde durch Werbung".
+- Schedule ("Probestunde gebucht") feuert fast nie (2 in 28 Tagen). Die Zielgruppe "DMA Schedule (Probestunde gebucht) 180T" ist deshalb fast leer und der Ausschluss von Buchern im Retargeting greift kaum (Lead ist in der LP-Zielgruppe zusätzlich ausgeschlossen).
+- Abschluss wird über eigene Conversions gemessen (Seitenaufruf der Danke-Seite), nicht über Purchase: "DMA Mitglied Augsburg" 743895218773043 (URL enthält danke-mitglied-augsburg, zuletzt 30.11.), "DMA Mitglied LL" 1539035840549334 (danke-mitglied-landsberg, zuletzt 06.11.), "DMA Mitglied Landsberg" 1343684853906042 (URL enthält nur danke-mitglied, zählt also beide Standorte, Name irreführend). Keine Kampagne optimiert darauf. Ob der Checkout auf checkout.moresports.io den Pixel trägt: fehlt.
+- Klicks gegen Seitenaufrufe: 12.473 Link-Klicks, aber nur 828 Landing-Page-Views in den Lead-Kampagnen (6,6 %). Entweder gehen die meisten Klicks nicht auf die Website (Profil, "Link in Bio" im Text) oder der Pixel lädt nach dem Klick meist nicht (Einwilligung, Ladezeit). Ursache fehlt.
+- Zielseiten je Anzeige: liefert der Connector nicht (link_url und object_story_spec kommen leer zurück): fehlt. UTM-Anhang der neueren Anzeigen: `utm_source=meta&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}`.
+- Seite und Profil der Anzeigen: Facebook-Seite 262952680387443, Instagram-Konto 17841402085789478.
+
+### Zielgruppen (Custom Audiences, nur Namen und IDs, keine Personendaten gelesen)
+
+| Zielgruppe | ID | Art | Verwendung |
+| --- | --- | --- | --- |
+| Video Views 50% - 90 Tage - Ads / Organic | 6921283772102 | Engagement | Retargeting, eingeschlossen |
+| DMA Augsburg - Instagram Interaktionen - 90 Tage | 6921284432902 | Engagement, 19.300 bis 22.800 | Retargeting, eingeschlossen |
+| DMA Augsburg - Facebook Interaktionen - 90 Tage | 6921286024902 | Engagement | Retargeting, eingeschlossen |
+| DMA LP Probestunde 60T - ohne Schedule 180T | 52530652755706 | Website | Retargeting, eingeschlossen |
+| DMA Schedule (Probestunde gebucht) 180T | 52530652955106 | Website | Retargeting, ausgeschlossen |
+| dma_mitglieder_meta.csv | 52530653307506 | Kundenliste | Retargeting, ausgeschlossen. Stand der Liste 07.10.2026, neuere Mitglieder fehlen |
+| DMA Website 30 Tage | 6921282912902 | Website | ungenutzt |
+| 4 Lookalikes DE 1 % vom 10.10.2026 | 52531371958106, 52531371957506, 52531371957306, 52531371957106 | Lookalike | ungenutzt |
+
+Dazu ältere Zielgruppen von 2018 bis 2024, ungenutzt. Die Retargeting-Zielgruppen heißen und sind "Augsburg": für Landsberg gibt es kein eigenes Retargeting.
+
+### Feldnamen im Connector (mit ads_get_field_context geprüft 08.12.2026)
+
+amount_spent (Alias spend), impressions, reach, frequency, link_click, clicks, landing_page_view, results, cost_per_result, lead, omni_purchase, cpm, ctr, status, effective_status, delivery, objective, daily_budget, lifetime_budget, start_time, stop_time (Kampagne), end_time (Anzeigengruppe), updated_time, optimization_goal, promoted_object, targeting, learning_stage_info, attribution_setting, creative_id. Filter auf Kampagne: `campaign.id` mit IN. Sortierung als ein Wort, zum Beispiel `amount_spent_descending`. ads_get_dataset_stats: Zeit als Unix-Sekunden, höchstens 28 Tage zurück.
+
+### Offene Punkte an den Anzeigentexten (vor jedem Neustart gegen Notion "Preise & Angebote" prüfen)
+
+- Alle Deal-Anzeigen: "nur bis 30.11." abgelaufen.
+- Anzeige News Season Static Ad 2026-10-26 (Online Vertrag): Text sagt "NUR NOCH BIS ZUM 31.10.26", Überschrift sagt "nur bis zum 30.11.2026". Lief so bis 30.11.
+- Wert des Foundation Kurses: ältere Texte "Wert 79€", neuere "Wert 69€".
+- Urban Foundation 2026-09 - Jonas: Streichpreis "49€ statt 79€, ohne Vertrag". Gegen Notion noch nicht geprüft.
+- ThruPlay-Texte nennen Kurszeiten (Mittwoch und Sonntag Heels, Donnerstag Choreo). Gegen Stundenplan noch nicht geprüft.
 
 ## Regeln für Maßnahmen
 

@@ -41,4 +41,10 @@ Format: `- TT.MM. HH:MM | Standort | Rolle | Stichwort | Einordnung | Status`
 
 ## Eingänge
 
-(noch keine)
+### 2026-12-08 20:45 | social | BESTANDSAUFNAHME | Status: OK
+Frage an Damian: (1) Wer postet was? A Ralph und Theke bleiben, Agent füllt Lücken (Wochenende) und baut Info-Grafiken (Empfehlung) B Agent plant alle Feed-Beiträge. (2) Wo liegt der Ordner mit Rohmaterial? (3) Kinder im Bild: liegt das Einverständnis der Eltern vor (Reel Kids Crew 11.11.)? (4) TikTok: DMA-Konto verbinden oder gesperrt lassen?
+Freigabe nötig: keine
+Erledigt: Marke 8674590 geprüft, Instagram 08.11. bis 07.12. ausgewertet, Playbook und Log ergänzt. Nichts angelegt.
+Zahlen: 23 Feed-Beiträge in 30 Tagen (21 Reels, 2 Karussells), 9 leere Tage, davon 8 am Wochenende. 213 Stories (7,1 pro Tag). Follower 8.558 auf 9.435 (plus 877). Reichweite der 21 Reels 342.278, davon 231.199 aus zwei Reggaeton-Reels, Median 3.023. Mischung 87 % Tanzvideos, 9 % Sonstiges, 4 % Werbung (Ziel 70/20/10). Facebook 6.575 Follower. Geplante Beiträge in Metricool bis 31.12.: keine.
+Bericht: 17 von 21 Reels gingen um 17:03 bis 17:13 online, Empfehlung für eigene Entwürfe 18 bis 20 Uhr. Auffällig: Reichweite je Tag fiel ab 30.11. (Instagram von rund 13.000 auf rund 4.000, Facebook von 12.000 bis 19.000 auf unter 600), zeitgleich mit pausierten Kampagnen, Ursache nicht bestätigt (an ads). K-Pop-Reel 01.12. trägt Reggaeton-Hashtags. Captions sagen "Female Foundation", strategie.md "Femme Foundation" (vor dem ersten Foundation-Post klären). Kein Werbekonto an der Marke.
+Bearbeitet vom Manager: ja (08.12.)

@@ -32,10 +32,39 @@ Offen (Frage an Damian). Laut Videoguidelines filmen Theke, Trainer und Leitung,
 - Bilder der Website: https://dma.dance (WordPress-Mediathek, öffentlich lesbar über die Bild-Adressen).
 - Freigegebene Dateien mit Kindern: keine vermerkt.
 
-## Ist-Stand 08.12.2026
+## Ist-Stand 08.12.2026 (Bestandsaufnahme, Quelle Metricool Marke 8674590, Zeitraum 08.11. bis 07.12.2026, 30 Tage)
 
-- Geplante Beiträge 08.12. bis 31.12.2026 in Metricool: keine.
-- Reichweite, Formate, beste Uhrzeiten: fehlt, kommt mit der Bestandsaufnahme.
+Marke geprüft (getBrandSettings 08.12.2026): Label "DMA Augsburg", ID 8674590, Zeitzone Europe/Berlin, Instagram dmadancestudios, Facebook 262952680387443, TikTok "siprego" (falsch, gesperrt). Kein Werbekonto an der Marke, deshalb liefert Metricool keine bezahlten Werte je Reel.
+
+Instagram, Ist gegen Ziel:
+
+| Kennzahl | Ist | Ziel | Stand |
+| --- | --- | --- | --- |
+| Feed-Beiträge gesamt | 23 (21 Reels, 2 Karussells) = 0,77 pro Tag | 30 = 1 pro Tag | 7 fehlen |
+| Tage mit mindestens 1 Beitrag | 21 von 30 | 30 von 30 | 9 Tage leer: 08.11., 14.11., 15.11., 21.11., 22.11., 28.11., 29.11., 02.12., 06.12. (8 davon Samstag oder Sonntag) |
+| Stories | 213 = 7,1 pro Tag, nur 2 Tage unter 2 (28.11. und 05.12. je 1) | 60 = 2 pro Tag | erfüllt |
+| Tanzvideos | 20 von 23 = 87 % | 70 % | darüber |
+| Sonstiges | 2 von 23 = 9 % (Meme-Reel 05.12., Karussell "5 Tricks" 03.12.) | 20 % | darunter |
+| Werbung | 1 von 23 = 4 % (Pop-up-Class 24.11.). Aber 17 der 20 Tanzvideos tragen den Aufruf "Kostenlose Probestunde sichern" | 10 % | reine Werbeposts darunter |
+
+- Follower: 8.558 (08.11.) auf 9.435 (07.12.), plus 877.
+- Aufrufe Konto gesamt: 1.219.354. Reichweite der 21 Reels zusammen 342.278, davon 231.199 aus zwei Reggaeton-Reels (16.11.: 129.519, 24.11.: 101.680). Median je Reel: 3.023.
+- Reichweite je Reel nach Stil: Reggaeton 129.519 und 101.680. Female 37.337, 19.733, 10.018, 3.381, 2.800, 2.525. Contemporary 5.928, 4.645, 3.023, 1.262. K-Pop 3.099, 1.941, 1.539. Commercial 2.627. Heels 1.408. Kids Crew 2.800. Meme 3.730. Battle-Ausschnitte 2.240 und 1.043.
+- Karussells: Pop-up-Class 2.723 Reichweite, "5 Tricks" 1.539.
+- Stories: Reichweite meist 650 bis 950 je Story.
+- Uhrzeiten: 17 der 21 Reels gingen zwischen 17:03 und 17:13 online, Montag bis Freitag. Ein Vergleich von Uhrzeiten aus eigenen Daten ist deshalb nicht möglich. getBestTimeToPostByNetwork liefert für jeden Wochentag dieselbe Kurve (Spitze 20 Uhr, dann 19 Uhr, dann 18 Uhr), also noch keinen kontoeigenen Wert, die Marke ist erst seit 08.12. verbunden. Bis eigene Daten da sind: Entwürfe auf 18:00 bis 20:00 legen, nicht auf 17:05, wo schon der tägliche Reel kommt.
+- Wer postet heute: Reels kommen werktags fast minutengenau um 17:05, also geplant, aber nicht über Metricool (Marke erst seit 08.12. verbunden). Vermutlich Ralph über ein anderes Werkzeug. Bestätigung fehlt (Frage an Damian).
+- Facebook: 6.575 Follower. Reels und Stories laufen von Instagram mit (18 Reels, 142 Stories im Zeitraum). Seitenaufrufe von Inhalten bis 28.11. bei 12.000 bis 19.000 pro Tag, ab 30.11. unter 600, meist unter 100. Der Einbruch fällt mit dem Pausieren der Kampagnen zusammen, Ursache nicht bestätigt (an ads weitergeben).
+- Geplante Beiträge in Metricool 08.12. bis 31.12.2026: keine (getScheduledPosts leer).
+
+Auffälligkeiten an veröffentlichten Beiträgen (nichts geändert, nur gemeldet):
+
+- Reel 01.12. (K-Pop): Hashtags lauten #reggaeton #reggaetonclass, im Text steht "Trainerin", Stil und Hashtags passen nicht zusammen.
+- Reel 11.11. zeigt eine Kids Crew. Ein Einverständnis der Eltern ist hier nicht vermerkt.
+- Captions nennen "Female Foundation", `manager/strategie.md` nennt "Femme Foundation". Name gegen DMA Kurssystem prüfen, bevor der Agent einen Foundation-Post baut.
+- Captions enthalten feste Kurszeiten. Vor jedem eigenen Entwurf gegen den Master Stundenplan prüfen, nicht aus alten Captions übernehmen.
+
+Metrik-IDs für die Auswertung (getAnalyticsDataByMetrics): Konto je Tag IGEV01 Follower, IGEV04 Feed-Posts, IGEV22 Reels, IGEV16 Stories, IGEV05 Aufrufe, IGEV06 Reichweite, IGEV43 und IGEV44 Follower plus und minus. Je Reel IGRE02 Zeit, IGRE03 Text, IGRE06 Link, IGRE11 Reichweite, IGRE23 Aufrufe, IGRE09 Interaktionen. Je Feed-Post IGPO02, IGPO03, IGPO07 Typ, IGPO14 Reichweite. Je Story IGST02, IGST07, IGST10. Facebook FBEV17 Follower, FBEV21 Reels, FBEV35 Stories, FBEV49 Aufrufe. Achtung: IGEV37 "Total Content" zählt hier Stories mit, nicht verwenden.
 
 ## Geplant und veröffentlicht
 
