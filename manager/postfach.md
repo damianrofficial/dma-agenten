@@ -8,9 +8,9 @@ Format: `- [offen|gestellt am TT.MM. HH:MM|beantwortet TT.MM.|abgelaufen] Agent 
 
 Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stellens, immer nur eine gleichzeitig):
 
-- [gestellt am 08.12. 21:10] kommunikation | Welcher Kanal für die Leitungen? | Frist 09.12. 12:00 | Antworten: A Telegram-Bot (Empfehlung: kostenlos, beide Richtungen, keine Prüfung durch Meta) B WhatsApp über die offizielle Cloud API (eigene Nummer, Prüfung durch Meta, wenige Cent je Nachricht außerhalb des 24-Stunden-Fensters) | Quelle: Einrichtung
+- [offen, zurückgestellt 08.12. auf Damians Wort, erst wieder stellen, wenn er es anspricht] kommunikation | Welcher Kanal für die Leitungen? | ohne Frist | Antworten: A Telegram-Bot (Empfehlung: kostenlos, beide Richtungen, keine Prüfung durch Meta) B WhatsApp über die offizielle Cloud API (eigene Nummer, Prüfung durch Meta, wenige Cent je Nachricht außerhalb des 24-Stunden-Fensters) | Quelle: Einrichtung | Nachtrag 08.12.: Damian fragte nach "über Claude direkt", Antwort des Managers: nur mit eigenen Zugängen und ohne Meldung aufs Handy, dritte Möglichkeit C Notion-Briefkasten
 - [offen] kursplan | Nach welcher Regel wird ein Tag oder eine Class für Probestunden gesperrt? | Frist: vor dem ersten Montagslauf | Antworten: A feste Obergrenze Probeschüler je Class (Zahl nennen) B nur Feiertage, Betriebsurlaub und Classes, die die Leitung als voll meldet | Quelle: Einrichtung
-- [offen] kursplan, newsletter, social | Betriebsurlaub 27.12. bis 05.01.: In SimplyBook offen sind Augsburg 27.12. bis 31.12. und 02.01. bis 05.01., Landsberg 02.01. bis 05.01. (0 Buchungen, Stand 08.12.). Diese Tage sperren, Info-Mail und Story vorbereiten? | Frist 14.12. 12:00 | Antworten: A ja, sperren und beides zur Freigabe vorlegen B nur sperren | Quelle: Eingang kursplan 08.12., Onboarding Studioleitung
+- [gestellt am 08.12. 20:42] kursplan, newsletter, social | Betriebsurlaub 27.12. bis 05.01.: In SimplyBook offen sind Augsburg 27.12. bis 31.12. und 02.01. bis 05.01., Landsberg 02.01. bis 05.01. (0 Buchungen, Stand 08.12.). Diese Tage sperren, Info-Mail und Story vorbereiten? | Frist 14.12. 12:00 | Antworten: A ja, sperren und beides zur Freigabe vorlegen B nur sperren | Quelle: Eingang kursplan 08.12., Onboarding Studioleitung
 - [offen] kursplan | Foundation-Preis: SimplyBook verlangt 49 € und schreibt "79 EUR, bis 31.10.2026 für 49 EUR", Notion sagt 69 € ab 01.12.2026. Was gilt? | Frist 14.12. 12:00 | Antworten: A 69 € (dann SimplyBook-Preis und Text anpassen lassen) B 49 € bleibt (dann Notion anpassen) | Quelle: playbooks/kursplan.md
 - [offen] newsletter | Hat DMA ein eigenes Brevo-Konto? Der Brevo-Connector hängt am Siprego-Konto. | Frist: vor dem ersten Newsletter-Lauf | Antworten: A ja, eigenes DMA-Konto (dann API-Schlüssel als Netzwerk-Geheimnis hinterlegen) B nein, noch anlegen | Quelle: Einrichtung
 - [offen] social | Wer postet künftig? Heute kommt werktags gegen 17:05 ein Reel und 7 Stories pro Tag, nicht über Metricool. | ohne Frist | Antworten: A Ralph und Theke bleiben, Agent füllt Lücken (Wochenende) und baut Info-Grafiken (Empfehlung) B Agent plant alle Feed-Beiträge in Metricool, Ralph liefert geschnittenes Material | Quelle: Eingang social 08.12., Videoguidelines
@@ -42,6 +42,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - 08.12.2026 | "ich kommuniziere ausschließlich mit ihm" | Der Manager ist die einzige Stimme gegenüber Damian.
 - 08.12.2026 | Auftrag Einrichtung | Agenten: Manager, kursplan, social, ads, newsletter, kommunikation, web. Leitungen sollen über einen eigenen Kanal außerhalb von Claude informiert werden und selbst Arbeiten in Auftrag geben können, möglichst kostenlos.
+- 08.12.2026 | "Ich überlege es mir noch. Erstmal überspringen" | Kanal-Frage für die Leitungen zurückgestellt. Bis dahin kein Kanal, nichts geht an die Leitungen.
 
 ## Aufträge der Leitungen
 
