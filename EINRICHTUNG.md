@@ -14,9 +14,9 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 
 | Was | ID | Stand |
 | --- | --- | --- |
-| Cloud-Umgebung | siehe unten | |
-| Sitzung "DMA Manager" | siehe unten | |
-| Geplante Aufgabe "DMA Manager" | siehe unten | |
+| Cloud-Umgebung "dma-agenten" (persönlich, Netz begrenzt auf dma.dance, www.dma.dance, probestunde.dma.dance, fonts.googleapis.com, fonts.gstatic.com, user-api.simplybook.it, dazu Paketquellen und MCP-Server) | env_012io7aq7qA5nq72MEXXbQ2p | angelegt 08.12.2026, kein Setup-Skript, keine Geheimnisse |
+| Sitzung "DMA Manager" | session_0147tbo4Hdc33yb9r1hXa8kj | angelegt 08.12.2026, erster Lauf gestartet |
+| Geplante Aufgabe "DMA Manager" | trig_017jp7k7AYyPUotccpEqGL4A | CRON_TZ=Europe/Berlin 47 7 * * 1-6, feuert in die Sitzung, erster Lauf Mi 09.12.2026 07:47 |
 
 ## Connectoren (Stand 08.12.2026 in der Einrichtungs-Sitzung)
 
@@ -47,4 +47,5 @@ In der Manager-Sitzung im ersten Lauf erneut prüfen (Schritt 1 in manager/ablau
 ## Erledigt
 
 - [x] 08.12.2026 Repo angelegt (Damian), Grundgerüst gepusht
+- [x] 08.12.2026 Umgebung, Sitzung "DMA Manager" und geplante Aufgabe angelegt
 - [x] 08.12.2026 Fakten aus Notion, SimplyBook, Metricool, Meta, Framer und den öffentlichen Seiten gelesen und in die Playbooks eingetragen
