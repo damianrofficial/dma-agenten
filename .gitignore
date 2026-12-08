@@ -1,0 +1,10 @@
+.env
+*.env
+NICHT-INS-REPO_*
+scratch/
+fonts/
+__pycache__/
+node_modules/
+*.mp4
+*.mov
+*.heic
