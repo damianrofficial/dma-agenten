@@ -35,8 +35,9 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - [erledigt 08.12.] SimplyBook-Connector neu verbinden.
 - [offen] Brevo-Connector: Status 08.12. Anmeldung abgelaufen. Für DMA erst nach der Brevo-Frage oben klären.
 - [offen] Metricool, Marke "DMA Augsburg": als TikTok-Konto hängt "siprego" dran. Trennen und das DMA-TikTok verbinden.
+- [offen] GitHub: Repo `dma-agenten` ist öffentlich (Stand 08.12.), in EINRICHTUNG.md steht "privat". Auf privat stellen (Settings, Change visibility).
 - [offen] Metricool, Marke "DMA Augsburg": Meta-Werbekonto 301180716 verbinden (optional, für Auswertungen in Metricool).
-- [offen] Website-Projekt vom Rechner Damian-PC-NZXT als privates GitHub-Repo `dma-website` hochladen (ohne Geheimnisse). Ohne das kann der Web-Agent keinen Code ändern.
+- [offen] Website-Projekt vom Rechner Damian-PC-NZXT in das private GitHub-Repo `dma-website` hochladen (ohne Geheimnisse). Stand 08.12.: Repo ist angelegt und an die Manager-Sitzung gehängt, aber noch leer. Ohne das kann der Web-Agent keinen Code ändern.
 
 ## Entscheidungen von Damian
 
