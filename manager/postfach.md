@@ -10,7 +10,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - [offen, zurückgestellt 08.12. auf Damians Wort, erst wieder stellen, wenn er es anspricht] kommunikation | Welcher Kanal für die Leitungen? | ohne Frist | Antworten: A Telegram-Bot (Empfehlung: kostenlos, beide Richtungen, keine Prüfung durch Meta) B WhatsApp über die offizielle Cloud API (eigene Nummer, Prüfung durch Meta, wenige Cent je Nachricht außerhalb des 24-Stunden-Fensters) | Quelle: Einrichtung | Nachtrag 08.12.: Damian fragte nach "über Claude direkt", Antwort des Managers: nur mit eigenen Zugängen und ohne Meldung aufs Handy, dritte Möglichkeit C Notion-Briefkasten
 - [offen] kursplan | Nach welcher Regel wird ein Tag oder eine Class für Probestunden gesperrt? | Frist: vor dem ersten Montagslauf | Antworten: A feste Obergrenze Probeschüler je Class (Zahl nennen) B nur Feiertage, Betriebsurlaub und Classes, die die Leitung als voll meldet | Quelle: Einrichtung
-- [gestellt am 08.12. 20:51] kursplan, newsletter, social | Schließzeit 24.12.2026 bis 10.01.2027 (Damian 08.12.): 22 noch buchbare Tage in SimplyBook sperren (Augsburg 13: 27.12. bis 31.12., 02.01. bis 05.01., 07.01. bis 10.01. Landsberg 9: 24.12., 02.01. bis 05.01., 07.01. bis 10.01., je 0 Buchungen), Info-Mail und Story vorbereiten? | Frist 14.12. 12:00 | Antworten: A ja, sperren und beides zur Freigabe vorlegen B nur sperren | Quelle: Eingang kursplan 08.12. (Nachprüfung)
+- [beantwortet 08.12.] kursplan, newsletter, social | Schließzeit 24.12.2026 bis 10.01.2027 (Damian 08.12.): 22 noch buchbare Tage in SimplyBook sperren (Augsburg 13: 27.12. bis 31.12., 02.01. bis 05.01., 07.01. bis 10.01. Landsberg 9: 24.12., 02.01. bis 05.01., 07.01. bis 10.01., je 0 Buchungen), Info-Mail und Story vorbereiten? | Frist 14.12. 12:00 | Antworten: A ja, sperren und beides zur Freigabe vorlegen B nur sperren | Quelle: Eingang kursplan 08.12. (Nachprüfung) | Antwort: "ja. alle 22 tage sperren." Umgesetzt 08.12., 22 von 22 bestätigt. Info-Mail und Story nicht beauftragt.
 - [offen] kursplan | Foundation-Preis: SimplyBook verlangt 49 € und schreibt "79 EUR, bis 31.10.2026 für 49 EUR", Notion sagt 69 € ab 01.12.2026. Was gilt? | Frist 14.12. 12:00 | Antworten: A 69 € (dann SimplyBook-Preis und Text anpassen lassen) B 49 € bleibt (dann Notion anpassen) | Quelle: playbooks/kursplan.md
 - [offen] newsletter | Hat DMA ein eigenes Brevo-Konto? Der Brevo-Connector hängt am Siprego-Konto. | Frist: vor dem ersten Newsletter-Lauf | Antworten: A ja, eigenes DMA-Konto (dann API-Schlüssel als Netzwerk-Geheimnis hinterlegen) B nein, noch anlegen | Quelle: Einrichtung
 - [offen] social | Wer postet künftig? Heute kommt werktags gegen 17:05 ein Reel und 7 Stories pro Tag, nicht über Metricool. | ohne Frist | Antworten: A Ralph und Theke bleiben, Agent füllt Lücken (Wochenende) und baut Info-Grafiken (Empfehlung) B Agent plant alle Feed-Beiträge in Metricool, Ralph liefert geschnittenes Material | Quelle: Eingang social 08.12., Videoguidelines
@@ -45,6 +45,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 08.12.2026 | Auftrag Einrichtung | Agenten: Manager, kursplan, social, ads, newsletter, kommunikation, web. Leitungen sollen über einen eigenen Kanal außerhalb von Claude informiert werden und selbst Arbeiten in Auftrag geben können, möglichst kostenlos.
 - 08.12.2026 | "Ich überlege es mir noch. Erstmal überspringen" | Kanal-Frage für die Leitungen zurückgestellt. Bis dahin kein Kanal, nichts geht an die Leitungen.
 - 08.12.2026 | "wir haben von 24.12 bis 10.01 geschlossen" | Schließzeit beider Standorte 24.12.2026 bis 10.01.2027. Notion (Onboarding Studioleitung) nennt 27.12. bis 05.01., das ist damit überholt. Noch keine Freigabe zum Sperren.
+- 08.12.2026 | "ja. alle 22 tage sperren. in zukunft nicht doppelt nachfragen." | 22 Sperren freigegeben und gesetzt. Regel (Auslegung des Managers): Nennt Damian eine Tatsache, aus der die Maßnahme eindeutig folgt (z. B. "wir haben von X bis Y geschlossen"), wird sie ohne zweite Bestätigungsfrage umgesetzt und danach gemeldet. Keine Änderung der Autonomie-Stufen.
 
 ## Aufträge der Leitungen
 
@@ -95,4 +96,12 @@ WARNUNG: Von den 36 Standort-Tagen der Schließzeit 24.12. bis 10.01. sind 22 in
 Frage an Damian: keine neue, offen ist die Freigabe der Sperrliste.
 Sperre nötig (nichts gesperrt): Augsburg (Anbieter 1) 27.12., 28.12., 29.12., 30.12., 31.12.2026, 02.01., 03.01., 04.01., 05.01., 07.01., 08.01., 09.01., 10.01.2027. Landsberg (Anbieter 4) 24.12.2026, 02.01., 03.01., 04.01., 05.01., 07.01., 08.01., 09.01., 10.01.2027. Schon gesperrt: Augsburg 24.12., 25.12., 26.12., 01.01., 06.01. Landsberg 25.12. bis 01.01., 06.01.
 Bericht: Vor dem Sperren die Buchungszahl noch einmal lesen. Sondertage einzelner Classes im Zeitraum nicht geprüft. Notion nennt weiter 27.12. bis 05.01.
+Bearbeitet vom Manager: ja (08.12.)
+
+### 2026-12-08 22:05 | kursplan | SPERREN | Status: OK
+Frage an Damian: keine
+Erledigt: 22 freigegebene Sperren gesetzt und einzeln zurückgelesen. Augsburg 13 von 13, Landsberg 9 von 9. Angelegt wie die Feiertags-Sperren (geschlossener Sondertag je Anbieter). Wochenpläne, Services, Preise unverändert, nichts gelöscht.
+Zahlen: Buchungen 24.12.2026 bis 10.01.2027: Augsburg 0, Landsberg 0 (vor und nach dem Sperren). Beide Standorte sind an allen 18 Tagen geschlossen, erster buchbarer Tag Mo 11.01.2027.
+Bericht: Buchungsassistent nur über die SimplyBook-Schnittstelle geprüft, nicht auf der Seite selbst. Die Seite /stundenplan/ zeigt die Schließzeit nicht an (Sache von web). Notion nennt weiter 27.12. bis 05.01.
+Für die Leitungen (nicht gesendet, Kanal fehlt): Probestunden 24.12. bis 10.01. nicht buchbar, keine Buchung betroffen.
 Bearbeitet vom Manager: ja (08.12.)

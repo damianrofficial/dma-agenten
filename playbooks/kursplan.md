@@ -90,7 +90,7 @@ Der Online-Stundenplan (probestunde.dma.dance/stundenplan) wird per Skript gelad
 | Regel | Quelle | Stand |
 | --- | --- | --- |
 | Gesetzliche Feiertage in Bayern: geschlossen, beide Standorte sperren | Onboarding Studioleitung ("Feiertage geschlossen") | Stufe 1: Vorschlag, Sperre erst nach Damians Wort |
-| Schließzeit 24.12.2026 bis 10.01.2027: beide Standorte sperren | Damian 08.12.2026 ("wir haben von 24.12 bis 10.01 geschlossen"), Notion nennt noch 27.12. bis 05.01. | Stufe 1: Vorschlag |
+| Schließzeit 24.12.2026 bis 10.01.2027: beide Standorte sperren | Damian 08.12.2026 ("wir haben von 24.12 bis 10.01 geschlossen"), Notion nennt noch 27.12. bis 05.01. | Freigegeben und gesperrt am 08.12.2026, siehe "Gesetzte Sperren" |
 | Volle Classes sperren | Tools & Zugänge ("volle Kurse und Feiertage sperren") | Obergrenze fehlt, Frage an Damian offen |
 | Kein Probeschüler in Performer-Classes ohne Erfahrung, Crew nie | DMA Kurssystem | regelt der Assistent, nichts zu sperren |
 
@@ -177,8 +177,26 @@ Hinweise:
 
 ## Gesetzte Sperren
 
-(noch keine durch den Agenten)
+### 08.12.2026: Schließzeit 24.12.2026 bis 10.01.2027 (22 Sperren)
+
+Freigabe Damian, 08.12.2026, wörtlich: "ja. alle 22 tage sperren." Grund: "wir haben von 24.12 bis 10.01 geschlossen".
+
+Gesetzt mit update_schedule je Anbieter (ganzer Standort), je Datum `is_day_off` true, 00:00 bis 00:00, keine Pausen. Angelegt wie die vorhandenen Feiertags-Sperren (25.12., 26.12.).
+
+| Standort | Gesperrte Tage | Gesetzt | Zurückgelesen (is_day_off 1, is_special_day 1) |
+| --- | --- | --- | --- |
+| Augsburg (provider_id 1) | 27.12., 28.12., 29.12., 30.12., 31.12.2026, 02.01., 03.01., 04.01., 05.01., 07.01., 08.01., 09.01., 10.01.2027 | 13 von 13 | 13 von 13 |
+| Landsberg (provider_id 4) | 24.12.2026, 02.01., 03.01., 04.01., 05.01., 07.01., 08.01., 09.01., 10.01.2027 | 9 von 9 | 9 von 9 |
+
+- Buchungen im Zeitraum 24.12. bis 10.01. (nicht storniert), gelesen vor und nach dem Sperren: Augsburg 0, Landsberg 0. Keine Buchung auf einem Sperrtag.
+- Zusammen mit den schon vorhandenen Sperren (Augsburg 24.12., 25.12., 26.12., 01.01., 06.01., Landsberg 25.12. bis 31.12., 01.01., 06.01.) sind damit an beiden Standorten alle 18 Tage vom 24.12. bis 10.01. gesperrt.
+- Wochenplan unverändert (beide Anbieter Mo bis So 09:00 bis 23:30). Mo 11.01.2027 ist an beiden Standorten offen.
+- Stichprobe get_first_available_time: 177 Female Beginner Augsburg ab 27.12. liefert Di 12.01.2027 19:00. 167 Urban Dance Beginner Landsberg ab 02.01. liefert Fr 15.01.2027 17:00 (Di 12.01. ist für 167 wegen der Foundation gesperrt). Kein freier Termin in der Schließzeit.
+- Aufheben einer Sperre: delete_special_day mit provider_id und Datum, nur auf Damians Wort.
+- Offen: Ansicht im Buchungsassistenten auf der Seite selbst ist noch nicht nachgesehen (nur über die Schnittstelle geprüft). Die Seite /stundenplan/ zeigt Sperrtage nicht an.
 
 ## Notizen von Damian
+
+- (über Manager, 08.12.) "in zukunft nicht doppelt nachfragen": Nennt Damian eine Tatsache, aus der die Sperre eindeutig folgt (z. B. Schließzeit von X bis Y), wird ohne zweite Bestätigungsfrage gesperrt und danach gemeldet.
 
 (noch keine)

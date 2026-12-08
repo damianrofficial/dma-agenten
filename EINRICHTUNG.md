@@ -42,7 +42,6 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 - [ ] Foundation-Preis: SimplyBook und Notion widersprechen sich
 - [ ] Tagesbudget und Zielkosten je Probestunde (playbooks/ads.md)
 - [ ] Bestandsaufnahme newsletter (wartet auf Brevo-Zugang) und kommunikation (wartet auf Kanal)
-- [ ] Schließzeit 24.12. bis 10.01.: 22 offene Tage in SimplyBook sperren (wartet auf Damians Antwort, Liste im Postfach)
 - [ ] Meta Ads: seit 01.12. läuft keine Werbung (wartet auf Damians Antwort)
 
 ## Erledigt
@@ -51,3 +50,4 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 - [x] 08.12.2026 Umgebung, Sitzung "DMA Manager" und geplante Aufgabe angelegt
 - [x] 08.12.2026 Fakten aus Notion, SimplyBook, Metricool, Meta, Framer und den öffentlichen Seiten gelesen und in die Playbooks eingetragen
 - [x] 08.12.2026 Erster Lauf des Managers: Selbsttest der Connectoren, Bestandsaufnahme kursplan, social, ads, web (Berichte in manager/postfach.md)
+- [x] 08.12.2026 Schließzeit 24.12. bis 10.01.: alle Tage an beiden Standorten in SimplyBook gesperrt (Damian: "ja. alle 22 tage sperren.")

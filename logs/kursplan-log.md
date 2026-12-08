@@ -29,3 +29,17 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Landsberg: 9 Tage gesperrt (25.12. bis 31.12., 01.01., 06.01.), 9 Tage offen (24.12., 02.01. bis 05.01., 07.01. bis 10.01.).
 - Buchungen im Zeitraum: Augsburg 0, Landsberg 0. Gegenprobe 07.12. bis 13.12. Augsburg 44.
 - Sperrliste mit 22 Sperren im Playbook, Abschnitt "Schließzeit 24.12.2026 bis 10.01.2027". Nichts gesperrt, nichts in SimplyBook geändert, keine Personendaten abgerufen.
+
+### 2026-12-08 | SPERREN (Schließzeit 24.12.2026 bis 10.01.2027) | Stufe 1 mit Freigabe | Status: OK
+
+- Freigabe Damian, 08.12.2026, wörtlich: "ja. alle 22 tage sperren." Liste vom Manager: Augsburg 13 Tage, Landsberg 9 Tage, je ganzer Standort.
+- Konto geprüft (dmadancecenter, DMA Dance Studios).
+- Buchungen im Zeitraum vor dem Sperren (get_bookings mit page 999, nur total): Augsburg 0, Landsberg 0.
+- Gesetzt mit update_schedule (date, is_day_off true, 00:00 bis 00:00, keine Pausen): zuerst ein Tag zur Probe (Augsburg 27.12.), zurückgelesen, dann die übrigen 12 Tage Augsburg und 9 Tage Landsberg in je einem Aufruf.
+- Augsburg (1): gesetzt 13 von 13, zurückgelesen 13 von 13 (27.12. bis 31.12.2026, 02.01. bis 05.01., 07.01. bis 10.01.2027).
+- Landsberg (4): gesetzt 9 von 9, zurückgelesen 9 von 9 (24.12.2026, 02.01. bis 05.01., 07.01. bis 10.01.2027).
+- Gegenprobe: Wochenplan beider Anbieter unverändert (Mo bis So 09:00 bis 23:30), Mo 11.01.2027 an beiden Standorten offen.
+- Stichprobe get_first_available_time: 177 Augsburg ab 27.12. liefert Di 12.01.2027 19:00, 167 Landsberg ab 02.01. liefert Fr 15.01.2027 17:00.
+- Buchungen im Zeitraum nach dem Sperren: Augsburg 0, Landsberg 0. Keine Buchung auf einem Sperrtag.
+- Nichts gelöscht, keine Services, Preise oder Wochenpläne geändert, keine Personendaten abgerufen. Playbook ergänzt ("Gesetzte Sperren", Sperr-Regeln).
+- Offen: Buchungsassistent auf der Seite selbst nicht nachgesehen. Notion (Onboarding Studioleitung) nennt weiter 27.12. bis 05.01.
