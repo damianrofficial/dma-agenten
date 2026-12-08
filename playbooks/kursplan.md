@@ -11,9 +11,10 @@ Angelegt 08.12.2026. Der Kursplan-Agent ergänzt Ist-Stand und IDs, der Manager 
 - SimplyBook Login `dmadancecenter`, Firma "DMA Dance Studios", Zeitzone Europe/Berlin, Verwaltung: https://dmadancecenter.secure.simplybook.it
 - Anbieter = Standort: **1 DMA Augsburg** (Kapazität 99), **4 DMA Landsberg** (Kapazität 20). Anbieter 6 (Neu-Ulm) ist unsichtbar und stillgelegt.
 - Standorte: 1 DMA Augsburg, 2 DMA Landsberg. 3 Lauingen und 4 Neu-Ulm sind unsichtbar.
+- Am Standort 1 hängt neben Anbieter 1 auch eine Anbieter-ID 9, die in der Anbieterliste nicht vorkommt (gelesen 08.12.2026). Bedeutung fehlt, nicht anfassen.
 - Jede Class ist ein Service mit eigenem Wochenplan (get_schedule mit service_id). Beispiel 177 Female Beginner Augsburg: Di 19:00 bis 21:15 mit Pause 20:00 bis 20:15, Mi 17:00, Do 17:00, So 15:00. Das deckt sich mit dem Master Stundenplan.
 
-## Services (gelesen 08.12.2026, 45 Stück)
+## Services (gelesen 08.12.2026 in der Bestandsaufnahme: 47 Stück, 26 Augsburg, 21 Landsberg, alle aktiv und sichtbar)
 
 Augsburg (Anbieter 1):
 
@@ -46,13 +47,22 @@ Landsberg (Anbieter 4):
 | 170 | Reggaeton Beginner | 171 | Reggaeton Regular |
 | 159 | Kids Dance ab 6 J. | 184 | Kids Dance ab 6 J. Regular |
 | 160 | Kids Dance ab 9 J. | 185 | Kids Dance ab 9 J. Regular |
-| 161 | K-Pop Kids ab 9 J. | | |
+| 161 | K-Pop Kids ab 9 J. | 186 | Urban Foundation (69 €, neu, siehe Ist-Stand) |
+| 187 | Femme Foundation (69 €, neu, siehe Ist-Stand) | | |
 
-Crew und Kids Crew sind nicht online buchbar und haben keinen Service.
+Crew, Kids Crew und Teens Crew sind nicht online buchbar und haben keinen Service.
+
+## Wochenplan je Class in SimplyBook (get_schedule mit service_id, gelesen 08.12.2026)
+
+Augsburg: 139 Di 19:00, Fr 18:00. 153 Mi 19:00. 183 Mo 17:00. 140 Mo 18:00, Do 17:00, So 16:00. 141 Mo 19:00, Do 18:00, So 17:00. 152 Di 20:15, Do 20:15. 178 Fr 17:00, Sa 16:00. 142 Di 17:00, Fr 18:00, Sa 17:00. 143 Di 18:00, Fr 19:00. 176 Di 17:00. 144 Di 18:00, Fr 19:00. 145 Fr 20:15. 177 Di 19:00 und 20:15, Mi 17:00, Do 17:00, So 15:00. 146 Mi 18:00, Do 19:00, So 17:00. 147 Do 20:15. 179 So 16:00. 148 Mi 18:00, So 18:00. 149 Mi 19:00. 150 Do 18:00. 151 Do 19:00. 182 Mo 20:15, Mi 20:15. 158 So 15:00. 154 Mo, Mi, Fr 16:00. 155 Mo, Mi, Fr 17:00. 156 Mo 18:00. 157 Sa 15:00.
+
+Landsberg: 159 Di 16:00, Fr 15:00. 160 Di 17:00, Fr 16:00. 161 Mo 16:00. 162 Mo 17:00, So 16:00. 163 So 17:00. 164 Mo 18:00. 165 Mo 19:00. 166 Di 18:00. 167 Di 19:00, Fr 17:00, So 15:00. 168 Fr 18:00. 169 Di 20:15, Do 20:15. 170 Mi 17:00. 171 Mi 18:00. 172 Mi 19:00, Do 18:00, Fr 19:00. 173 Mi 20:15, Do 19:00. 174 Do 17:00. 175 Fr 20:15. 184 Do 15:00. 185 Do 16:00. 186 und 187: kein Wochentag, nur einzelne Daten als Sondertag (186 am Di 12.01. und 19.01.2027 um 19:00, 187 am Fr 15.01.2027 um 19:00 gesehen).
+
+Der Online-Stundenplan (probestunde.dma.dance/stundenplan) wird per Skript geladen. Die Daten stehen in der Datei /assets/footer-*.js der Seite (Liste mit location, day, time, name, level, simplybook_service_id, dazu ab, bis, ausfall). WebFetch liefert die Seite leer, die Skriptdatei mit curl laden.
 
 ## Zählweise
 
-- `get_bookings` mit filter `date_from`, `date_to`, `unit_group_id` (1 oder 4), `booking_type` "non_cancelled" und `onPage` 1. Die Zahl steht im Feld `total`. So kommt keine Personenliste in den Verlauf.
+- `get_bookings` mit filter `date_from`, `date_to`, `unit_group_id` (1 oder 4), `booking_type` "non_cancelled", `onPage` 1 und **`page` 999**. Die Zahl steht im Feld `total`, die Liste bleibt leer. Befund 08.12.2026: `onPage` 1 allein wird ignoriert, es kommen 10 volle Datensätze mit Personendaten zurück. Mit `page` 999 kommt nur die Zahl (geprüft: gleiche Summe 44).
 - Je Tag: date_from = date_to = der Tag. Das sind 7 Abfragen je Standort.
 - Foundation abziehen: dieselbe Abfrage mit `event_id` 139 und 153. Jede Foundation-Buchung legt 4 Termine an, die zählen als Kurs, nicht als Probestunde.
 - Eine Begleitung (+1) ist eine eigene Buchung und zählt mit.
@@ -65,7 +75,8 @@ Crew und Kids Crew sind nicht online buchbar und haben keinen Service.
 - Ganzer Standort an einem Datum: `update_schedule` mit `provider_id` 1 oder 4 und einem Eintrag `{date, is_day_off: true, start_time: "00:00", end_time: "00:00", breaks: []}`.
 - Eine Class an einem Datum: dasselbe mit `service_id`.
 - Aufheben: `delete_special_day` mit derselben ID und dem Datum.
-- Prüfen: `get_schedule` mit ID und Datum liefert is_day_off 1 und is_special_day 1.
+- Prüfen: `get_schedule` mit ID und Datum liefert is_day_off 1 und is_special_day 1. Ein offener Tag ohne Sondertag liefert is_day_off 0 und is_special_day 0. Die Abfrage gibt immer nur einen Tag zurück, eine Liste aller Sondertage gibt es nicht.
+- Es gibt auch Sondertage, die öffnen statt sperren (is_special_day 1, is_day_off 0 mit Uhrzeit). So sind die Foundation-Termine in Landsberg angelegt.
 - Nie ohne ID aufrufen (träfe die ganze Firma). Nie day_of_week benutzen (ändert den Dauerplan).
 
 ## Buchungsassistent (probestunde.dma.dance)
@@ -89,6 +100,40 @@ Crew und Kids Crew sind nicht online buchbar und haben keinen Service.
 - Stichprobe Mo 28.12. (Betriebsurlaub): Landsberg ist als Sondertag gesperrt. **Augsburg ist offen** (Regelzeit 09:00 bis 23:30, kein Sondertag). Die übrigen Tage vom 27.12. bis 05.01. und die Feiertage sind noch nicht geprüft.
 - **Abweichung Foundation-Preis:** In SimplyBook kosten Urban Foundation (139) und Femme Foundation (153) 49 €, der Text nennt "Einmalig 79 EUR, bis 31.10.2026 für 49 EUR". Notion (DMA Kurssystem, Stand 02.11.2026) nennt 49 € bis 30.11.2026 und ab 01.12.2026 regulär 69 €. Drei Angaben, die sich widersprechen. Frage an Damian, was gilt.
 - Text am Standort Augsburg: "deine ersten zwei Stunden sind kostenlos". DMA Kurssystem: "Die erste Stunde ... ist gratis". Tools & Zugänge nennt eine zweite Probestunde nach der ersten. Klären, welche Formulierung nach außen gilt.
+
+## Ist-Stand 08.12.2026 (Bestandsaufnahme, nur gelesen)
+
+Zahlen:
+- Woche Mo 07.12. bis So 13.12.: Augsburg 44 Buchungen, davon 11 Foundation-Termine (139: 1, 153: 10), also 33 Probestunden. Landsberg 14 Buchungen, alles Probestunden.
+- Folgewoche 14.12. bis 20.12.: Augsburg 7, Landsberg 3. 21.12. bis 26.12.: Augsburg 0.
+- Neu angelegte Buchungen 01.12. bis 08.12.: Augsburg 11, Landsberg 3.
+
+Sondertage (geprüft 24.12.2026 bis 06.01.2027 je Anbieter, andere Tage der 60 Tage nicht einzeln geprüft):
+
+| Datum | Augsburg (1) | Landsberg (4) |
+| --- | --- | --- |
+| Do 24.12. | gesperrt | **offen** |
+| Fr 25.12., Sa 26.12. (Feiertage) | gesperrt | gesperrt |
+| So 27.12. bis Do 31.12. (Betriebsurlaub) | **offen** | gesperrt |
+| Fr 01.01. (Feiertag) | gesperrt | gesperrt |
+| Sa 02.01. bis Di 05.01. (Betriebsurlaub) | **offen** | **offen** |
+| Mi 06.01. (Feiertag) | gesperrt | gesperrt |
+
+Buchungen auf den offenen Tagen: Augsburg 27.12. bis 05.01.: 0. Landsberg 24.12. bis 06.01.: 0. Der nächste Feiertag danach ist Karfreitag, 26.03.2027 (außerhalb der 60 Tage).
+
+Wochenplan:
+- Augsburg: alle 26 Services decken sich mit dem MASTER STUNDENPLAN (Notion, Stand 17.10.2026). Keine Abweichung in Tag oder Zeit.
+- Augsburg, Online-Stundenplan: Urban Foundation Di 19:00 trägt dort "bis 20.10.2026", Femme Foundation Di 19:00 "bis 17.11.2026". Seitdem zeigt der Online-Plan am Di 19:00 in Studio 2 nichts. SimplyBook (139) und Master führen Di 19:00 weiter.
+- Augsburg, Online-Stundenplan: Ausfall K-Pop Regular Di 01.12. und K-Pop Performer Di 08.12. eingetragen. In SimplyBook ist 143 am 08.12. nicht gesperrt (0 Buchungen).
+- Landsberg: 18 Services decken sich mit dem Online-Stundenplan. Eine Notion-Seite für Landsberg fehlt weiter.
+- **Landsberg 174 Teens Dance Regular:** SimplyBook Do 17:00 offen und sichtbar. Online-Stundenplan: geschlossen, "Do 17:00 ist seit 05.11.2026 Teens Crew (nur auf Einladung)". Künftige Buchungen: 0.
+- **Landsberg 186 und 187 (Foundation, neu):** je 69 €, sichtbar, kein Wochentag, Termine als einzelne Sondertage Di 19:00 ab 12.01.2027 (186) und Fr 19:00 ab 15.01.2027 (187). Dazu passend sind 167 (Urban Dance Beginner) am Di 12.01. und 172 (Female Beginner) am Fr 15.01. gesperrt, der Online-Plan nennt Ausfall Di 12.01. bis 02.02. und Fr 15.01. bis 05.02.2027. Notion (DMA Kurssystem, Stand 02.11.2026) sagt: "Landsberg: keine Foundation". Anders als in Augsburg fehlen die Einstellung "4 Termine je Buchung" (recurring_settings leer) und die Obergrenze (limit_booking 0, Augsburg 30). Der Folgetermin 19.01. ist einzeln buchbar. Im Online-Stundenplan stehen die beiden Kurse nicht. Buchungen bisher: 0.
+- Landsberg, Online-Stundenplan: Urban Dance Ü30 Di 20:15 wird dort ab 12.01.2027 als Regular geführt, Service 169 heißt weiter Beginner.
+
+Preise und Texte Foundation:
+- Augsburg 139 und 153: Preis 49 €, Text "Einmalig 79 EUR, bis 31.10.2026 für 49 EUR". Notion: 49 € statt 69 € bis 30.11.2026, ab 01.12.2026 regulär 69 €. Landsberg 186 und 187: 69 €, Text "Einmalig 69 EUR". Drei verschiedene Regelpreise (79, 69, 49), Frage an Damian offen.
+- Inhalte der Texte (Stile, 4 Wochen, ab 16 bei Femme) decken sich mit Notion.
+- Firmenbeschreibung in SimplyBook: "DIE HipHop & Breakdance Tanzschule in Augsburg!". Breakdance steht nicht im Kurssystem.
 
 ## Gesetzte Sperren
 
