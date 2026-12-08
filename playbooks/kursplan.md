@@ -90,7 +90,7 @@ Der Online-Stundenplan (probestunde.dma.dance/stundenplan) wird per Skript gelad
 | Regel | Quelle | Stand |
 | --- | --- | --- |
 | Gesetzliche Feiertage in Bayern: geschlossen, beide Standorte sperren | Onboarding Studioleitung ("Feiertage geschlossen") | Stufe 1: Vorschlag, Sperre erst nach Damians Wort |
-| Betriebsurlaub 27.12. bis 05.01.: beide Standorte sperren | Onboarding Studioleitung | Stufe 1: Vorschlag |
+| Schließzeit 24.12.2026 bis 10.01.2027: beide Standorte sperren | Damian 08.12.2026 ("wir haben von 24.12 bis 10.01 geschlossen"), Notion nennt noch 27.12. bis 05.01. | Stufe 1: Vorschlag |
 | Volle Classes sperren | Tools & Zugänge ("volle Kurse und Feiertage sperren") | Obergrenze fehlt, Frage an Damian offen |
 | Kein Probeschüler in Performer-Classes ohne Erfahrung, Crew nie | DMA Kurssystem | regelt der Assistent, nichts zu sperren |
 
@@ -134,6 +134,46 @@ Preise und Texte Foundation:
 - Augsburg 139 und 153: Preis 49 €, Text "Einmalig 79 EUR, bis 31.10.2026 für 49 EUR". Notion: 49 € statt 69 € bis 30.11.2026, ab 01.12.2026 regulär 69 €. Landsberg 186 und 187: 69 €, Text "Einmalig 69 EUR". Drei verschiedene Regelpreise (79, 69, 49), Frage an Damian offen.
 - Inhalte der Texte (Stile, 4 Wochen, ab 16 bei Femme) decken sich mit Notion.
 - Firmenbeschreibung in SimplyBook: "DIE HipHop & Breakdance Tanzschule in Augsburg!". Breakdance steht nicht im Kurssystem.
+
+## Schließzeit 24.12.2026 bis 10.01.2027 (Nachprüfung 08.12.2026, nur gelesen)
+
+Entscheidung Damian, 08.12.2026, wörtlich: "wir haben von 24.12 bis 10.01 geschlossen". Das ist länger als der Betriebsurlaub in Notion (Onboarding Studioleitung: 27.12. bis 05.01.). Freigabe zum Sperren: **noch keine**. Nichts gesperrt.
+
+Stand je Tag (get_schedule mit provider_id und Datum, alle 18 Tage je Standort einzeln gelesen):
+
+| Tag | Augsburg (1) | Landsberg (4) | Buchungen A / L |
+| --- | --- | --- | --- |
+| Do 24.12. | gesperrt | **offen** | 0 / 0 |
+| Fr 25.12. | gesperrt | gesperrt | 0 / 0 |
+| Sa 26.12. | gesperrt | gesperrt | 0 / 0 |
+| So 27.12. | **offen** | gesperrt | 0 / 0 |
+| Mo 28.12. | **offen** | gesperrt | 0 / 0 |
+| Di 29.12. | **offen** | gesperrt | 0 / 0 |
+| Mi 30.12. | **offen** | gesperrt | 0 / 0 |
+| Do 31.12. | **offen** | gesperrt | 0 / 0 |
+| Fr 01.01. | gesperrt | gesperrt | 0 / 0 |
+| Sa 02.01. | **offen** | **offen** | 0 / 0 |
+| So 03.01. | **offen** | **offen** | 0 / 0 |
+| Mo 04.01. | **offen** | **offen** | 0 / 0 |
+| Di 05.01. | **offen** | **offen** | 0 / 0 |
+| Mi 06.01. | gesperrt | gesperrt | 0 / 0 |
+| Do 07.01. | **offen** | **offen** | 0 / 0 |
+| Fr 08.01. | **offen** | **offen** | 0 / 0 |
+| Sa 09.01. | **offen** | **offen** | 0 / 0 |
+| So 10.01. | **offen** | **offen** | 0 / 0 |
+
+Buchungen: get_bookings über den ganzen Zeitraum 24.12. bis 10.01. je Standort liefert total 0 (nicht storniert), damit ist jeder einzelne Tag 0. Gegenprobe derselben Abfrage für 07.12. bis 13.12. Augsburg: 44, die Zählweise greift also.
+
+Sperrliste (wartet auf Damians Freigabe, 22 Sperren, je ganzer Standort, Buchungen auf allen Tagen 0):
+
+- Augsburg, provider_id 1, 13 Tage: 27.12., 28.12., 29.12., 30.12., 31.12.2026, 02.01., 03.01., 04.01., 05.01., 07.01., 08.01., 09.01., 10.01.2027.
+- Landsberg, provider_id 4, 9 Tage: 24.12.2026, 02.01., 03.01., 04.01., 05.01., 07.01., 08.01., 09.01., 10.01.2027.
+
+Hinweise:
+- Vor dem Sperren die Buchungszahl noch einmal lesen, bis dahin können neue Buchungen auf den offenen Tagen eingehen.
+- Nicht geprüft: Sondertage einzelner Services im Zeitraum (Öffnungen wie bei 186 und 187). Bekannte Foundation-Termine in Landsberg beginnen erst am 12.01.2027, also nach der Schließzeit.
+- Die vorhandenen Sperren sind unterschiedlich angelegt (Feiertage 00:00 bis 00:00, andere 09:00 bis 23:30 mit is_day_off 1). Beides zählt als gesperrt.
+- Notion (Onboarding Studioleitung) nennt weiter 27.12. bis 05.01. Anpassen ist Sache des Managers.
 
 ## Gesetzte Sperren
 

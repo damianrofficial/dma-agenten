@@ -42,7 +42,7 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 - [ ] Foundation-Preis: SimplyBook und Notion widersprechen sich
 - [ ] Tagesbudget und Zielkosten je Probestunde (playbooks/ads.md)
 - [ ] Bestandsaufnahme newsletter (wartet auf Brevo-Zugang) und kommunikation (wartet auf Kanal)
-- [ ] Betriebsurlaub: offene Tage in SimplyBook sperren (wartet auf Damians Antwort, Liste im Postfach)
+- [ ] Schließzeit 24.12. bis 10.01.: 22 offene Tage in SimplyBook sperren (wartet auf Damians Antwort, Liste im Postfach)
 - [ ] Meta Ads: seit 01.12. läuft keine Werbung (wartet auf Damians Antwort)
 
 ## Erledigt

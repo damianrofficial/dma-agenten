@@ -39,7 +39,7 @@ Die Gratis-Probestunde ist der Startpunkt, jeder zweite Probeschüler soll einen
 
 | Wann | Was | Vorlauf | Zuständig |
 | --- | --- | --- | --- |
-| 27.12. bis 05.01. | Betriebsurlaub (Onboarding Studioleitung). Buchungen sperren, Mitglieder und Probeschüler informieren, Story | 14 Tage | kursplan, newsletter, social, kommunikation |
+| 24.12. bis 10.01. | Schließzeit beider Standorte (Damian 08.12.2026, Notion nennt noch 27.12. bis 05.01.). Buchungen sperren, Mitglieder und Probeschüler informieren, Story | 14 Tage | kursplan, newsletter, social, kommunikation |
 | gesetzliche Feiertage Bayern | geschlossen (Onboarding Studioleitung). Sperren | 14 Tage | kursplan |
 | Januar | Urlaubssperre für Coaches im Januar, September und Oktober, das sind die starken Monate. Im Januar 2026 lief die Kampagne "New Years Deal 2026 - Sales". Ob und welches Angebot es im Januar 2027 gibt: Frage an Damian | bis Mitte Dezember | Manager, ads, social, newsletter |
 | bis zum 3. jedes Monats | Kennzahlen des Vormonats | | Manager |

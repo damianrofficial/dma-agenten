@@ -20,3 +20,12 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Foundation-Preis: Augsburg 49 € (Text 79 €, Frist 31.10.), Landsberg 69 €, Notion 69 € seit 01.12.
 - Zählweise korrigiert: onPage 1 liefert trotzdem 10 Datensätze mit Personendaten. Ab jetzt zusätzlich page 999, dann kommt nur total. Einmal sind dadurch 10 Datensätze in den Verlauf des Laufs geraten, nichts davon steht in Bericht, Log oder Playbook.
 - Playbook ergänzt (Services, Wochenplan, Zählweise, Ist-Stand). Nichts in SimplyBook geändert, nichts gesperrt.
+
+### 2026-12-08 | BESTANDSAUFNAHME (Nachprüfung Schließzeit) | Stufe 1 | Status: OK
+
+- Anlass: Damian, 08.12.2026: "wir haben von 24.12 bis 10.01 geschlossen". Länger als der Betriebsurlaub in Notion (27.12. bis 05.01.). Keine Freigabe zum Sperren.
+- Gelesen: Konto geprüft (dmadancecenter), get_schedule je Tag 24.12.2026 bis 10.01.2027 für Anbieter 1 und 4 (36 Abfragen), get_bookings je Standort über den Zeitraum mit page 999 (nur total).
+- Augsburg: 5 Tage gesperrt (24.12., 25.12., 26.12., 01.01., 06.01.), 13 Tage offen (27.12. bis 31.12., 02.01. bis 05.01., 07.01. bis 10.01.).
+- Landsberg: 9 Tage gesperrt (25.12. bis 31.12., 01.01., 06.01.), 9 Tage offen (24.12., 02.01. bis 05.01., 07.01. bis 10.01.).
+- Buchungen im Zeitraum: Augsburg 0, Landsberg 0. Gegenprobe 07.12. bis 13.12. Augsburg 44.
+- Sperrliste mit 22 Sperren im Playbook, Abschnitt "Schließzeit 24.12.2026 bis 10.01.2027". Nichts gesperrt, nichts in SimplyBook geändert, keine Personendaten abgerufen.

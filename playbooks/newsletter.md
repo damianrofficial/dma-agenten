@@ -33,7 +33,7 @@ Offen (Frage an Damian). Empfehlung: ein Newsletter im Monat plus Info-Mails bei
 
 ## Anstehende Anlässe
 
-- Betriebsurlaub 27.12. bis 05.01. (Onboarding Studioleitung): Info-Mail an Mitglieder, Versand spätestens eine Woche vorher. Auftrag kommt vom Manager nach Damians Antwort.
+- Schließzeit 24.12.2026 bis 10.01.2027 (Damian 08.12.2026, Notion nennt noch 27.12. bis 05.01.): Info-Mail an Mitglieder, Versand spätestens eine Woche vorher. Auftrag kommt vom Manager nach Damians Antwort.
 
 ## Design
 
