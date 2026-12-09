@@ -91,7 +91,7 @@ Achtung beim Wiedereinschalten: In den pausierten Kampagnen stehen Anzeigen und 
 
 ## Ziele und Budget
 
-- Tagesbudget gesamt: fehlt (Frage an Damian). Letzter Stand im Konto: 250 € je Tag im November, seit 01.12. 0 €.
+- Tagesbudget gesamt: fehlt (Frage an Damian). Letzter Stand im Konto: 250 € je Tag im November, seit 01.12. 0 €, ab 10.12.2026 30 € je Tag (nur Gutschein-Kampagne, bis 22.12.).
 - Zielkosten je Probestunde: fehlt (Frage an Damian).
 - Kennzahl des Geschäfts: Abschlussquote mindestens 50 %. Eine billige Probestunde, die nicht abschließt, ist nichts wert. Sobald Abschlüsse je Standort vorliegen, zusätzlich Kosten je Abschluss rechnen.
 
@@ -149,9 +149,27 @@ amount_spent (Alias spend), impressions, reach, frequency, link_click, clicks, l
 - Nichts löschen, nur pausieren.
 - Stufe 1: jede Maßnahme einzeln mit Damians Freigabe.
 
-## Gutschein-Anzeige (Entwurf vom 09.12.2026, nicht veröffentlicht)
+## Gutschein-Anzeige (Entwurf vom 09.12.2026, veröffentlicht am 09.12.2026 16:06)
 
-Auftrag Damian 09.12.2026: "Erstelle eine ad für unsere Gutscheine: https://dma.dance/gutscheine/". Stand: Entwurf im Werbeanzeigenmanager, nichts live, 0 € Ausgaben.
+**Stand 09.12.2026 16:10: LIVE (veröffentlicht), Auslieferung geplant ab 10.12.2026 06:00.** Freigabe Damian 09.12.2026, wörtlich: "Gerne mehr Budget. Und veröffentlichen".
+
+| Objekt | ID | Status live (zurückgelesen 09.12. 16:10) |
+| --- | --- | --- |
+| Kampagne | 52545430177106 | status ACTIVE, effective_status ACTIVE, Lieferung pending (has_ad_set_scheduled), Ziel OUTCOME_TRAFFIC, Highest volume |
+| Anzeigengruppe | 52545430206506 | status ACTIVE, Lieferung pending (scheduled), Start 10.12.2026 06:00, Ende 22.12.2026 23:59 |
+| Anzeige | 52545430286506 | status ACTIVE, effective_status PENDING_REVIEW (bei Meta in Prüfung, noch nicht genehmigt, Stand 16:12), Creative 4145171675618193 |
+
+- **Tagesbudget: alt 15 € (Vorschlag im Entwurf), neu 30 € je Tag** auf Kampagnenebene. Zahl 30 € vom Manager festgelegt (Damian sagte "mehr", ohne Zahl). Höchstens rund 390 € bis 22.12. (13 Tage).
+- **Enddatum 22.12.2026 23:59** (stop_time der Kampagne und end_time der Anzeigengruppe). Kein offenes Ende.
+- **Prüfdatum 14.12.2026:** Prüfstatus der Anzeige, Ausgaben, Seitenaufrufe (LPV), Kosten je Seitenaufruf, Frequenz, Purchase und AddToCart im Pixel, Bestellungen mit utm_source=meta in WooCommerce.
+- Nächste Änderung an dieser Kampagne frühestens 16.12.2026 (7-Tage-Regel ab 09.12.), nicht in der Lernphase.
+- Text, Link, Bild, Button, Zielgruppe beim Veröffentlichen unverändert gegenüber dem Entwurf (vorher und nachher zurückgelesen). KI-Kennzeichnung nicht gesetzt, wie im Entwurf.
+- Live zeigt Meta bei den Standort-Arten zusätzlich "frequently_in" (im Entwurf: home, recent) und bei den Platzierungen auch Audience Network (Advantage-Platzierungen). Vom Agenten nicht gesetzt, von Meta beim Veröffentlichen so ausgegeben.
+- **Achtung, fremder Entwurf im Konto:** An der Anzeigengruppe "Landsberg Cold" 52537508895906 (Kampagne 52537508894506, pausiert) liegt seit Mitte November 2026 eine unveröffentlichte Targeting-Änderung (Alter 18 bis 55 statt 18 bis 65) aus einer früheren Connector-Sitzung. Nicht veröffentlicht, nicht verworfen. Wer künftig etwas veröffentlicht, gibt bei ads_activate_entity immer `object_ids` mit genau den eigenen Objekten an, sonst kann diese Änderung mitgehen.
+
+### Entwurf (Stand vor dem Veröffentlichen)
+
+Auftrag Damian 09.12.2026: "Erstelle eine ad für unsere Gutscheine: https://dma.dance/gutscheine/". Stand damals: Entwurf im Werbeanzeigenmanager, nichts live, 0 € Ausgaben.
 
 | Objekt | ID | Stand |
 | --- | --- | --- |
@@ -180,6 +198,7 @@ Auftrag Damian 09.12.2026: "Erstelle eine ad für unsere Gutscheine: https://dma
 ## Änderungen
 
 - 09.12.2026: Entwurf Kampagne 52545430177106 mit Anzeigengruppe 52545430206506 und Anzeige 52545430286506 angelegt (nicht veröffentlicht), Creative 4145171675618193, 1 Bild hochgeladen. An bestehenden Kampagnen, Zielgruppen und am Pixel nichts geändert.
+- 09.12.2026 16:06: Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg": Tagesbudget im Entwurf von 15 € auf 30 € gesetzt, danach Kampagne, Anzeigengruppe 52545430206506 und Anzeige 52545430286506 veröffentlicht (ACTIVE). Laufzeit 10.12.2026 06:00 bis 22.12.2026 23:59. Freigabe Damian: "Gerne mehr Budget. Und veröffentlichen", Zahl 30 € vom Manager. Prüfdatum 14.12.2026. Nächste Änderung frühestens 16.12.2026. Alle anderen Kampagnen unverändert.
 
 ## Notizen von Damian
 

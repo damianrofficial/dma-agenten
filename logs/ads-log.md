@@ -28,3 +28,16 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - TEILWEISE, weil das eigene Motiv nicht hochgeladen werden konnte (rupload.facebook.com in der Cloud-Umgebung gesperrt). In der Anzeige steckt das Geschenkbox-Foto von der Gutschein-Seite. Motive und Vorschauen: freigaben/2026-12-09-gutschein-ad/.
 - Auffällig: Der Parameter `consent` für das Kauf-Ereignis des Plugins wird von der Gutschein-Seite nicht gesetzt (laut Klon). Kauf-Messung prüfen lassen (Web-Agent).
 - An Bestehendem nichts geändert, nichts aktiviert, nichts gelöscht.
+
+### 2026-12-09 16:10 | Ads-Agent | UMSETZEN (Gutschein-Anzeige: Budget und Veröffentlichen) | Status: OK
+
+- Freigabe Damian 09.12.2026: "Gerne mehr Budget. Und veröffentlichen". Zahl 30 € je Tag vom Manager festgelegt.
+- Vorher gelesen (Entwurf): Kampagne 52545430177106, Anzeigengruppe 52545430206506, Anzeige 52545430286506, Creative 4145171675618193. Unverändert gegenüber dem Anlegen: Text, Überschrift, Link https://dma.dance/gutscheine/, Bild, Button SHOP_NOW, Zielgruppe Augsburg und Landsberg je 25 km, 18 bis 65, Laufzeit 10.12.2026 06:00 bis 22.12.2026 23:59, Budget 15 €.
+- Geändert: Tagesbudget der Kampagne im Entwurf 15 € auf 30 €. Sonst nichts.
+- Veröffentlicht 16:06 über ads_activate_entity mit object_ids genau dieser drei Objekte.
+- Zurückgelesen live: Kampagne ACTIVE, 30 € je Tag, Start 10.12.2026 06:00, Ende 22.12.2026 23:59, Lieferung pending (geplant). Anzeigengruppe ACTIVE, geplant, Ende 22.12.2026 23:59. Anzeige ACTIVE, effective_status zuerst IN_PROCESS, um 16:12 PENDING_REVIEW (bei Meta in Prüfung, noch nicht genehmigt).
+- Gegenprobe: Liste aller Kampagnen, Anzeigengruppen und Anzeigen mit laufendem Status vor und nach dem Veröffentlichen verglichen. Neu sind nur die drei Gutschein-Objekte, alle anderen mit gleichem Status und gleicher updated_time. Aktivitätsprotokoll 09.12.: nur Einträge zu den drei Gutschein-Objekten.
+- Auffällig: Im Konto liegt ein älterer, unveröffentlichter Entwurf an der Anzeigengruppe Landsberg Cold 52537508895906 (Targeting, Alter 18 bis 55), Stand Mitte November. Nicht mitveröffentlicht, nicht verworfen, liegt weiter als Entwurf.
+- Auffällig: Live nennt Meta bei den Standort-Arten zusätzlich "frequently_in" und liefert auch im Audience Network (Advantage-Platzierungen).
+- Regelhinweis: plus 100 % statt höchstens plus 20 %. Ausgeführt, weil die 15 € nie live waren (Startbudget eines Entwurfs, kein Schritt an einer laufenden Kampagne) und der Manager die Zahl ausdrücklich vorgab. An den Manager gemeldet.
+- Prüfdatum 14.12.2026. Nächste Änderung an der Kampagne frühestens 16.12.2026.
