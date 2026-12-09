@@ -65,7 +65,7 @@ Damit der Agent veröffentlichen kann, fehlt: SSH-Zugang für die Cloud oder ein
 | Deal-Video "Kurz erklärt" | `dma-buchung/src/index.html` Zeile 103 bis 122 (Abschnitt `#erklaert`, Video Zeile 111, Titel Zeile 113 und 119). Datei `public/video/dma-deal-lessisa.mp4`. Im Repo liegt schon ein zweites Video `public/video/urban-foundation-explainer.mp4`, genutzt in `src/js/ui/format.js` Zeile 4 |
 | Zahl der Classes | fest im Text: `dma-buchung/src/index.html` Zeile 160 ("40+ Classes"), 178 ("40+ Kurse pro Woche"), 192 ("40+"), Zeile 145 (Preistext mit Kurszahl), `dma-theme/theme/front-page.php` Zeile 22 ("Über 40 Classes"). Gerechnet aus der JSON: `dma-theme/theme/inc/location-page.php` Zeile 28 und 41 über `dma_classes_at` in `inc/data.php` Zeile 57 (zählt Beginner, Regular, Performer: 46 Zeilen Augsburg, 28 Landsberg, Zeilen mit `ab` und `bis` können doppelt zählen) |
 | Einwilligung und Pixel, probestunde | `dma-buchung/src/js/tracking.js` (Schlüssel `dma_consent` Zeile 13, Pixel lädt nur mit Zustimmung Zeile 78 bis 98, Fenster Zeile 151 bis 170), Aufruf in `main.js` Zeile 331 und `stundenplan.js` Zeile 339, Stil `styles/main.css` ab Zeile 2248. Server-Kopie an Meta: `public/api/capi.php`. Herkunft ohne Cookies: `src/js/source.js`, `public/api/src.php`, Auswertung `public/api/report.php` |
-| Einwilligung und Tracking, dma.dance | nicht im Repo. Google und Meta kommen aus WordPress-Plugins (Site Kit, PixelYourSite), das Theme enthält kein Einwilligungsfenster. Einzige Stelle im Repo: `dma-theme/plugins/dma-gutscheine/inc/checkout.php` Zeile 226 bis 230 (Kauf-Ereignis, nur mit Zustimmung von der Produktseite) |
+| Einwilligung und Tracking, dma.dance | nicht im Repo. Google und Meta kommen aus WordPress-Plugins (Site Kit, PixelYourSite) und aus zwei fest eingetragenen Schnipseln im WordPress-Backend, das Theme enthält kein Einwilligungsfenster. Im Repo sendet nichts an Meta oder Google. Stand und Kaufweg der Gutscheine: Abschnitt "Gutschein-Tracking (Stand 09.12.2026)" |
 | Google Fonts | probestunde lädt sie von extern (`src/index.html` Zeile 18 bis 20, ebenso stundenplan und danke). Das Theme liefert Schriften selbst aus |
 | Impressum, Datenschutz | Links in `dma-buchung/src/index.html` Zeile 227 und 228, `theme/footer.php` Zeile 53 und 54. Inhalt liegt in WordPress (Elementor), nicht im Repo |
 
@@ -147,12 +147,27 @@ Nachtrag 09.12.2026 zu den offenen Punkten:
 | Datum | Zweig, Commit | Was | Stand |
 | --- | --- | --- | --- |
 | 09.12.2026 | `claude/schliesszeit-2026`, 16f401f | Schließzeit 24.12.2026 bis 10.01.2027: 14 fehlende Tage als "Betriebsferien" (beide Standorte) in `dma-buchung/data/dma_pathway_data.json` unter `feiertage.tage` ergänzt (jetzt 34 Einträge, Zeile 2199 bis 2342), `meta.stand` auf 2026-12-09 (Zeile 5). Bilder: `freigaben/2026-12-09-schliesszeit/` | gepusht, nicht gemergt, nicht live. Wartet auf Damians Wort, dann beide Deploys |
+| 09.12.2026 | `web/2026-12-09-gutschein-tracking`, 2c298ed | Gutschein-Tracking: ruhenden eigenen Purchase-Aufruf in `dma-theme/plugins/dma-gutscheine/inc/checkout.php` (alt Zeile 226 bis 231) entfernt, weil PixelYourSite Purchase schon sendet und ein zweiter Aufruf doppelt zählen würde. Kein neues Tracking, nichts Sichtbares | gepusht, nicht gemergt, nicht live. Eilt nicht, kann mit dem nächsten Theme-Deploy mit |
 
 ### So prüfe ich Sperrtage lokal (ohne Buchung)
 
 `npm run dev` ohne `.env.local`: Der Assistent zeigt dann die Termine aus der JSON ohne Abgleich mit SimplyBook (main.js Zeile 91 bis 94, nur im Dev-Modus), es geht keine Anfrage an SimplyBook oder Make. Uhr in Playwright stellen (`page.clock.setFixedTime`), Direktlink `/?loc=augsburg&age=adult&style=hiphop&level=beginner` öffnet die Terminwahl. Der Assistent schaut immer nur 14 Tage ab morgen voraus. Im gebauten Stand ohne Schlüssel zeigt er stattdessen "Buchungssystem nicht erreichbar".
 
 Live filtert der Assistent zusätzlich gegen die freien Zeiten in SimplyBook. Ist ein Tag dort gesperrt, erscheint er auch ohne Eintrag in der JSON nicht. Die JSON ist die zweite Sicherung.
+
+## Gutschein-Tracking (Stand 09.12.2026)
+
+Live geprüft mit Chromium auf https://dma.dance/gutscheine/ bis zur Kassenseite, ohne Daten, nichts abgesendet. Die Danke-Seite ist nur aus Code und Pixel-Zahlen hergeleitet.
+
+- Wer sendet: PixelYourSite Free 11.4.8 (WordPress-Plugin, nicht im Repo), WooCommerce-Anbindung an, Server-Kopie (Conversions API) an, jede Meldung mit eigener event_id (UUID), die Browser und Server teilen. Pixel 553068528208679.
+- Kaufweg: Seitenaufruf = PageView. Auswahl auf der Seite = nichts. Klick "Jetzt kaufen" = AddToCart (Wert des Gutscheins, EUR, Produkt-ID) und auf /kasse/ InitiateCheckout (Wert mit Geschenkbox, EUR). Danke-Seite = Purchase von PixelYourSite (am 07.12. kamen 4 an, 3 davon auch als Server-Kopie). Das Plugin dma-gutscheine sendet selbst nichts.
+- Derselbe Pixel hängt auch an probestunde.dma.dance. ViewContent, InitiateCheckout und Lead im Pixel kommen überwiegend von dort. Gutschein-Ereignisse erkennt man an der Adresse dma.dance/kasse/ oder am Inhalt "DMA Gutschein: ...".
+- Zusätzlich steht im WordPress-Backend ein fester Pixel-Schnipsel (init plus PageView ohne event_id) und ein fester Google-Schnipsel (G-Y8G5WBTQXF) neben Site Kit (GT-P3HWPBS, AW-1002252140). Jeder Seitenaufruf meldet deshalb zwei PageView im Browser.
+- Einwilligung: kein Fenster. Meta Pixel, Cookies (_fbp, pys_*) und Server-Kopie laufen ab dem ersten Aufruf. Google läuft im Consent Mode mit "denied" und wird nie auf "granted" gestellt. Das Plugin "WP Consent API" ist da, aber ohne Einwilligungs-Plugin dahinter (alles gilt als erlaubt).
+- UTM-Werte der Anzeige landen als verstecktes Feld an der Bestellung (`_dma_gs_utm_source` usw.), sind im Backend aber nirgends sichtbar.
+- Nicht prüfbar aus der Cloud: der PHP-Code von PixelYourSite (wordpress.org gesperrt), also ob Purchase bei jedem Status und nur einmal je Bestellung feuert. Prüfweg: Testbestellung, Events Manager.
+
+So prüfe ich das wieder: Chromium mit normalem Browser-Kennzeichen und `--disable-blink-features=AutomationControlled` starten (PixelYourSite überspringt sonst alles als Bot), `window.fbq.queue` und `window.dataLayer` je Schritt auslesen (die Tracking-Adressen selbst sind in der Cloud gesperrt, die Aufrufe bleiben in der Warteschlange lesbar). Die Adressen `/wp-json/pys/` UND `/wp-json/pys-facebook/` im Test sperren, sonst gehen die Server-Kopien des Testbesuchs wirklich an Meta. Der Sprung in die Kasse legt nur einen Warenkorb in der Sitzung an, keine Bestellung.
 
 ## Notizen von Damian
 

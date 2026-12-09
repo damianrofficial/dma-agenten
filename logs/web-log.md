@@ -39,3 +39,14 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Bilder: `freigaben/2026-12-09-schliesszeit/` (vorher.png, nachher.png, nachher-ab-11-01.png, vorher-desktop.png, nachher-desktop.png). Ohne Personen.
 - Auffällig: Kohorte UF-MO-2026-12-14 (geschlossen) hat Sitzungen am 28.12. und 04.01. /stundenplan/ und dma.dance zeigen die Schließzeit weiter nicht. Leerer Zustand nennt den Grund nicht.
 - In `dma-agenten` nicht committet.
+
+## 2026-12-09 | AENDERUNG (Gutschein-Tracking) | Stufe 1 | Status: OK
+
+- Auftrag: Messung für https://dma.dance/gutscheine/ prüfen und nur ergänzen, was fehlt.
+- Ist-Stand live (Chromium, Handy 390, bis zur Kassenseite, ohne Daten, nichts abgesendet): PageView auf der Seite (doppelt: fester Schnipsel plus PixelYourSite), bei der Auswahl nichts, nach "Jetzt kaufen" AddToCart (49, EUR) und InitiateCheckout (54 mit Box, EUR), alles von PixelYourSite mit event_id und Server-Kopie. Purchase laut Pixel-Zahlen ebenfalls von PixelYourSite (07.12.: 4, davon 3 auch vom Server). Kein Einwilligungsfenster. Zahlarten an der Kasse: Abholung, Kreditkarte, Pay by Bank.
+- Befund zum Code: Der eigene Purchase in `checkout.php` lief nie (consent wird nie gesetzt). Die Lücke zu schließen hätte jeden Kauf doppelt gezählt. Deshalb entfernt statt aktiviert.
+- Zweig `web/2026-12-09-gutschein-tracking` von main (7b0df06), Commit 2c298ed, gepusht. Eine Datei, 4 Zeilen dazu, 6 weg. `php -l` über alle PHP-Dateien im Theme: 0 Fehler. Kein Pull Request, kein Merge, kein Deploy. Keine Bilder, weil sich nichts Sichtbares ändert.
+- Nicht gebaut: ViewContent auf der Gutscheinseite, eigener Purchase erst bei Zahlung, Server-Kopie. Grund: ohne Einwilligungsfenster kein neues Tracking, und PixelYourSite lässt sich nur im WordPress-Backend einstellen.
+- Nebenwirkung des Tests: Im dritten Durchlauf gingen die Server-Kopien an `/wp-json/pys-facebook/v1/event` durch (meine Sperre griff nur für `/wp-json/pys/`). Möglich sind dadurch je 1 PageView, AddToCart, InitiateCheckout vom 09.12. gegen 16:11 Uhr im Pixel, ohne Personendaten. Im ersten und zweiten Durchlauf hat PixelYourSite den Besuch als Bot übersprungen. Drei Warenkörbe in Sitzungen angelegt, keine Bestellung.
+- Meta nur gelesen (Ereigniszahlen des Pixels 553068528208679). Arbeitskopie des Website-Repos steht wieder auf `claude/schliesszeit-2026`.
+- Playbook ergänzt (Abschnitt Gutschein-Tracking, Zeile in Änderungen). In `dma-agenten` nicht committet.
