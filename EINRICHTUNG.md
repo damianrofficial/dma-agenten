@@ -26,7 +26,7 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 | SimplyBook MCP | ok, Konto "DMA Dance Studios" (Login dmadancecenter) | kursplan |
 | Metricool | ok, Marke 8674590 sichtbar (Instagram dmadancestudios, Facebook 262952680387443, TikTok weiterhin falsch "siprego") | social |
 | Meta MCP | ok, Konto 301180716 ACTIVE und abfragbar | ads |
-| Brevo | fehlt: Connector verlangt neue Anmeldung und gehört zu Siprego | newsletter: erst Konto-Frage klären, keine Bestandsaufnahme möglich |
+| Brevo | Stand 09.12.: angemeldet, Konto "Siprego GbR", für DMA nicht nutzbar | newsletter: erst Konto-Frage klären, keine Bestandsaufnahme möglich |
 | Framer | ok, Projekt "DMA Redesign" Sn82WIRBuRKHCU0IlHmd sichtbar | web |
 | Gmail | ok (privates Konto von Damian, nur bei Bedarf) | bei Bedarf |
 | Google Drive | ok | bei Bedarf, social (Rohmaterial, sobald Ordner genannt) |
@@ -36,7 +36,6 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 
 - [ ] Kanal für die Leitungen entscheiden und einrichten (playbooks/kommunikation.md)
 - [ ] Brevo-Zugang für DMA (playbooks/newsletter.md, Abschnitt Zugang)
-- [ ] Website-Code als Repo `dma-website` nach GitHub (playbooks/web.md)
 - [ ] Metricool: falsches TikTok-Konto ("siprego") an der Marke DMA Augsburg trennen
 - [ ] Sperr-Regel für Probestunden (playbooks/kursplan.md)
 - [ ] Foundation-Preis: SimplyBook und Notion widersprechen sich
@@ -51,3 +50,4 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 - [x] 08.12.2026 Fakten aus Notion, SimplyBook, Metricool, Meta, Framer und den öffentlichen Seiten gelesen und in die Playbooks eingetragen
 - [x] 08.12.2026 Erster Lauf des Managers: Selbsttest der Connectoren, Bestandsaufnahme kursplan, social, ads, web (Berichte in manager/postfach.md)
 - [x] 08.12.2026 Schließzeit 24.12. bis 10.01.: alle Tage an beiden Standorten in SimplyBook gesperrt (Damian: "ja. alle 22 tage sperren.")
+- [x] 08.12.2026 Website-Code als privates Repo `dma-website` auf GitHub (Damian), an die Manager-Sitzung gehängt 09.12.

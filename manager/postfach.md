@@ -33,11 +33,11 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 ## Aufgaben für Damian (keine Fragen, nur er kann sie erledigen)
 
 - [erledigt 08.12.] SimplyBook-Connector neu verbinden.
-- [offen] Brevo-Connector: Status 08.12. Anmeldung abgelaufen. Für DMA erst nach der Brevo-Frage oben klären.
+- [offen] Brevo-Connector: Stand 09.12. wieder angemeldet, Firmenname im Konto ist "Siprego GbR". Das ist nicht DMA, der Newsletter-Agent fasst es nicht an. Für DMA weiter die Brevo-Frage oben klären.
 - [offen] Metricool, Marke "DMA Augsburg": als TikTok-Konto hängt "siprego" dran. Trennen und das DMA-TikTok verbinden.
-- [offen] GitHub: Repo `dma-agenten` ist öffentlich (Stand 08.12.), in EINRICHTUNG.md steht "privat". Auf privat stellen (Settings, Change visibility).
+- [offen] GitHub: Repo `dma-agenten` ist öffentlich (Stand 09.12. 07:50 weiterhin), in EINRICHTUNG.md steht "privat". Auf privat stellen (Settings, Change visibility).
 - [offen] Metricool, Marke "DMA Augsburg": Meta-Werbekonto 301180716 verbinden (optional, für Auswertungen in Metricool).
-- [offen] Website-Projekt vom Rechner Damian-PC-NZXT in das private GitHub-Repo `dma-website` hochladen (ohne Geheimnisse). Stand 08.12.: Repo ist angelegt und an die Manager-Sitzung gehängt, aber noch leer. Ohne das kann der Web-Agent keinen Code ändern.
+- [erledigt 08.12.] Website-Projekt nach GitHub: Repo `dma-website` (privat) hat seit 08.12. 21:07 Inhalt (Ordner dma-buchung und dma-theme), hängt an der Manager-Sitzung.
 
 ## Entscheidungen von Damian
 
@@ -105,3 +105,8 @@ Zahlen: Buchungen 24.12.2026 bis 10.01.2027: Augsburg 0, Landsberg 0 (vor und na
 Bericht: Buchungsassistent nur über die SimplyBook-Schnittstelle geprüft, nicht auf der Seite selbst. Die Seite /stundenplan/ zeigt die Schließzeit nicht an (Sache von web). Notion nennt weiter 27.12. bis 05.01.
 Für die Leitungen (nicht gesendet, Kanal fehlt): Probestunden 24.12. bis 10.01. nicht buchbar, keine Buchung betroffen.
 Bearbeitet vom Manager: ja (08.12.)
+
+### 2026-12-09 07:50 | Manager | Stichproben | Status: OK
+Zahlen: SimplyBook Buchungen (mit Foundation-Terminen, nicht storniert): heute Mi 09.12. Augsburg 25, Landsberg 1. Morgen Do 10.12. Augsburg 5, Landsberg 1. Schließzeit 24.12. bis 10.01.: 0 Buchungen. Metricool: 0 geplante Beiträge 09.12. bis 19.12. Meta: gestern keine Ausgaben im Konto 301180716 (Tagesbudget von Damian fehlt noch).
+Bericht: Brevo-Connector ist wieder angemeldet, Konto gehört "Siprego GbR", nichts angefasst. Repo dma-website hat Inhalt, Web-Agent holt die Bestandsaufnahme nach. dma-agenten ist weiter öffentlich.
+Bearbeitet vom Manager: ja (09.12.)
