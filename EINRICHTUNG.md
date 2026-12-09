@@ -38,7 +38,6 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 - [ ] Kanal für die Leitungen entscheiden und einrichten (playbooks/kommunikation.md)
 - [ ] Brevo-Zugang für DMA (playbooks/newsletter.md, Abschnitt Zugang)
 - [ ] Metricool: falsches TikTok-Konto ("siprego") an der Marke DMA Augsburg trennen
-- [ ] Sperr-Regel für Probestunden (playbooks/kursplan.md)
 - [ ] Foundation-Preis: SimplyBook und Notion widersprechen sich
 - [ ] Tagesbudget und Zielkosten je Probestunde (playbooks/ads.md)
 - [ ] Bestandsaufnahme newsletter (wartet auf Brevo-Zugang) und kommunikation (wartet auf Kanal)
@@ -52,3 +51,4 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 - [x] 08.12.2026 Erster Lauf des Managers: Selbsttest der Connectoren, Bestandsaufnahme kursplan, social, ads, web (Berichte in manager/postfach.md)
 - [x] 08.12.2026 Schließzeit 24.12. bis 10.01.: alle Tage an beiden Standorten in SimplyBook gesperrt (Damian: "ja. alle 22 tage sperren.")
 - [x] 08.12.2026 Website-Code als privates Repo `dma-website` auf GitHub (Damian), an die Manager-Sitzung gehängt 09.12.
+- [x] 09.12.2026 Sperr-Regel für Probestunden: Antwort B, keine Sperre wegen Auslastung (playbooks/kursplan.md)

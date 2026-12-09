@@ -197,6 +197,7 @@ Gesetzt mit update_schedule je Anbieter (ganzer Standort), je Datum `is_day_off`
 
 ## Notizen von Damian
 
+- (über Manager, 09.12.) Sperr-Regel, Antwort B: Keine Sperre wegen Auslastung, keine Obergrenze je Class. Gesperrt wird nur bei Feiertagen, Schließzeiten und Classes, die eine Leitung als voll meldet. Volle Classes im Modus WOCHE nur zählen und melden.
 - (über Manager, 09.12.) "Bei den Probestunden nur die erste Foundation Stunde mitrechnen. Die folgetermine nicht"
 - (über Manager, 08.12.) "in zukunft nicht doppelt nachfragen": Nennt Damian eine Tatsache, aus der die Sperre eindeutig folgt (z. B. Schließzeit von X bis Y), wird ohne zweite Bestätigungsfrage gesperrt und danach gemeldet.
 
