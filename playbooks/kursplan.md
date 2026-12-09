@@ -20,7 +20,7 @@ Augsburg (Anbieter 1):
 
 | ID | Class | ID | Class |
 | --- | --- | --- | --- |
-| 139 | Urban Foundation (69 € seit 09.12.2026, 4 Termine, höchstens 30, Steuersatz fehlt) | 153 | Femme Foundation (49 €, 4 Termine, höchstens 30) |
+| 139 | Urban Foundation (69 € seit 09.12.2026, 4 Termine, höchstens 30, Steuersatz fehlt) | 153 | Femme Foundation (69 € seit 09.12.2026, 4 Termine, höchstens 30, Steuersatz fehlt) |
 | 183 | Urban Dance Beginner | 140 | Urban Dance Regular |
 | 141 | Urban Dance Performer | 152 | Urban Dance Ü30 |
 | 178 | K-Pop Beginner | 142 | K-Pop Regular |
@@ -220,7 +220,7 @@ Gesetzt mit update_schedule je Anbieter (ganzer Standort), je Datum `is_day_off`
 
 ## Notizen von Damian
 
-- (über Manager, 09.12.) Foundation Kurs Augsburg kostet 69 € (Antwort "A"). Einmalige Ausnahme für update_service nur bei 139 und 153 (Antwort "B"), vom Manager ausgeführt. Stand 09.12.: 139 steht auf 69 EUR mit "Einmalig 69 EUR.", Steuersatz dabei verloren (vorher tax_id 1, "0% (Bildungseinrichtung)", jetzt leer). 153 unverändert auf 49 EUR. Befund: update_service löscht den Steuersatz und kann ihn nicht setzen, die 4 Termine je Buchung und die Obergrenze bleiben erhalten. Das Verbot von update_service für den Kursplan-Agenten gilt unverändert.
+- (über Manager, 09.12.) Foundation Kurs Augsburg kostet 69 € (Antwort "A"). Einmalige Ausnahme für update_service nur bei 139 und 153 (Antwort "B"), vom Manager ausgeführt. Stand 09.12. abends: 139 und 153 stehen auf 69 EUR mit "Einmalig 69 EUR.", bei beiden ging der Steuersatz verloren (vorher tax_id 1, "0% (Bildungseinrichtung)", jetzt leer), Damian setzt ihn von Hand zurück. Befund: update_service löscht den Steuersatz und kann ihn nicht setzen, die 4 Termine je Buchung und die Obergrenze bleiben erhalten. Das Verbot von update_service für den Kursplan-Agenten gilt unverändert.
 - (über Manager, 09.12.) Sperr-Regel, Antwort B: Keine Sperre wegen Auslastung, keine Obergrenze je Class. Gesperrt wird nur bei Feiertagen, Schließzeiten und Classes, die eine Leitung als voll meldet. Volle Classes im Modus WOCHE nur zählen und melden.
 - (über Manager, 09.12.) "Bei den Probestunden nur die erste Foundation Stunde mitrechnen. Die folgetermine nicht"
 - (über Manager, 08.12.) "in zukunft nicht doppelt nachfragen": Nennt Damian eine Tatsache, aus der die Sperre eindeutig folgt (z. B. Schließzeit von X bis Y), wird ohne zweite Bestätigungsfrage gesperrt und danach gemeldet.
