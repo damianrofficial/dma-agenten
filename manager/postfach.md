@@ -48,6 +48,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 08.12.2026 | "Ich überlege es mir noch. Erstmal überspringen" | Kanal-Frage für die Leitungen zurückgestellt. Bis dahin kein Kanal, nichts geht an die Leitungen.
 - 08.12.2026 | "wir haben von 24.12 bis 10.01 geschlossen" | Schließzeit beider Standorte 24.12.2026 bis 10.01.2027. Notion (Onboarding Studioleitung) nennt 27.12. bis 05.01., das ist damit überholt. Noch keine Freigabe zum Sperren.
 - 08.12.2026 | "ja. alle 22 tage sperren. in zukunft nicht doppelt nachfragen." | 22 Sperren freigegeben und gesetzt. Regel (Auslegung des Managers): Nennt Damian eine Tatsache, aus der die Maßnahme eindeutig folgt (z. B. "wir haben von X bis Y geschlossen"), wird sie ohne zweite Bestätigungsfrage umgesetzt und danach gemeldet. Keine Änderung der Autonomie-Stufen.
+- 09.12.2026 | "Bei den Probestunden nur die erste Foundation Stunde mitrechnen. Die folgetermine nicht" | Zählregel für kursplan und logs/kennzahlen.md: erster Foundation-Termin zählt als Probestunde, Folgetermine nicht. Gilt ab der nächsten Zählung. Die Zahl vom 08.12. (Augsburg 33, alle 11 Foundation-Termine abgezogen) ist nach dieser Regel eine Untergrenze.
 
 ## Aufträge der Leitungen
 

@@ -64,7 +64,7 @@ Der Online-Stundenplan (probestunde.dma.dance/stundenplan) wird per Skript gelad
 
 - `get_bookings` mit filter `date_from`, `date_to`, `unit_group_id` (1 oder 4), `booking_type` "non_cancelled", `onPage` 1 und **`page` 999**. Die Zahl steht im Feld `total`, die Liste bleibt leer. Befund 08.12.2026: `onPage` 1 allein wird ignoriert, es kommen 10 volle Datensätze mit Personendaten zurück. Mit `page` 999 kommt nur die Zahl (geprüft: gleiche Summe 44).
 - Je Tag: date_from = date_to = der Tag. Das sind 7 Abfragen je Standort.
-- Foundation abziehen: dieselbe Abfrage mit `event_id` 139 und 153. Jede Foundation-Buchung legt 4 Termine an, die zählen als Kurs, nicht als Probestunde.
+- Foundation (Regel von Damian, 09.12.2026): Nur der **erste** Termin einer Foundation-Buchung zählt als Probestunde, die Folgetermine nicht. Services 139 und 153 (Augsburg, je Buchung 4 Termine) sowie 186 und 187 (Landsberg, Einzeltermine, erster Termin 12.01. bzw. 15.01.2027). Vorgehen: Foundation-Termine der Woche mit `event_id` getrennt zählen, davon nur die ersten Termine mitrechnen. Wie der erste Termin ohne Personendaten sicher erkannt wird (z. B. über das Startdatum der Kohorte oder das Anlagedatum), legt der Agent im nächsten Lauf WOCHE fest und trägt es hier ein. Die alte Zählweise (alle Foundation-Termine abziehen) gilt nicht mehr.
 - Eine Begleitung (+1) ist eine eigene Buchung und zählt mit.
 - Zulauf: `created_date_from` und `created_date_to` für die letzten 7 Tage.
 - Die Antwort einer vollen Liste ist sehr groß (rund 3.000 Zeichen je Buchung, mit Personendaten). Nur für eine einzelne Class und mit kleinem onPage abrufen.
@@ -197,6 +197,7 @@ Gesetzt mit update_schedule je Anbieter (ganzer Standort), je Datum `is_day_off`
 
 ## Notizen von Damian
 
+- (über Manager, 09.12.) "Bei den Probestunden nur die erste Foundation Stunde mitrechnen. Die folgetermine nicht"
 - (über Manager, 08.12.) "in zukunft nicht doppelt nachfragen": Nennt Damian eine Tatsache, aus der die Sperre eindeutig folgt (z. B. Schließzeit von X bis Y), wird ohne zweite Bestätigungsfrage gesperrt und danach gemeldet.
 
 (noch keine)
