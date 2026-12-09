@@ -52,6 +52,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 09.12.2026 | "Bei den Probestunden nur die erste Foundation Stunde mitrechnen. Die folgetermine nicht" | Zählregel für kursplan und logs/kennzahlen.md: erster Foundation-Termin zählt als Probestunde, Folgetermine nicht. Gilt ab der nächsten Zählung. Die Zahl vom 08.12. (Augsburg 33, alle 11 Foundation-Termine abgezogen) ist nach dieser Regel eine Untergrenze.
 - 09.12.2026 | "Erstelle eine ad für unsere Gutscheine: https://dma.dance/gutscheine/" | Auftrag an ads, als Entwurf angelegt, nichts live. Freigabe offen.
 - 09.12.2026 | "Gerne mehr Budget. Und veröffentlichen" | Gutschein-Anzeige freigegeben. Budget vom Manager auf 30 € je Tag festgelegt (vorher Vorschlag 15 €), 10.12. 06:00 bis 22.12. 23:59, höchstens rund 390 €. Prüfen am 14.12., nächste Budgetänderung frühestens 16.12.
+- 09.12.2026 | "Außerdem Tracking einbauen falls noch nicht gemacht" | Auftrag an web: Messung der Gutschein-Käufe prüfen und Fehlendes auf einem Zweig bauen. Veröffentlichen erst mit Damians Deploy.
 
 ## Aufträge der Leitungen
 
