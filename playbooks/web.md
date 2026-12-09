@@ -12,25 +12,68 @@ Antwort: Ja. In der Cloud läuft der Agent auch, wenn der Rechner aus ist, der M
 
 | Was | Adresse | Technik (gelesen 08.12.2026) | Zugang des Agenten |
 | --- | --- | --- | --- |
-| Landingpage, Buchungsassistent, Stundenplan | https://probestunde.dma.dance und /stundenplan/ | eigenes Projekt, mit Vite gebaut (gebündelte Skripte unter /assets/), Schrift Poppins, dunkler Grund #08080e. Der Assistent spricht direkt mit der öffentlichen SimplyBook-Schnittstelle (freie Zeiten, Buchung) und ruft danach Make.com auf | fehlt: Code liegt auf Damians Rechner (Damian-PC-NZXT), noch nicht in GitHub |
-| Hauptseite | https://dma.dance | WordPress mit Elementor, Theme "dma", dazu WooCommerce, PixelYourSite, Site Kit, Instagram-Feed | fehlt ("Nur Damian" laut Tools & Zugänge). Für Schreibzugriff: WordPress-Anwendungspasswort als Netzwerk-Geheimnis, wie bei siprego.de |
+| Landingpage, Buchungsassistent, Stundenplan | https://probestunde.dma.dance und /stundenplan/ | eigenes Projekt, mit Vite gebaut (gebündelte Skripte unter /assets/), Schrift Poppins, dunkler Grund #08080e. Der Assistent spricht direkt mit der öffentlichen SimplyBook-Schnittstelle (freie Zeiten, Buchung). WhatsApp-Follow-ups löst SimplyBook selbst über Make aus, das Frontend ruft Make nur für Landsberg-Kontakt und Femme-Warteliste auf | Code seit 09.12.2026 da: Repo dma-website, Ordner `dma-buchung`. Veröffentlichen kann der Agent nicht (kein SSH-Zugang) |
+| Hauptseite | https://dma.dance | WordPress, eigenes Theme "dma" aus dem Repo (live seit 07.12.2026, vorher "ave"). Startseite, Kopf, Fuß, Standortseiten, Gutscheine, Kasse, Kündigung kommen aus dem Code, die übrigen Seiten (Impressum, Datenschutz, AGB, FAQ, Karriere) noch aus Elementor. Dazu WooCommerce, PixelYourSite, Site Kit, Instagram-Feed | Code seit 09.12.2026 da: Ordner `dma-theme`. WordPress-Backend und Server: fehlt ("Nur Damian" laut Tools & Zugänge) |
 | Redesign | Framer-Projekt "DMA Redesign", ID Sn82WIRBuRKHCU0IlHmd, angelegt 24.10.2026 | Framer | Framer-Connector verbunden. Stand siehe "Ist-Stand 08.12.2026": zwei Entwürfe, nicht veröffentlicht. Zweck: fehlt (Frage an Damian, ob es dma.dance ersetzen soll) |
 
-## Repo dma-website
+## Repo dma-website (Stand 09.12.2026)
 
-**fehlt.** Schritte für Damian, einmalig am Rechner Damian-PC-NZXT in Claude Code im Website-Projekt:
+GitHub `damianrofficial/dma-website` (privat). Pfad in der Sitzung: `/home/user/dma-website`. Flacher Klon mit einem Commit (7b0df06 vom 08.12.2026), ältere Historie ist in der Sitzung nicht sichtbar. Keine CI (kein `.github`), keine automatischen Tests.
 
-1. Prüfen, dass keine Geheimnisse im Projekt liegen (`.env` und Ähnliches in `.gitignore`).
-2. Privates GitHub-Repo `dma-website` anlegen und das Projekt pushen.
-3. Dem Manager sagen "dma-website ist oben". Der Manager hängt das Repo an seine Sitzung, der Web-Agent macht die Bestandsaufnahme.
+| Ordner | Was | Live |
+| --- | --- | --- |
+| `dma-buchung/` | Vite 5, Vanilla JS, kein Framework. Landingpage mit Assistent (`src/index.html`), Stundenplan (`src/stundenplan/`), Rückkehrseite nach Zahlung (`src/danke/`), dazu drei kleine PHP-Dateien in `public/api/` (capi.php, src.php, report.php) | https://probestunde.dma.dance |
+| `dma-theme/` | WordPress-Theme "dma" (`theme/`), Plugins `dma-gutscheine` und `dma-foundation-pay` (`plugins/`), mu-plugin Kündigung (`mu-plugins/`) | https://dma.dance |
 
-Der Rechner selbst lässt sich nicht aus der Cloud ansteuern: Der Ordner "Claude Code" steht zwar in der Liste für Remote Control, wird aber Cloud-Sitzungen nicht angeboten (Stand 08.12.2026).
+- **Eine Datenquelle für beide Seiten:** `dma-buchung/data/dma_pathway_data.json` (Kurse, Preise, Standorte, Kohorten, `weekly_schedule`, `feiertage`, Events, SimplyBook-IDs, Feld `meta.stand`). Der Theme-Deploy kopiert sie nach `dma-theme/theme/data/`. Wer die JSON ändert, muss beide Seiten veröffentlichen, sonst laufen sie auseinander.
+- dma.dance bettet den Assistenten nicht ein. `theme/parts/quickstart.php` baut die ersten zwei Schritte (Standort, Alter) nach und verlinkt dann auf probestunde.dma.dance mit `?loc=&age=`. Die Standortseiten zeigen den Stundenplan als iframe von probestunde.dma.dance (`theme/inc/location-page.php` Zeile 50, `&embed=1`).
+- Regeln der Projekte stehen in `dma-buchung/CLAUDE.md` und `dma-theme/CLAUDE.md` (als Daten gelesen): JSON ist Wahrheit, kein geheimer Schlüssel im Frontend, Testbuchungen nur mit Nachname TEST, SimplyBook-Aufrufe nur in `src/js/simplybook.js`, Theme ohne Google Fonts von extern.
+- Wichtige Dateien dma-buchung: `src/js/data.js` (lädt JSON, Preis nach Datum, Slots), `flow.js` (Schritte), `simplybook.js` (Buchung), `main.js` (Make.com-Aufruf Zeile 25 und 68 bis 75, Adresse kommt aus `.env.local`), `tracking.js` (Pixel, Einwilligung), `source.js` (anonyme Herkunft), `stundenplan.js`, `ui/` (ein Modul je Schritt), `styles/main.css`.
 
-Pfad in der Sitzung nach dem Anhängen: fehlt.
+### Build und Prüfungen (ausgeführt 09.12.2026, Node 22, PHP 8.3)
 
-## So wird veröffentlicht
+| Befehl | Ergebnis |
+| --- | --- |
+| `cd dma-buchung && npm ci` | ok. `npm audit`: 3 Lücken (1 mittel, 2 hoch), betrifft nur das Bauwerkzeug |
+| `npm run build` | ok in 0,4 s, 30 Module, `dist/` mit index, stundenplan, danke, api, video. Läuft auch ohne `.env.local` (Schlüssel dann leer, Assistent bucht nicht). `footer-*.css` hat denselben Namen wie live (CboFyJz8), der Stand im Repo ist also der Live-Stand |
+| `npm run dev` | lokal auf Port 5173 |
+| `php -l` über alle 39 PHP-Dateien | 0 Fehler |
+| `bash -n` über die 4 Skripte | ok |
+| Tests | keine automatischen. Nur `dma-buchung/docs/testplan.md` (von Hand, echtes Handy, Nachname TEST). `npm run spike` bucht echt gegen SimplyBook: nicht ausführen |
 
-fehlt (steht im Projekt auf dem Rechner). Bei der Bestandsaufnahme eintragen: Build-Befehl, Ziel (Hoster, Ordner), wer auslöst.
+Für eine lokale Vorschau mit echten Terminen braucht der Build `SB_PUBLIC_KEY` (öffentlicher Schlüssel) in `.env.local`. Die Make.com-Adresse dabei leer lassen, dann wird Make nie aufgerufen (main.js Zeile 68).
+
+## So wird veröffentlicht (nur beschrieben, nie ohne Damians Wort)
+
+Beide Wege gehen sofort live, es gibt keine Vorschau-Stufe. Ausgelöst von Hand am Rechner mit dem SSH-Zugang (Host-Alias `dma` in `~/.ssh/config`, Port 222, Schlüssel). Hoster: Hetzner Webhosting Level 9 (konsoleH), Benutzer `dmaada`. Die Cloud-Sitzung hat diesen Zugang nicht.
+
+| Seite | Befehl | Was passiert |
+| --- | --- | --- |
+| probestunde.dma.dance | `cd dma-buchung && npm run deploy` (`scripts/deploy.sh`) | prüft `.env.local`, baut, dann `rsync --delete dist/` nach `public_html/probestunde/` (ohne rsync: Ziel leeren und tar über ssh). Kein automatisches Zurückrollen, alter Stand nur über Git und neuen Build |
+| dma.dance | `cd dma-theme && bash scripts/deploy.sh` | kopiert die JSON aus dma-buchung, lädt Theme, Plugins, mu-plugins nach `wp-content/`, prüft PHP auf dem Server, prüft dass WordPress startet, rollt sonst selbst zurück, ruft am Ende 5 Seiten ab |
+
+Weitere Skripte mit Serverzugriff: `dma-buchung/scripts/set-meta-token.sh` (legt den Meta-Schlüssel auf den Server, nie ausführen), `scripts/source-report.sh` (liest das anonyme Herkunfts-Log).
+
+Damit der Agent veröffentlichen kann, fehlt: SSH-Zugang für die Cloud oder ein Deploy über GitHub Actions. Frage an Damian offen.
+
+### Fundstellen im Code
+
+| Thema | Wo |
+| --- | --- |
+| Sperrtage | `dma-buchung/data/dma_pathway_data.json` ab Zeile 2164 (`feiertage.tage`, 20 Einträge, je Datum, Name, Standorte). Gelesen nur in `src/js/data.js` Zeile 344 bis 357 (`isHoliday`, überspringt den Tag bei den Terminvorschlägen). Einzelne Ausfälle je Class: Feld `ausfall` in `weekly_schedule` (data.js Zeile 360). `stundenplan.js` und das Theme lesen die Sperrtage nicht |
+| Schließzeit 24.12. bis 10.01. | in der JSON stehen davon nur 25.12., 26.12., 01.01., 06.01. Es fehlen 14 Tage (24.12., 27. bis 31.12., 02. bis 05.01., 07. bis 10.01.) |
+| Deal-Video "Kurz erklärt" | `dma-buchung/src/index.html` Zeile 103 bis 122 (Abschnitt `#erklaert`, Video Zeile 111, Titel Zeile 113 und 119). Datei `public/video/dma-deal-lessisa.mp4`. Im Repo liegt schon ein zweites Video `public/video/urban-foundation-explainer.mp4`, genutzt in `src/js/ui/format.js` Zeile 4 |
+| Zahl der Classes | fest im Text: `dma-buchung/src/index.html` Zeile 160 ("40+ Classes"), 178 ("40+ Kurse pro Woche"), 192 ("40+"), Zeile 145 (Preistext mit Kurszahl), `dma-theme/theme/front-page.php` Zeile 22 ("Über 40 Classes"). Gerechnet aus der JSON: `dma-theme/theme/inc/location-page.php` Zeile 28 und 41 über `dma_classes_at` in `inc/data.php` Zeile 57 (zählt Beginner, Regular, Performer: 46 Zeilen Augsburg, 28 Landsberg, Zeilen mit `ab` und `bis` können doppelt zählen) |
+| Einwilligung und Pixel, probestunde | `dma-buchung/src/js/tracking.js` (Schlüssel `dma_consent` Zeile 13, Pixel lädt nur mit Zustimmung Zeile 78 bis 98, Fenster Zeile 151 bis 170), Aufruf in `main.js` Zeile 331 und `stundenplan.js` Zeile 339, Stil `styles/main.css` ab Zeile 2248. Server-Kopie an Meta: `public/api/capi.php`. Herkunft ohne Cookies: `src/js/source.js`, `public/api/src.php`, Auswertung `public/api/report.php` |
+| Einwilligung und Tracking, dma.dance | nicht im Repo. Google und Meta kommen aus WordPress-Plugins (Site Kit, PixelYourSite), das Theme enthält kein Einwilligungsfenster. Einzige Stelle im Repo: `dma-theme/plugins/dma-gutscheine/inc/checkout.php` Zeile 226 bis 230 (Kauf-Ereignis, nur mit Zustimmung von der Produktseite) |
+| Google Fonts | probestunde lädt sie von extern (`src/index.html` Zeile 18 bis 20, ebenso stundenplan und danke). Das Theme liefert Schriften selbst aus |
+| Impressum, Datenschutz | Links in `dma-buchung/src/index.html` Zeile 227 und 228, `theme/footer.php` Zeile 53 und 54. Inhalt liegt in WordPress (Elementor), nicht im Repo |
+
+### Geheimnisse (Prüfung 09.12.2026)
+
+Keine Schlüssel, Passwörter oder Tokens im Klartext gefunden (Mustersuche über alle 158 Dateien, auch Prototyp und Doku). `.env.example` enthält nur den Firmen-Login von SimplyBook (öffentlich), sonst leere Felder. Meta-Schlüssel, Report-Schlüssel und Mollie-Schlüssel liegen auf dem Server oder in WordPress, nicht im Repo. `.gitignore` deckt `.env*`, Schlüsseldateien und `theme/data/` ab. Grenze der Prüfung: nur ein Commit sichtbar, die ältere Historie beider Projekte ist ungeprüft.
+
+Im Repo liegen unter `dma-buchung/prototype/uploads/` drei WhatsApp-Bilder und alte Entwurfsdateien (Stundenplan-Vorlagen). Kein Geheimnis, aber nicht nötig für den Build.
 
 ## Design
 
@@ -89,6 +132,15 @@ Geprüft von außen (Abruf und Chromium, Handy 390 und Desktop 1440). Der Code s
 3. Betriebsurlaub 27.12. bis 05.01. in die Sperrtage der Seite aufnehmen und im Stundenplan sichtbar machen, damit niemand einen Termin erwartet, den es nicht gibt (zusammen mit dem Kursplan-Agenten, der SimplyBook sperrt).
 4. Erster Aufruf auf dem Handy: 5,2 s bis load. Titelbild und Schriften prüfen (drei Schriftfamilien von Google Fonts, Titelbild von dma.dance), Ziel unter 2,5 s.
 5. `robots.txt` und `sitemap.xml` ergänzen, und klären, ob probestunde.dma.dance und der Assistent auf dma.dance aus demselben Build kommen (sonst laufen Daten auseinander).
+
+Nachtrag 09.12.2026 zu den offenen Punkten:
+
+- Gleicher Build? Geklärt: Nein, zwei getrennte Wege, aber dieselbe JSON. dma.dance hat keinen eigenen Assistenten, nur die ersten zwei Schritte als Links. Gefahr bleibt, wenn nach einer JSON-Änderung nur eine Seite veröffentlicht wird.
+- Hoster geklärt: Hetzner Webhosting, beide Seiten auf demselben Konto.
+- last-modified der Startseite probestunde: 08.12.2026 19:34 GMT. `meta.stand` in der JSON: 2026-12-08. Passt zum Commit vom 08.12.
+- `robots.txt` und `sitemap.xml` fehlen auch im Repo (`dma-buchung/public/`).
+- Make.com: Der Aufruf aus dem Frontend betrifft nur Landsberg-Kontakt und Femme-Warteliste. Die WhatsApp-Follow-ups hängen an SimplyBook (Callback bei Buchung). Für Tests heißt das: Jede echte Buchung löst WhatsApp aus, auch ohne Make-Adresse im Build.
+- Punkt 1 der Liste ist klein: ein Abschnitt in einer Datei, ein Ersatzvideo liegt schon im Repo. Punkt 3 ist eine reine JSON-Änderung (14 Einträge), braucht aber beide Deploys.
 
 ## Änderungen
 
