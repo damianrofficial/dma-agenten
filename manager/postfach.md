@@ -63,6 +63,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 09.12.2026 | "A" (Foundation-Preis) | Foundation Kurs Augsburg kostet 69 €. Preis und Text in SimplyBook (139, 153) sollen angepasst werden, Umsetzung offen (Folgefrage).
 - 09.12.2026 | "B" (Umsetzung Foundation-Preis) | Einmalige Ausnahme von der Regel "nie update_service": nur Services 139 und 153, nur Preis 69 EUR und der Satz "Einmalig 69 EUR.", erst einen Kurs, zurücklesen, dann den zweiten. Vom Manager selbst ausgeführt. Nach 139 abgebrochen, weil der Steuersatz verloren ging. Die Ausnahme gilt für nichts anderes.
 - 09.12.2026 | "B" (Femme Foundation) | 153 ebenfalls über das Werkzeug auf 69 EUR gestellt, Damian setzt den Steuersatz bei 139 und 153 von Hand.
+- 09.12.2026 | "Starte die Kampagne schon heute" | Start der Gutschein-Kampagne von 10.12. 06:00 auf 09.12. 19:55 vorgezogen. Budget 30 € je Tag und Ende 22.12. unverändert.
 
 ## Aufträge der Leitungen
 
@@ -194,4 +195,11 @@ Bearbeitet vom Manager: ja (09.12.)
 
 ### 2026-12-09 19:45 | Manager | Abendbericht | Status: OK
 Zahlen: Heute keine Auslieferung, Ausgaben 0 €. Gutschein-Kampagne 52545430177106 aktiv, Lieferung geplant, Start 10.12. 06:00, Ende 22.12. 23:59, 30 € je Tag. Anzeige 52545430286506 steht auf aktiv (um 16:12 noch in Prüfung). RETARGETING 52531368657106 unverändert aktiv ohne Auslieferung (abgelaufen).
+Bearbeitet vom Manager: ja (09.12.)
+
+### 2026-12-09 20:00 | ads | UMSETZEN (Start vorgezogen) | Status: OK
+Frage an Damian: keine
+Erledigt: Startzeit der Anzeigengruppe 52545430206506 von 10.12.2026 06:00 auf 09.12.2026 19:55 geändert und veröffentlicht (nur dieses Feld, nur dieses Objekt). Ende 22.12. 23:59, Tagesbudget 30 €, Zielgruppe, Platzierungen und Anzeige unverändert.
+Zahlen: Ausgaben heute bis 19:58 0 €, Impressionen 0. Lieferung bei Kampagne, Anzeigengruppe und Anzeige "pending (preparing)", vorher "geplant". Restbudget heute laut Connector 5,10 € (vorher 30 €).
+Bericht: Drei Minuten nach der Startzeit war noch keine Auslieferung sichtbar. Aktivitätsprotokoll seit 16:30: genau ein Eintrag (Zeitplan der Anzeigengruppe). Entwurf an "Landsberg Cold" unverändert. Zweite Änderung an der Kampagne am selben Tag auf Damians Wort, nächste Änderung frühestens 16.12., Prüfdatum 14.12. Im Morgenlauf 10.12. Ausgaben und Impressionen vom 09.12. lesen.
 Bearbeitet vom Manager: ja (09.12.)

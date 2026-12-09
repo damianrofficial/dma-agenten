@@ -41,3 +41,15 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Auffällig: Live nennt Meta bei den Standort-Arten zusätzlich "frequently_in" und liefert auch im Audience Network (Advantage-Platzierungen).
 - Regelhinweis: plus 100 % statt höchstens plus 20 %. Ausgeführt, weil die 15 € nie live waren (Startbudget eines Entwurfs, kein Schritt an einer laufenden Kampagne) und der Manager die Zahl ausdrücklich vorgab. An den Manager gemeldet.
 - Prüfdatum 14.12.2026. Nächste Änderung an der Kampagne frühestens 16.12.2026.
+
+### 2026-12-09 19:58 | Ads-Agent | UMSETZEN (Gutschein-Kampagne: Startzeit vorgezogen) | Status: OK
+
+- Freigabe Damian 09.12.2026: "Starte die Kampagne schon heute".
+- Vorher gelesen 19:51: Kampagne 52545430177106 ACTIVE, Lieferung pending (has_ad_set_scheduled), 30 € je Tag, Start 10.12.2026 06:00, Ende 22.12.2026 23:59, letzte Änderung 09.12. 16:07. Anzeigengruppe 52545430206506 ACTIVE, pending (scheduled), Start 10.12.2026 06:00, Ende 22.12.2026 23:59. Anzeige 52545430286506 ACTIVE, effective_status ACTIVE, pending (ad_set_scheduled). Ausgaben und Impressionen heute: keine.
+- Die Startzeit steht an der Anzeigengruppe. An der Kampagne ist start_time nur lesbar (abgeleitet aus den Anzeigengruppen).
+- Geändert: nur start_time der Anzeigengruppe 52545430206506, alt 10.12.2026 06:00, neu 09.12.2026 19:55. Über ads_update_entity gestaged (is_draft true, keine Fehler), dann 19:51 veröffentlicht über ads_activate_entity mit object_ids genau dieser Anzeigengruppe. Meta hat die Zeit ohne Fehler angenommen.
+- Zurückgelesen live: Anzeigengruppe Start 09.12.2026 19:55, Ende 22.12.2026 23:59 unverändert, Zielgruppe und Platzierungen feldgleich mit vorher. Kampagne Start 09.12.2026 19:55 (abgeleitet), Ende 22.12.2026 23:59, Tagesbudget 30 € unverändert. Anzeige unverändert (updated_time weiter 16:10, Creative 4145171675618193).
+- Lieferstatus 19:56 und 19:58: Kampagne, Anzeigengruppe und Anzeige jeweils status ACTIVE, Lieferung pending mit Unterstatus "preparing" (vorher "scheduled"). Ausgaben und Impressionen heute bis 19:58: der Connector liefert noch keine Werte (0). Auslieferung also noch nicht sichtbar angelaufen.
+- Restbudget heute laut Connector (budget_remaining der Kampagne): 5,10 € (vor der Änderung 30 €). Meta kürzt das Tagesbudget am ersten Tag offenbar anteilig auf die Reststunden.
+- Gegenprobe: Aktivitätsprotokoll seit 16:30 enthält genau einen Eintrag (Ad set schedule updated, 52545430206506, alt 10.12. 06:00, neu 09.12. 19:55, Ende gleich). Zuletzt geänderte Kampagnen, Anzeigengruppen und Anzeigen: außer Gutschein-Kampagne und Gutschein-Anzeigengruppe trägt nichts ein Datum von heute. Entwurf an Landsberg Cold 52537508895906 liegt unverändert als Entwurf (gleicher Zeitstempel, nicht veröffentlicht, nicht verworfen).
+- Regelhinweis: zweite Änderung an derselben Kampagne am selben Tag, die 7-Tage-Regel ist damit nicht eingehalten. Ausgeführt auf Damians ausdrückliches Wort und weil die Kampagne noch nie geliefert hat. Nächste Änderung frühestens 16.12.2026, Prüfdatum bleibt 14.12.2026.
