@@ -149,9 +149,37 @@ amount_spent (Alias spend), impressions, reach, frequency, link_click, clicks, l
 - Nichts löschen, nur pausieren.
 - Stufe 1: jede Maßnahme einzeln mit Damians Freigabe.
 
+## Gutschein-Anzeige (Entwurf vom 09.12.2026, nicht veröffentlicht)
+
+Auftrag Damian 09.12.2026: "Erstelle eine ad für unsere Gutscheine: https://dma.dance/gutscheine/". Stand: Entwurf im Werbeanzeigenmanager, nichts live, 0 € Ausgaben.
+
+| Objekt | ID | Stand |
+| --- | --- | --- |
+| Kampagne "Gutscheine 2026-12 - Augsburg + Landsberg" | 52545430177106 | Entwurf (DRAFT, geprüft ohne Fehler) |
+| Anzeigengruppe "Gutscheine - Augsburg + Landsberg 25km" | 52545430206506 | Entwurf |
+| Anzeige "Gutscheine 2026-12 - Geschenkbox Weihnachten" | 52545430286506 | Entwurf |
+| Creative | 4145171675618193 | angelegt, hängt an keiner laufenden Anzeige |
+| Bild (Geschenkbox Weihnachten, von der Gutschein-Seite) | Hash b27459306f13a4e4cefffb65974d2a43 | in der Bildbibliothek |
+
+- **Achtung Entwurfsmodus:** Der Connector legt neue Objekte in diesem Konto nicht als PAUSED an, sondern als Entwurf (DRAFT). Ein Entwurf ist nicht live und kann nichts ausgeben. Veröffentlichen geht über ads_activate_entity auf der Kampagne, und dann geht alles sofort auf ACTIVE (kein Zwischenschritt "pausiert"). Veröffentlichen also erst nach Damians Freigabe von Text, Budget und Laufzeit.
+- Ziel: OUTCOME_TRAFFIC, Optimierung LANDING_PAGE_VIEWS, Ziel Website. Grund: Purchase im Pixel nur 4 Ereignisse (alle am 07.12., seither 0), AddToCart 23 (20 am 07.12., 3 am 08.12.). Für Kauf-Optimierung zu wenig. Umstellen auf Kauf erst, wenn Purchase verlässlich feuert.
+- Budget (Vorschlag, von Damian nicht bestätigt): 15 € je Tag auf Kampagnenebene, Highest volume. Laufzeit (Vorschlag): 10.12.2026 06:00 bis 22.12.2026 23:59, höchstens rund 195 €.
+- Zielgruppe: Augsburg plus 25 km und Landsberg am Lech plus 25 km (Wohnort oder kürzlich dort), 18 bis 65 als Vorschlag, Advantage-Zielgruppe an, Advantage-Platzierungen, keine Interessen, keine Custom Audiences.
+- Seite 262952680387443, Instagram 17841402085789478. Link https://dma.dance/gutscheine/ mit `utm_source=meta&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}`. Button SHOP_NOW. Advantage+ Creative Anpassungen alle aus.
+- Text nennt "bis 23.12. im Studio abholen": deshalb Ende 22.12. Wer verlängert, muss den Text ändern (PDF ist bis 31.12.2026 bestellbar).
+- Dateien: `freigaben/2026-12-09-gutschein-ad/` (eigenes Motiv 1080x1350 und 1080x1920, Vorschau Feed und Story).
+- Eigenes Motiv ist NICHT in der Anzeige: der Upload aus der Sitzung scheitert, weil die Cloud-Umgebung den Host rupload.facebook.com sperrt (Proxy 403). In der Anzeige steckt das Foto von der Gutschein-Seite (per URL-Upload).
+
+### Messung Gutschein-Kauf (Stand 09.12.2026)
+
+- Kauf läuft über WooCommerce auf dma.dance (Plugin dma-gutscheine), nicht über SimplyBook oder moresports.
+- Einzige eigene Tracking-Stelle: `dma-gutscheine/inc/checkout.php` Zeile 226 bis 230, Purchase mit Wert und eventID auf der Danke-Seite, aber nur wenn die Bestellung das Merkmal `_dma_gs_consent` trägt. Das kommt aus dem URL-Parameter `consent` beim Sprung in die Kasse. Im Klon setzt `theme/page-gutscheine.php` diesen Parameter nirgends (nur utm, fbclid, gclid werden durchgereicht). Folge laut Code: Purchase aus dem Plugin feuert nie. Die 4 Purchase und 23 AddToCart im Pixel (URL dma.dance/) kommen vermutlich aus der WooCommerce-Anbindung von PixelYourSite. Prüfung durch den Web-Agenten nötig.
+- Purchase feuert laut Code auch bei "Bezahlen bei Abholung" (Danke-Seite), also bevor Geld geflossen ist.
+- UTM-Werte werden vom Plugin bis in die Bestellung durchgereicht (DMA_GS_UTM), Auswertung je Bestellung ist also in WooCommerce möglich.
+
 ## Änderungen
 
-(noch keine durch den Agenten)
+- 09.12.2026: Entwurf Kampagne 52545430177106 mit Anzeigengruppe 52545430206506 und Anzeige 52545430286506 angelegt (nicht veröffentlicht), Creative 4145171675618193, 1 Bild hochgeladen. An bestehenden Kampagnen, Zielgruppen und am Pixel nichts geändert.
 
 ## Notizen von Damian
 
