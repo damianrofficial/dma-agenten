@@ -162,6 +162,7 @@ amount_spent (Alias spend), impressions, reach, frequency, link_click, clicks, l
 - **Tagesbudget: alt 15 € (Vorschlag im Entwurf), neu 30 € je Tag** auf Kampagnenebene. Zahl 30 € vom Manager festgelegt (Damian sagte "mehr", ohne Zahl). Höchstens rund 390 € bis 22.12. (13 Tage).
 - **Enddatum 22.12.2026 23:59** (stop_time der Kampagne und end_time der Anzeigengruppe). Kein offenes Ende.
 - **Prüfdatum 14.12.2026:** Prüfstatus der Anzeige, Ausgaben, Seitenaufrufe (LPV), Kosten je Seitenaufruf, Frequenz, Purchase und AddToCart im Pixel, Bestellungen mit utm_source=meta in WooCommerce.
+- **Startzeit vorgezogen am 09.12.2026 19:51: alt 10.12.2026 06:00, neu 09.12.2026 19:55** (Damian: "Starte die Kampagne schon heute"). Die Tabelle oben zeigt den Stand von 16:10.
 - Nächste Änderung an dieser Kampagne frühestens 16.12.2026 (7-Tage-Regel ab 09.12.), nicht in der Lernphase.
 - Text, Link, Bild, Button, Zielgruppe beim Veröffentlichen unverändert gegenüber dem Entwurf (vorher und nachher zurückgelesen). KI-Kennzeichnung nicht gesetzt, wie im Entwurf.
 - Live zeigt Meta bei den Standort-Arten zusätzlich "frequently_in" (im Entwurf: home, recent) und bei den Platzierungen auch Audience Network (Advantage-Platzierungen). Vom Agenten nicht gesetzt, von Meta beim Veröffentlichen so ausgegeben.
@@ -199,6 +200,8 @@ Auftrag Damian 09.12.2026: "Erstelle eine ad für unsere Gutscheine: https://dma
 
 - 09.12.2026: Entwurf Kampagne 52545430177106 mit Anzeigengruppe 52545430206506 und Anzeige 52545430286506 angelegt (nicht veröffentlicht), Creative 4145171675618193, 1 Bild hochgeladen. An bestehenden Kampagnen, Zielgruppen und am Pixel nichts geändert.
 - 09.12.2026 16:06: Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg": Tagesbudget im Entwurf von 15 € auf 30 € gesetzt, danach Kampagne, Anzeigengruppe 52545430206506 und Anzeige 52545430286506 veröffentlicht (ACTIVE). Laufzeit 10.12.2026 06:00 bis 22.12.2026 23:59. Freigabe Damian: "Gerne mehr Budget. Und veröffentlichen", Zahl 30 € vom Manager. Prüfdatum 14.12.2026. Nächste Änderung frühestens 16.12.2026. Alle anderen Kampagnen unverändert.
+
+- 09.12.2026 19:51: Anzeigengruppe 52545430206506 (Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg"): **Startzeit alt 10.12.2026 06:00, neu 09.12.2026 19:55**. Nur die Startzeit. Ende 22.12.2026 23:59, Tagesbudget 30 €, Zielgruppe, Text, Bild, Platzierungen unverändert (zurückgelesen). Freigabe Damian 09.12.2026: "Starte die Kampagne schon heute". Die Startzeit steht an der Anzeigengruppe, an der Kampagne ist sie nur lesbar (abgeleitet). Weg: ads_update_entity (gestaged), dann ads_activate_entity mit object_ids genau dieser Anzeigengruppe. Zweite Änderung an dieser Kampagne am selben Tag (7-Tage-Regel nicht eingehalten, auf Damians ausdrückliches Wort, Kampagne hatte noch nie geliefert). Nächste Änderung frühestens 16.12.2026. Prüfdatum bleibt 14.12.2026. Alle anderen Kampagnen unverändert.
 
 ## Notizen von Damian
 
