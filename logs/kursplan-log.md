@@ -43,3 +43,12 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Buchungen im Zeitraum nach dem Sperren: Augsburg 0, Landsberg 0. Keine Buchung auf einem Sperrtag.
 - Nichts gelöscht, keine Services, Preise oder Wochenpläne geändert, keine Personendaten abgerufen. Playbook ergänzt ("Gesetzte Sperren", Sperr-Regeln).
 - Offen: Buchungsassistent auf der Seite selbst nicht nachgesehen. Notion (Onboarding Studioleitung) nennt weiter 27.12. bis 05.01.
+
+### 2026-12-09 | Sonderauftrag Foundation-Preis Augsburg (139, 153) | Stufe 1 | Status: TEILWEISE
+
+- Auftrag des Managers: Preis 49 auf 69 EUR und Preisangabe im Text ändern, mit Damians Antwort "A" vom 09.12.2026.
+- Nicht geschrieben. Grund: update_service steht in den festen Regeln des Agenten unter "Nie", der Auftrag liegt außerhalb der drei Modi. In manager/postfach.md stand die Frage beim Lesen noch als "gestellt", nicht als beantwortet.
+- Gelesen: Konto (dmadancecenter, DMA Dance Studios), Services 139, 153, 186, 187 vollständig, Buchungszahlen 139: 122, 153: 89 (nicht storniert, nur total, keine Personendaten).
+- Stand vorher und Soll-Text im Playbook, Abschnitt "Foundation-Preis Augsburg". Preisangabe steht je Service an einer Stelle.
+- Befund: update_service kann recurring_settings, limit_booking und tax_id nicht mitgeben, Erhalt beim Schreiben ungeprüft.
+- Nichts in SimplyBook geändert.

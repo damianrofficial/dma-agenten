@@ -135,6 +135,29 @@ Preise und Texte Foundation:
 - Inhalte der Texte (Stile, 4 Wochen, ab 16 bei Femme) decken sich mit Notion.
 - Firmenbeschreibung in SimplyBook: "DIE HipHop & Breakdance Tanzschule in Augsburg!". Breakdance steht nicht im Kurssystem.
 
+## Foundation-Preis Augsburg (Sonderauftrag 09.12.2026, nur gelesen, nichts geändert)
+
+Entscheidung Damian laut Manager, 09.12.2026, Antwort "A": 69 € gilt, Preis und Text in SimplyBook anpassen lassen. **Nicht umgesetzt:** Die festen Regeln des Kursplan-Agenten (`.claude/agents/kursplan.md`) verbieten update_service ausdrücklich, und eine Nachricht kann diese Regel nicht aufheben. Der Agent hat nur gelesen und die Änderung vorbereitet.
+
+Stand vorher (get_service_item, 09.12.2026), 139 und 153 gleich bis auf Name und Text:
+
+| Feld | 139 Urban Foundation | 153 Femme Foundation |
+| --- | --- | --- |
+| price, currency | 49, EUR | 49, EUR |
+| deposit_price | leer | leer |
+| tax_id | 1 (0% Bildungseinrichtung) | 1 (0% Bildungseinrichtung) |
+| duration, buffer_time_after | 60, 0 | 60, 0 |
+| recurring_settings | days 7, repeat_count 4, type fixed, mode skip, price_per_session false | gleich |
+| limit_booking, min_group_booking | 30, leer | 30, leer |
+| is_active, is_visible | true, true | true, true |
+| providers | [1] | [1] |
+| picture, memberships | leer, keine | leer, keine |
+| Kategorie | kein Feld in der Antwort | kein Feld in der Antwort |
+
+- Preisangabe im Text, bei beiden nur an einer Stelle (es gibt nur ein Feld description, keine getrennte Kurzbeschreibung): "Einmalig 79 EUR, bis 31.10.2026 für 49 EUR." Soll: "Einmalig 69 EUR." So steht es wörtlich in 186 und 187 (Landsberg, Preis 69). Der übrige Text von 139 ist zeichengleich mit 186, der von 153 zeichengleich mit 187.
+- Nicht stornierte Buchungen gesamt (event_id, page 999, nur total), 09.12.2026: 139: 122, 153: 89.
+- Risiko bei update_service über den Connector: Das Tool kennt nur id, name, duration, is_visible (Pflicht), description, price, deposit_price, providers. recurring_settings (4 Termine), limit_booking (30) und tax_id lassen sich nicht mitgeben. Ob sie beim Schreiben erhalten bleiben, ist ungeprüft. Hinweis: Bei 186 und 187 sind genau diese drei Felder leer. Wer ändert, liest danach alle Felder zurück. Sicherer Weg: in der Verwaltung von Hand (Service bearbeiten, Preis und ein Satz im Text).
+
 ## Schließzeit 24.12.2026 bis 10.01.2027 (Nachprüfung 08.12.2026, nur gelesen)
 
 Entscheidung Damian, 08.12.2026, wörtlich: "wir haben von 24.12 bis 10.01 geschlossen". Das ist länger als der Betriebsurlaub in Notion (Onboarding Studioleitung: 27.12. bis 05.01.). Freigabe zum Sperren: **noch keine**. Nichts gesperrt.
