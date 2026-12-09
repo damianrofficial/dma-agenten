@@ -191,3 +191,7 @@ Erledigt: 153 (Femme Foundation Augsburg) von 49 auf 69 EUR, Satz auf "Einmalig 
 Zahlen: Nicht stornierte Buchungen für 153 vorher 89, nachher 89. Damit stehen 139, 153, 186, 187, Notion und die Website einheitlich auf 69 EUR.
 Bericht: Steuersatz bei 139 und 153 muss Damian von Hand zurücksetzen (Aufgabe eingetragen). Die Ausnahme für update_service ist damit verbraucht. Weiter abweichend: alte, pausierte Anzeigentexte ("Wert 79€", "Wert 69€", Frist 31.10.) und die Gutschein-Seite (Paket 49 € für den Foundation Kurs, das ist der Gutscheinpreis).
 Bearbeitet vom Manager: ja (09.12.)
+
+### 2026-12-09 19:45 | Manager | Abendbericht | Status: OK
+Zahlen: Heute keine Auslieferung, Ausgaben 0 €. Gutschein-Kampagne 52545430177106 aktiv, Lieferung geplant, Start 10.12. 06:00, Ende 22.12. 23:59, 30 € je Tag. Anzeige 52545430286506 steht auf aktiv (um 16:12 noch in Prüfung). RETARGETING 52531368657106 unverändert aktiv ohne Auslieferung (abgelaufen).
+Bearbeitet vom Manager: ja (09.12.)
