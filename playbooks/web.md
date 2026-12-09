@@ -61,7 +61,7 @@ Damit der Agent veröffentlichen kann, fehlt: SSH-Zugang für die Cloud oder ein
 | Thema | Wo |
 | --- | --- |
 | Sperrtage | `dma-buchung/data/dma_pathway_data.json` ab Zeile 2164 (`feiertage.tage`, 20 Einträge, je Datum, Name, Standorte). Gelesen nur in `src/js/data.js` Zeile 344 bis 357 (`isHoliday`, überspringt den Tag bei den Terminvorschlägen). Einzelne Ausfälle je Class: Feld `ausfall` in `weekly_schedule` (data.js Zeile 360). `stundenplan.js` und das Theme lesen die Sperrtage nicht |
-| Schließzeit 24.12. bis 10.01. | in der JSON stehen davon nur 25.12., 26.12., 01.01., 06.01. Es fehlen 14 Tage (24.12., 27. bis 31.12., 02. bis 05.01., 07. bis 10.01.) |
+| Schließzeit 24.12. bis 10.01. | in der JSON stehen davon nur 25.12., 26.12., 01.01., 06.01. Es fehlen 14 Tage (24.12., 27. bis 31.12., 02. bis 05.01., 07. bis 10.01.). Seit 09.12.2026 auf Zweig `claude/schliesszeit-2026` ergänzt (siehe Änderungen), auf main und live noch der alte Stand |
 | Deal-Video "Kurz erklärt" | `dma-buchung/src/index.html` Zeile 103 bis 122 (Abschnitt `#erklaert`, Video Zeile 111, Titel Zeile 113 und 119). Datei `public/video/dma-deal-lessisa.mp4`. Im Repo liegt schon ein zweites Video `public/video/urban-foundation-explainer.mp4`, genutzt in `src/js/ui/format.js` Zeile 4 |
 | Zahl der Classes | fest im Text: `dma-buchung/src/index.html` Zeile 160 ("40+ Classes"), 178 ("40+ Kurse pro Woche"), 192 ("40+"), Zeile 145 (Preistext mit Kurszahl), `dma-theme/theme/front-page.php` Zeile 22 ("Über 40 Classes"). Gerechnet aus der JSON: `dma-theme/theme/inc/location-page.php` Zeile 28 und 41 über `dma_classes_at` in `inc/data.php` Zeile 57 (zählt Beginner, Regular, Performer: 46 Zeilen Augsburg, 28 Landsberg, Zeilen mit `ab` und `bis` können doppelt zählen) |
 | Einwilligung und Pixel, probestunde | `dma-buchung/src/js/tracking.js` (Schlüssel `dma_consent` Zeile 13, Pixel lädt nur mit Zustimmung Zeile 78 bis 98, Fenster Zeile 151 bis 170), Aufruf in `main.js` Zeile 331 und `stundenplan.js` Zeile 339, Stil `styles/main.css` ab Zeile 2248. Server-Kopie an Meta: `public/api/capi.php`. Herkunft ohne Cookies: `src/js/source.js`, `public/api/src.php`, Auswertung `public/api/report.php` |
@@ -144,7 +144,15 @@ Nachtrag 09.12.2026 zu den offenen Punkten:
 
 ## Änderungen
 
-(noch keine durch den Agenten)
+| Datum | Zweig, Commit | Was | Stand |
+| --- | --- | --- | --- |
+| 09.12.2026 | `claude/schliesszeit-2026`, 16f401f | Schließzeit 24.12.2026 bis 10.01.2027: 14 fehlende Tage als "Betriebsferien" (beide Standorte) in `dma-buchung/data/dma_pathway_data.json` unter `feiertage.tage` ergänzt (jetzt 34 Einträge, Zeile 2199 bis 2342), `meta.stand` auf 2026-12-09 (Zeile 5). Bilder: `freigaben/2026-12-09-schliesszeit/` | gepusht, nicht gemergt, nicht live. Wartet auf Damians Wort, dann beide Deploys |
+
+### So prüfe ich Sperrtage lokal (ohne Buchung)
+
+`npm run dev` ohne `.env.local`: Der Assistent zeigt dann die Termine aus der JSON ohne Abgleich mit SimplyBook (main.js Zeile 91 bis 94, nur im Dev-Modus), es geht keine Anfrage an SimplyBook oder Make. Uhr in Playwright stellen (`page.clock.setFixedTime`), Direktlink `/?loc=augsburg&age=adult&style=hiphop&level=beginner` öffnet die Terminwahl. Der Assistent schaut immer nur 14 Tage ab morgen voraus. Im gebauten Stand ohne Schlüssel zeigt er stattdessen "Buchungssystem nicht erreichbar".
+
+Live filtert der Assistent zusätzlich gegen die freien Zeiten in SimplyBook. Ist ein Tag dort gesperrt, erscheint er auch ohne Eintrag in der JSON nicht. Die JSON ist die zweite Sicherung.
 
 ## Notizen von Damian
 

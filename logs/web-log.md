@@ -24,3 +24,18 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Schließzeit 24.12. bis 10.01.: in der JSON fehlen 14 der 18 Tage. Nichts geändert.
 - Live nur zwei Abrufe der Startseite probestunde (Dateinamen, last-modified). Stilblatt live und lokal gleich.
 - Website-Repo unverändert (git status leer, `node_modules` und `dist` sind ignoriert). Nichts committet, nichts veröffentlicht.
+
+## 2026-12-09 | AENDERUNG (Schließzeit) | Stufe 1 | Status: OK
+
+- Auftrag: Schließzeit 24.12.2026 bis 10.01.2027 in die Kursdaten der Website.
+- Zweig `claude/schliesszeit-2026` von main (7b0df06), Commit 16f401f, nach origin gepusht. Kein Pull Request, kein Merge, kein Deploy.
+- Geändert nur `dma-buchung/data/dma_pathway_data.json`: 14 Einträge "Betriebsferien" in `feiertage.tage` (20 auf 34, sortiert, keine doppelten, alle 18 Tage für beide Standorte gedeckt), `meta.stand` 2026-12-08 auf 2026-12-09. 113 Zeilen dazu, 1 Zeile geändert, nichts gelöscht.
+- `npm run build`: ok, 14 mal "Betriebsferien" im Bündel.
+- Geprüft lokal im Dev-Server ohne Schlüssel, Uhr gestellt, keine Anfrage an SimplyBook, Make oder Meta (nur Google Fonts und Bilder von dma.dance), Konsole ohne Fehler:
+  - Uhr 22.12.2026, vorher: Augsburg Urban Beginner Mo 28.12. und Mo 04.01., Regular 24.12., 27.12., 28.12., 31.12., 03.01., 04.01., Landsberg 27.12., 29.12., 03.01., 05.01.
+  - Uhr 22.12. und 23.12.2026, nachher: keine Termine (Augsburg Beginner und Regular, Landsberg), Hinweis "keinen freien Termin".
+  - Uhr 08.01.2027, nachher: Augsburg Mo 11.01. und Mo 18.01. 17:00, Landsberg ab Fr 15.01.
+  - Uhr 09.12.2026: unverändert Mo 14.12. und Mo 21.12.
+- Bilder: `freigaben/2026-12-09-schliesszeit/` (vorher.png, nachher.png, nachher-ab-11-01.png, vorher-desktop.png, nachher-desktop.png). Ohne Personen.
+- Auffällig: Kohorte UF-MO-2026-12-14 (geschlossen) hat Sitzungen am 28.12. und 04.01. /stundenplan/ und dma.dance zeigen die Schließzeit weiter nicht. Leerer Zustand nennt den Grund nicht.
+- In `dma-agenten` nicht committet.
