@@ -91,7 +91,7 @@ Der Online-Stundenplan (probestunde.dma.dance/stundenplan) wird per Skript gelad
 | --- | --- | --- |
 | Gesetzliche Feiertage in Bayern: geschlossen, beide Standorte sperren | Onboarding Studioleitung ("Feiertage geschlossen") | Stufe 1: Vorschlag, Sperre erst nach Damians Wort |
 | Schließzeit 24.12.2026 bis 10.01.2027: beide Standorte sperren | Damian 08.12.2026 ("wir haben von 24.12 bis 10.01 geschlossen"), Notion nennt noch 27.12. bis 05.01. | Freigegeben und gesperrt am 08.12.2026, siehe "Gesetzte Sperren" |
-| Volle Classes sperren | Tools & Zugänge ("volle Kurse und Feiertage sperren") | Obergrenze fehlt, Frage an Damian offen |
+| Volle Classes sperren | Tools & Zugänge ("volle Kurse und Feiertage sperren") | Damian 09.12.2026, Antwort B: keine Sperre wegen Auslastung, nur wenn eine Leitung die Class als voll meldet. Sonst nur zählen und melden |
 | Kein Probeschüler in Performer-Classes ohne Erfahrung, Crew nie | DMA Kurssystem | regelt der Assistent, nichts zu sperren |
 
 ## Ist-Stand 08.12.2026 (Einrichtung, nur gelesen)
