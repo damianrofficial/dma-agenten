@@ -55,6 +55,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 09.12.2026 | "Erstelle eine ad für unsere Gutscheine: https://dma.dance/gutscheine/" | Auftrag an ads, als Entwurf angelegt, nichts live. Freigabe offen.
 - 09.12.2026 | "Gerne mehr Budget. Und veröffentlichen" | Gutschein-Anzeige freigegeben. Budget vom Manager auf 30 € je Tag festgelegt (vorher Vorschlag 15 €), 10.12. 06:00 bis 22.12. 23:59, höchstens rund 390 €. Prüfen am 14.12., nächste Budgetänderung frühestens 16.12.
 - 09.12.2026 | "Außerdem Tracking einbauen falls noch nicht gemacht" | Auftrag an web: Messung der Gutschein-Käufe prüfen und Fehlendes auf einem Zweig bauen. Veröffentlichen erst mit Damians Deploy.
+- 09.12.2026 | "jeden abend bitte Bericht über Verkäufe, Klicks, Impressionen etc." | Geplante Aufgabe "DMA Abendbericht" täglich 19:44 angelegt (trig_01FqDWCwV7boYos3v125RTkm), Ablauf in manager/ablauf.md Schritt 10. Verkäufe vorerst nur als Käufe laut Pixel, Zugang zu WooCommerce fehlt.
 
 ## Aufträge der Leitungen
 

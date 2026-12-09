@@ -17,6 +17,7 @@ Stand der Einrichtung. Der Manager hakt ab und ergänzt. Angelegt 08.12.2026.
 | Cloud-Umgebung "dma-agenten" (persönlich, Netz begrenzt auf dma.dance, www.dma.dance, probestunde.dma.dance, fonts.googleapis.com, fonts.gstatic.com, user-api.simplybook.it, dazu Paketquellen und MCP-Server) | env_012io7aq7qA5nq72MEXXbQ2p | angelegt 08.12.2026, kein Setup-Skript, keine Geheimnisse |
 | Sitzung "DMA Manager" | session_0147tbo4Hdc33yb9r1hXa8kj | angelegt 08.12.2026, erster Lauf gestartet |
 | Geplante Aufgabe "DMA Manager" | trig_017jp7k7AYyPUotccpEqGL4A | CRON_TZ=Europe/Berlin 47 7 * * 1-6, feuert in die Sitzung, erster Lauf Mi 09.12.2026 07:47 |
+| Geplante Aufgabe "DMA Abendbericht" | trig_01FqDWCwV7boYos3v125RTkm | CRON_TZ=Europe/Berlin 44 19 * * *, täglich, feuert in die Sitzung, angelegt 09.12.2026 auf Damians Wort ("jeden abend bitte Bericht über Verkäufe, Klicks, Impressionen etc."), Ablauf in manager/ablauf.md Schritt 10 |
 
 ## Connectoren (Selbsttest der Manager-Sitzung, 08.12.2026 20:30)
 

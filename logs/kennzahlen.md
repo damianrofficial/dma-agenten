@@ -12,3 +12,10 @@ Gepflegt vom Manager. Quellen: Probestunden aus SimplyBook (Kursplan-Agent), Wer
 
 | Monat | Probestunden A | Abschlüsse A | Quote A | Probestunden L | Abschlüsse L | Quote L | Werbekosten | Kosten je Abschluss |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Meta Ads je Tag (Abendbericht, ab 10.12.2026)
+
+Käufe und Kaufwert sind Angaben des Pixels, keine Bestellungen aus WooCommerce.
+
+| Tag | Kampagne | Impressionen | Reichweite | Link-Klicks | CTR | Ausgaben | Seitenaufrufe | Warenkorb | Kasse | Käufe laut Pixel | Kaufwert | Notiz |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

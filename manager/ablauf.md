@@ -93,6 +93,18 @@ Kommen über `kommunikation` Modus EINGANG. Der Agent ordnet jede Nachricht ein 
 
 Postfach fortschreiben (über etwa 400 Zeilen: bearbeitete Eingänge älter als 4 Wochen auf die Kopfzeile kürzen, beantwortete Fragen älter als 4 Wochen löschen), `git add -A && git commit && git push`. Abschlussantwort eine Zeile.
 
+## Schritt 10: Abendbericht (täglich, geplante Aufgabe "DMA Abendbericht", 19:44 Europe/Berlin)
+
+Auftrag Damian, 09.12.2026: "jeden abend bitte Bericht über Verkäufe, Klicks, Impressionen etc." Nur lesen, der Manager liest selbst (kein Unteragent nötig), keine Frage im Bericht.
+
+- Quelle: Meta-Connector, nur Konto 301180716 (`ads_get_ad_entities`, Feldnamen laut playbooks/ads.md, vorher mit `ads_get_field_context` prüfen, wenn ein Feld abgelehnt wird). Zeitraum "heute" (bis zur Abfrage) und "gestern" (ganzer Tag), je Kampagne mit Ausgaben oder Status aktiv, dazu die Summe seit Kampagnenstart.
+- Zahlen je Kampagne: Impressionen, Reichweite, Link-Klicks, CTR, Ausgaben, Kosten je Klick, Seitenaufrufe (Landing Page Views), In den Warenkorb, Kasse begonnen, Käufe und Kaufwert laut Pixel. Dazu Prüfstatus und Lieferstatus, wenn etwas nicht läuft.
+- Verkäufe: Der Manager sieht nur, was das Pixel Meta meldet. Echte Bestellungen stehen in WooCommerce, dafür gibt es keinen Zugang (Stand 09.12.2026). Im Bericht deshalb immer "Käufe laut Pixel" schreiben. Derselbe Pixel hängt an probestunde.dma.dance, Käufe und Kassenbeginn der Gutscheine sind die mit Adresse dma.dance/kasse (soweit der Connector das trennt, sonst als Grenze nennen). Bekannte Testereignisse (im Postfach vermerkt) herausrechnen und nennen.
+- Bericht an Damian: eine Chat-Nachricht, höchstens 8 Zeilen, Zahlen zuerst, erste Zeile WARNUNG nur bei Befund (Anzeige abgelehnt, keine Auslieferung trotz aktivem Status, Ausgaben über 120 % des Tagesbudgets, Enddatum fehlt). Vergleich mit dem Vortag in einer Zahl je Kennzahl, wo es einen Vortag gibt. Keine Frage, keine Optionsliste. Dazu PushNotification mit Ausgaben, Klicks und Käufen in einer Zeile.
+- Eine Zeile je Tag und Kampagne in `logs/kennzahlen.md`, Tabelle "Meta Ads je Tag". Danach committen und pushen.
+- Läuft keine Kampagne und gab es heute keine Ausgaben: eine Zeile "Heute keine Werbung aktiv, 0 € Ausgaben" und fertig.
+- Maßnahmen schlägt der Abendbericht nicht vor. Auffälliges geht als Eintrag ins Postfach und kommt im nächsten Morgenlauf über den Ads-Agenten.
+
 ## Grenzen
 
 - Ohne ausdrückliches Wort von Damian (oder Stufe 2 für genau diesen Fall): kein Post fest eingeplant, keine Mail geplant oder gesendet, keine Kampagne geändert, kein Tag gesperrt, keine Nachricht an Leitungen, nichts veröffentlicht.
@@ -100,4 +112,4 @@ Postfach fortschreiben (über etwa 400 Zeilen: bearbeitete Eingänge älter als 
 - Superchat (WhatsApp mit Kunden) und die Make.com-Abläufe der Probestunden-Follow-ups fasst kein Agent an.
 - Keine Kontakte, Listen oder Segmente in Brevo anlegen, ändern oder löschen, bis Damian es ausdrücklich erlaubt.
 - Nur die Konten aus CLAUDE.md "Feste Konten". Nie zwei Fragen in einer Nachricht. Keine Zahlen erfinden. Keine Personendaten in Berichten.
-- Geplante Aufgaben legt nur Damian oder der Manager auf Damians Wort an und ändert sie.
+- Geplante Aufgaben legt nur Damian oder der Manager auf Damians Wort an und ändert sie. Stand 09.12.2026: "DMA Manager" (Mo bis Sa 07:47) und "DMA Abendbericht" (täglich 19:44).
