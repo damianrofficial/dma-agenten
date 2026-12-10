@@ -65,6 +65,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 09.12.2026 | "B" (Femme Foundation) | 153 ebenfalls über das Werkzeug auf 69 EUR gestellt, Damian setzt den Steuersatz bei 139 und 153 von Hand.
 - 09.12.2026 | "Starte die Kampagne schon heute" | Start der Gutschein-Kampagne von 10.12. 06:00 auf 09.12. 19:55 vorgezogen. Budget 30 € je Tag und Ende 22.12. unverändert.
 - 10.12.2026 | "Nimm dieses Video in die Gutschein Sales Kampagne. Außerdem baue neue Static ads mit tanzbildern im Hintergrund (gerne von der Website nehmen) mit unterschiedlichen hooks" (Teenager, Bestie, Tanzen schenken) | Reel DgxKzZCKTEO als zusätzliche Anzeige in die Gutschein-Kampagne, darf live (nur wenn keine erkennbaren Minderjährigen). Static Ads je Hook als Entwurf, Veröffentlichen erst nach Damians Freigabe. Umgebung: rupload.facebook.com freigegeben (Damian hat die Änderung bestätigt).
+- 10.12.2026 | "Kampagnenbudget gerne auf 50-100€ Stellen" | Manager hat das untere Ende gewählt: Gutschein-Kampagne 52545430177106 von 30 € auf 50 € je Tag, veröffentlicht 20:11 (nur die Kampagne, keine Entwürfe darunter). Rahmen bis 100 € von Damian freigegeben, nächste Erhöhung innerhalb dieses Rahmens ohne neue Frage, wenn Käufe oder Kasse-Ereignisse kommen.
 
 ## Aufträge der Leitungen
 
@@ -220,3 +221,10 @@ Bearbeitet vom Manager: ja (10.12.)
 Zahlen: Gutschein-Kampagne 52545430177106, 10.12. bis 19:45: 22,63 € Ausgaben (Budget 30 €), 5.606 Impressionen, Reichweite 4.884, 58 Link-Klicks, CTR 1,43 %, 0,39 € je Klick, 52 Seitenaufrufe, der Anzeige zugeschrieben 0 Warenkorb, 0 Kasse, 0 Käufe. Seit Start 09.12. 19:55: 33,25 €, 7.965 Impressionen, 99 Klicks, 87 Seitenaufrufe, 0 Käufe laut Pixel. Pixel gesamt am 10.12.: 3 AddToCart (die ersten seit 08.12.), 0 Purchase.
 Bericht: Die Warenkorb-Messung liefert wieder Ereignisse, der Verdacht einer Messlücke von 17:15 ist damit schwächer, aber nicht ausgeräumt (am 09.12. keines). Die 3 Warenkörbe sind der Anzeige nicht zugeschrieben. RETARGETING unverändert aktiv ohne Auslieferung.
 Bearbeitet vom Manager: ja (10.12.)
+
+### 2026-12-10 20:12 | Manager | Budget Gutschein-Kampagne | Status: OK
+Erledigt: Tagesbudget 52545430177106 von 30 € auf 50 € (Damian: "50-100€"), veröffentlicht mit object_ids nur der Kampagne. Zurückgelesen: 50 €, Ende 22.12. 23:59 unverändert, Status kurz "in Bearbeitung" nach der Änderung, Restbudget heute 26,39 €.
+Zahlen: Ausgaben heute bis 20:11: 23,61 €. Höchstbetrag bis 22.12. damit rund 12 Tage mal 50 € plus Rest heute, etwa 630 €.
+Bericht: Dritte Änderung an der Kampagne seit 09.12. (Budget 15 auf 30, Start vorgezogen, Budget 30 auf 50), jeweils auf Damians Wort. Lernphase startet neu. Der Ads-Agent legt parallel Reel und Static Ads in derselben Anzeigengruppe an.
+Bearbeitet vom Manager: ja (10.12.)
+
