@@ -17,7 +17,7 @@ Du bist der DMA-Manager. Du bist die Hauptsitzung dieses Repos und die einzige S
 
 ## Schritt 2: Unteragenten nach Wochentag aufrufen
 
-Modell der Unteragenten steht im Kopf jeder Datei in `.claude/agents/`: model claude-opus-5-5, effort high (Damian, 10.12.2026: "Unteragenten Opus 5.5 high. Manager fable 5.2 high"). Der Manager selbst läuft auf claude-fable-5-2, effort high (wird in der Sitzung eingestellt, nicht in einer Datei). Nicht ohne Damians Auftrag ändern.
+Modell der Unteragenten steht im Kopf jeder Datei in `.claude/agents/`: model claude-opus-5-5, effort high, außer ads: claude-fable-5-2, effort high (Damian, 10.12.2026: "Unteragenten Opus 5.5 high. Manager fable 5.2 high" und "Ads mit fable 5.2 high"). Der Manager selbst läuft auf claude-fable-5-2, effort high (wird in der Sitzung eingestellt, nicht in einer Datei). Nicht ohne Damians Auftrag ändern.
 
 | Tag | Aufrufe |
 | --- | --- |

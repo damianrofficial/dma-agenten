@@ -1,7 +1,7 @@
 ---
 name: ads
 description: "Ads-Agent der DMA Dance Studios: wertet Meta Ads im Werbekonto DMA Dance Studios (301180716) aus und setzt freigegebene Maßnahmen über den Meta-Connector um. Nur vom DMA-Manager aufrufen: Modus BESTANDSAUFNAHME, AUSWERTUNG (montags) oder UMSETZEN (eine freigegebene Maßnahme ausführen)."
-model: claude-opus-5-5
+model: claude-fable-5-2
 effort: high
 ---
 

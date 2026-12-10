@@ -69,6 +69,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 10.12.2026 | "Nimm dieses Video in die Gutschein Sales Kampagne. Außerdem baue neue Static ads mit tanzbildern im Hintergrund (gerne von der Website nehmen) mit unterschiedlichen hooks" (Teenager, Bestie, Tanzen schenken) | Reel DgxKzZCKTEO als zusätzliche Anzeige in die Gutschein-Kampagne, darf live (nur wenn keine erkennbaren Minderjährigen). Static Ads je Hook als Entwurf, Veröffentlichen erst nach Damians Freigabe. Umgebung: rupload.facebook.com freigegeben (Damian hat die Änderung bestätigt).
 - 10.12.2026 | "Kampagnenbudget gerne auf 50-100€ Stellen" | Manager hat das untere Ende gewählt: Gutschein-Kampagne 52545430177106 von 30 € auf 50 € je Tag, veröffentlicht 20:11 (nur die Kampagne, keine Entwürfe darunter). Rahmen bis 100 € von Damian freigegeben, nächste Erhöhung innerhalb dieses Rahmens ohne neue Frage, wenn Käufe oder Kasse-Ereignisse kommen.
 - 10.12.2026 | "Unteragenten Opus 5.5 high. Manager fable 5.2 high" | Alle sechs Dateien in .claude/agents/ auf model claude-opus-5-5, effort high, ablauf.md angepasst. Manager-Sitzung umstellen kann nur Damian (/model), Stand beim Eintrag: Sitzung läuft auf claude-opus-5-5.
+- 10.12.2026 | "Ads mit fable 5.2 high." | .claude/agents/ads.md auf model claude-fable-5-2, effort high. Übrige fünf Unteragenten bleiben claude-opus-5-5, effort high.
 
 ## Aufträge der Leitungen
 
