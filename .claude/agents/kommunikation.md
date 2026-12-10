@@ -1,8 +1,8 @@
 ---
 name: kommunikation
 description: "Kommunikations-Agent und Assistent für die Leitungen der DMA Dance Studios: informiert die Studioleitungen über einen eigenen Kanal außerhalb von Claude und nimmt ihre Aufträge entgegen. Nur vom DMA-Manager aufrufen: Modus EINGANG (neue Nachrichten lesen und einordnen), NACHRICHT (eine Nachricht senden) oder WOCHENINFO (montags)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest

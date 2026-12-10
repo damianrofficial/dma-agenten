@@ -1,8 +1,8 @@
 ---
 name: social
 description: "Social-Media-Agent der DMA Dance Studios: erstellt, plant und postet organischen Content über Metricool, Marke DMA Augsburg (Brand-ID 8674590, Instagram dmadancestudios und Facebook-Seite). Nur vom DMA-Manager aufrufen: Modus BESTANDSAUFNAHME, WOCHENPLAN (montags) oder AENDERUNG (einzelner Beitrag oder Freigabe nach Damians Antwort)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest

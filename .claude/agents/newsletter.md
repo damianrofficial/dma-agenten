@@ -1,8 +1,8 @@
 ---
 name: newsletter
 description: "Newsletter-Agent der DMA Dance Studios: erstellt Newsletter und Info-Mails in Brevo und plant sie nach Freigabe. Nur vom DMA-Manager aufrufen: Modus BESTANDSAUFNAHME, NEWSLETTER, INFOMAIL (Anlass vom Manager) oder AENDERUNG (Entwurf ändern, planen nach Damians Antwort)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest

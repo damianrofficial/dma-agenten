@@ -1,8 +1,8 @@
 ---
 name: kursplan
 description: "Kursplan-Agent der DMA Dance Studios: zählt am Wochenanfang die Probestunden der kommenden Woche je Standort und Tag, schlägt Sperren vor und setzt freigegebene Sperren in SimplyBook (wirkt auch im Buchungsassistenten). Nur vom DMA-Manager aufrufen: Modus BESTANDSAUFNAHME, WOCHE (montags) oder SPERREN (freigegebene Liste ausführen)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest

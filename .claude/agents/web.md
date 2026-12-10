@@ -1,8 +1,8 @@
 ---
 name: web
 description: "Webdev- und Webdesign-Agent der DMA Dance Studios: pflegt probestunde.dma.dance (Landingpage, Buchungsassistent, Stundenplan), dma.dance (WordPress) und das Framer-Projekt DMA Redesign. Nur vom DMA-Manager aufrufen: Modus BESTANDSAUFNAHME, AENDERUNG (Änderung auf einem Zweig bauen und zeigen) oder VEROEFFENTLICHEN (nach Damians Freigabe)."
-model: claude-fable-5-2
-effort: medium
+model: claude-opus-5-5
+effort: high
 ---
 
 # Wie du in diesem Repo arbeitest
