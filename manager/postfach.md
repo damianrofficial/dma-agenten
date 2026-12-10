@@ -203,3 +203,9 @@ Erledigt: Startzeit der Anzeigengruppe 52545430206506 von 10.12.2026 06:00 auf 0
 Zahlen: Ausgaben heute bis 19:58 0 €, Impressionen 0. Lieferung bei Kampagne, Anzeigengruppe und Anzeige "pending (preparing)", vorher "geplant". Restbudget heute laut Connector 5,10 € (vorher 30 €).
 Bericht: Drei Minuten nach der Startzeit war noch keine Auslieferung sichtbar. Aktivitätsprotokoll seit 16:30: genau ein Eintrag (Zeitplan der Anzeigengruppe). Entwurf an "Landsberg Cold" unverändert. Zweite Änderung an der Kampagne am selben Tag auf Damians Wort, nächste Änderung frühestens 16.12., Prüfdatum 14.12. Im Morgenlauf 10.12. Ausgaben und Impressionen vom 09.12. lesen.
 Bearbeitet vom Manager: ja (09.12.)
+
+### 2026-12-10 07:50 | Manager | Stichproben | Status: OK
+Zahlen: Gutschein-Kampagne 52545430177106 liefert aus (Status aktiv). 09.12. ab 19:55: 10,61 € Ausgaben, 2.351 Impressionen, Reichweite 2.110, 41 Link-Klicks, CTR 2,17 %, 0,26 € je Klick, 35 Seitenaufrufe, 0 Warenkorb, 0 Kasse, 0 Käufe laut Pixel. 10.12. bis 07:50: 8,84 €, 1.984 Impressionen, 21 Klicks, 20 Seitenaufrufe, 0 Käufe laut Pixel. SimplyBook Buchungen (nicht storniert, mit Foundation-Terminen): heute Do 10.12. Augsburg 6, Landsberg 1, morgen Fr 11.12. Augsburg 0, Landsberg 2. Schließzeit 24.12. bis 10.01.: 0. Metricool: 0 geplante Beiträge 10.12. bis 20.12.
+Bericht: dma-agenten weiter öffentlich. Im Repo dma-website liegen die Zweige claude/schliesszeit-2026 und web/2026-12-09-gutschein-tracking weiter unveröffentlicht, main unverändert. Kanal für die Leitungen fehlt, deshalb kein EINGANG.
+Bearbeitet vom Manager: ja (10.12.)
+
