@@ -209,3 +209,8 @@ Zahlen: Gutschein-Kampagne 52545430177106 liefert aus (Status aktiv). 09.12. ab 
 Bericht: dma-agenten weiter öffentlich. Im Repo dma-website liegen die Zweige claude/schliesszeit-2026 und web/2026-12-09-gutschein-tracking weiter unveröffentlicht, main unverändert. Kanal für die Leitungen fehlt, deshalb kein EINGANG.
 Bearbeitet vom Manager: ja (10.12.)
 
+
+### 2026-12-10 17:15 | Manager | Nachfrage Damian "Verkäufe?" | Status: OK
+Zahlen: Gutschein-Kampagne 09.12. ab 19:55 bis 10.12. 17:12: 29,33 € Ausgaben, 6.901 Impressionen, 82 Link-Klicks, 73 Seitenaufrufe, 0 Warenkorb, 0 Kasse, 0 Käufe laut Pixel. Pixel 553068528208679 gesamt seit 07.12.: Purchase 4 (alle 07.12.), AddToCart 20 am 07.12. und 3 am 08.12., am 09.12. und 10.12. keines. Ereignisse von dma.dance in der Auswertung nach Adresse nur am 07.12. (25) und 08.12. (3).
+Bericht: Seit dem 09.12. kommt von dma.dance kein Warenkorb-Ereignis mehr im Pixel an, obwohl 73 Besucher aus der Anzeige auf der Seite waren und der Web-Agent am 09.12. gegen 16:11 selbst einen Warenkorb ausgelöst hat. Entweder hat niemand auf "Jetzt kaufen" geklickt, oder die Messung hat eine Lücke. Echte Bestellungen sieht nur Damian in WooCommerce. Bei Bestellungen seit 09.12. abends ohne Pixel-Kauf: Auftrag an web (Messung prüfen).
+Bearbeitet vom Manager: ja (10.12.)
