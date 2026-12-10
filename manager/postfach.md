@@ -64,6 +64,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - 09.12.2026 | "B" (Umsetzung Foundation-Preis) | Einmalige Ausnahme von der Regel "nie update_service": nur Services 139 und 153, nur Preis 69 EUR und der Satz "Einmalig 69 EUR.", erst einen Kurs, zurücklesen, dann den zweiten. Vom Manager selbst ausgeführt. Nach 139 abgebrochen, weil der Steuersatz verloren ging. Die Ausnahme gilt für nichts anderes.
 - 09.12.2026 | "B" (Femme Foundation) | 153 ebenfalls über das Werkzeug auf 69 EUR gestellt, Damian setzt den Steuersatz bei 139 und 153 von Hand.
 - 09.12.2026 | "Starte die Kampagne schon heute" | Start der Gutschein-Kampagne von 10.12. 06:00 auf 09.12. 19:55 vorgezogen. Budget 30 € je Tag und Ende 22.12. unverändert.
+- 10.12.2026 | "Nimm dieses Video in die Gutschein Sales Kampagne. Außerdem baue neue Static ads mit tanzbildern im Hintergrund (gerne von der Website nehmen) mit unterschiedlichen hooks" (Teenager, Bestie, Tanzen schenken) | Reel DgxKzZCKTEO als zusätzliche Anzeige in die Gutschein-Kampagne, darf live (nur wenn keine erkennbaren Minderjährigen). Static Ads je Hook als Entwurf, Veröffentlichen erst nach Damians Freigabe. Umgebung: rupload.facebook.com freigegeben (Damian hat die Änderung bestätigt).
 
 ## Aufträge der Leitungen
 
