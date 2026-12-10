@@ -20,3 +20,4 @@ Käufe und Kaufwert sind Angaben des Pixels, keine Bestellungen aus WooCommerce.
 | Tag | Kampagne | Impressionen | Reichweite | Link-Klicks | CTR | Ausgaben | Seitenaufrufe | Warenkorb | Kasse | Käufe laut Pixel | Kaufwert | Notiz |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09.12.2026 | Gutscheine 2026-12 - Augsburg + Landsberg | 2.351 | 2.110 | 41 | 2,17 % | 10,61 € | 35 | 0 | 0 | 0 | 0 € | Start vorgezogen auf 19:55, Kosten je Klick 0,26 €, gelesen 10.12. 07:50 (ersetzt den Stand 19:45 mit 0) |
+| 10.12.2026 | Gutscheine 2026-12 - Augsburg + Landsberg | 5.606 | 4.884 | 58 | 1,43 % | 22,63 € | 52 | 0 | 0 | 0 | 0 € | Stand 19:45, Kosten je Klick 0,39 €. Pixel gesamt (alle Besucher, Tageszählung nach US-Westküstenzeit): 3 Warenkorb, 0 Käufe |
