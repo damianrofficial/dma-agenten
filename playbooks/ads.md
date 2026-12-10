@@ -235,4 +235,6 @@ Auftrag Damian 10.12.2026: "Nimm dieses Video in die Gutschein Sales Kampagne" (
 
 ## Notizen von Damian
 
+- (über Manager, 10.12.) "Keine ads bis 01.01.": keine Probestunden-Werbung bis 01.01.2027, auch kein Entwurf. Die Gutschein-Kampagne läuft bis 22.12. weiter.
+
 (noch keine)
