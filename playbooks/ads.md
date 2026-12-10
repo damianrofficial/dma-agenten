@@ -196,12 +196,42 @@ Auftrag Damian 09.12.2026: "Erstelle eine ad für unsere Gutscheine: https://dma
 - Purchase feuert laut Code auch bei "Bezahlen bei Abholung" (Danke-Seite), also bevor Geld geflossen ist.
 - UTM-Werte werden vom Plugin bis in die Bestellung durchgereicht (DMA_GS_UTM), Auswertung je Bestellung ist also in WooCommerce möglich.
 
+## Gutschein-Kampagne: Reel und Static Ads (10.12.2026)
+
+Auftrag Damian 10.12.2026: "Nimm dieses Video in die Gutschein Sales Kampagne" (Reel DgxKzZCKTEO) und "baue neue Static ads mit tanzbildern im Hintergrund (gerne von der Website nehmen) mit unterschiedlichen hooks".
+
+**Reel (nicht angelegt, nicht live):**
+- Reel gefunden über ads_get_ig_media im Konto dmadancestudios (IG 17841402085789478): Medien-ID 18135817177685564, veröffentlicht 10.12.2026, Caption zum Tanzgutschein (Fakten decken sich mit der Gutschein-Seite, nennt "Link in der Bio").
+- Anlegen scheitert: ads_create_creative und ads_create_ad mit source_instagram_media_id melden "instagram_basic permission has not been granted for Instagram account 17841402085789478" (Subcode 5152012). Lesen der Medien geht, bewerben nicht. Abhilfe laut Meta: Meta-Connector neu verbinden und instagram_basic für dmadancestudios erteilen.
+- Inhalt des Videos nicht prüfbar: die Videodatei liegt auf scontent-*.cdninstagram.com, der Host ist in der Cloud-Umgebung gesperrt (Proxy 403). Prüfung auf erkennbare Minderjährige deshalb offen. Ohne diese Prüfung nicht veröffentlichen.
+- Bei einem bestehenden Instagram-Beitrag als Creative gilt die Caption des Beitrags als Anzeigentext, ein eigener Text ist dann nicht möglich (nur Link und Button).
+
+**Static Ads (Entwurf in Anzeigengruppe 52545430206506, nicht live):**
+
+| Anzeige | Anzeigen-ID | Creative | Bild Feed (Hash) | Bild Story (Hash) |
+| --- | --- | --- | --- | --- |
+| Gutscheine 2026-12 - Static Teenager | 52545754868506 | 1657219819474547 | d03724fa19008dbf39ad759a2a62c3b6 | e5df5cc4909a3707ff587049f3a3bd86 |
+| Gutscheine 2026-12 - Static Bestie | 52545754881706 | 2249470892275354 | ac6491bd1463dffc9f351a4c5c9933fa | a04d7e9dca6a0052c77975d2368a7be1 |
+| Gutscheine 2026-12 - Static Tanzen schenken | 52545754885906 | 1532149962099209 | 9bbb29e993a55afc46dabeda1734e40a | a3cc018506e37ebbf55df88c9d3ed15b |
+
+- Je Creative zwei Bilder über Platzierungsvarianten: 1080x1350 als Standard, 1080x1920 für Story und Reels (Facebook, Instagram) und Messenger Story.
+- Link https://dma.dance/gutscheine/, UTM wie bisher, Button SHOP_NOW, Advantage+ Creative Anpassungen aus, Seite 262952680387443, Instagram 17841402085789478.
+- **KI-Kennzeichnung gesetzt (OPT_IN)** bei allen drei Creatives: die Stil-Bilder von dma.dance (Hip-Hop, K-Pop, Commercial) wirken KI-erzeugt. Die Kennzeichnung lässt sich nachträglich nicht ändern. Sagt Damian, die Bilder sind echte Fotos, müssen die Creatives neu angelegt werden.
+- Bilder: dma.dance/wp-content/uploads/2025/09/hiphop-dance-tanzkurse-dma-2025.jpg (Teenager), k-pop-dance-tanzkurs-dma-2025.jpg (Bestie), commercial-dance-tanzkurse-dma-2025.jpg (Tanzen schenken). Alle zeigen Erwachsene, keine erkennbaren Kinder oder Jugendlichen. Nicht verwendet: female-dance (Person wirkt jung, im Zweifel nicht), heels (für Geschenk-Anzeige unpassend), reggaeton und contemporary (nur 500 bis 600 Pixel).
+- Entwurf heißt: status im Entwurf "ACTIVE", Veröffentlichen über ads_activate_entity mit object_ids genau dieser Anzeigen schaltet sie sofort live. Erst nach Damians Freigabe.
+- Texte nennen "bis 23.12. im Studio abholen": gilt nur bis Kampagnenende 22.12.
+- Motive und Vorschau-Links: `freigaben/2026-12-10-gutschein-static/`.
+- Upload eigener Bilder geht seit 10.12.2026 (rupload.facebook.com freigegeben): ads_create_upload_url, curl, ads_finalize_upload.
+- Vorschau als Bild geht nicht: business.facebook.com ist gesperrt, ads_get_ad_preview liefert nur Links.
+
 ## Änderungen
 
 - 09.12.2026: Entwurf Kampagne 52545430177106 mit Anzeigengruppe 52545430206506 und Anzeige 52545430286506 angelegt (nicht veröffentlicht), Creative 4145171675618193, 1 Bild hochgeladen. An bestehenden Kampagnen, Zielgruppen und am Pixel nichts geändert.
 - 09.12.2026 16:06: Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg": Tagesbudget im Entwurf von 15 € auf 30 € gesetzt, danach Kampagne, Anzeigengruppe 52545430206506 und Anzeige 52545430286506 veröffentlicht (ACTIVE). Laufzeit 10.12.2026 06:00 bis 22.12.2026 23:59. Freigabe Damian: "Gerne mehr Budget. Und veröffentlichen", Zahl 30 € vom Manager. Prüfdatum 14.12.2026. Nächste Änderung frühestens 16.12.2026. Alle anderen Kampagnen unverändert.
 
 - 09.12.2026 19:51: Anzeigengruppe 52545430206506 (Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg"): **Startzeit alt 10.12.2026 06:00, neu 09.12.2026 19:55**. Nur die Startzeit. Ende 22.12.2026 23:59, Tagesbudget 30 €, Zielgruppe, Text, Bild, Platzierungen unverändert (zurückgelesen). Freigabe Damian 09.12.2026: "Starte die Kampagne schon heute". Die Startzeit steht an der Anzeigengruppe, an der Kampagne ist sie nur lesbar (abgeleitet). Weg: ads_update_entity (gestaged), dann ads_activate_entity mit object_ids genau dieser Anzeigengruppe. Zweite Änderung an dieser Kampagne am selben Tag (7-Tage-Regel nicht eingehalten, auf Damians ausdrückliches Wort, Kampagne hatte noch nie geliefert). Nächste Änderung frühestens 16.12.2026. Prüfdatum bleibt 14.12.2026. Alle anderen Kampagnen unverändert.
+
+- 10.12.2026 19:10: Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg": drei Anzeigen als ENTWURF in Anzeigengruppe 52545430206506 angelegt (52545754868506 Static Teenager, 52545754881706 Static Bestie, 52545754885906 Static Tanzen schenken), 3 Creatives, 6 Bilder hochgeladen. Nichts veröffentlicht, live nichts geändert (Aktivitätsprotokoll 10.12. leer). Reel DgxKzZCKTEO nicht angelegt (Berechtigung instagram_basic fehlt). Zählt nicht für die 7-Tage-Regel, solange nichts veröffentlicht ist. Das Veröffentlichen neuer Anzeigen wäre eine Änderung an der Kampagne vor dem 16.12.2026.
 
 ## Notizen von Damian
 
