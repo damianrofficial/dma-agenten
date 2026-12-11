@@ -50,3 +50,12 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Nebenwirkung des Tests: Im dritten Durchlauf gingen die Server-Kopien an `/wp-json/pys-facebook/v1/event` durch (meine Sperre griff nur für `/wp-json/pys/`). Möglich sind dadurch je 1 PageView, AddToCart, InitiateCheckout vom 09.12. gegen 16:11 Uhr im Pixel, ohne Personendaten. Im ersten und zweiten Durchlauf hat PixelYourSite den Besuch als Bot übersprungen. Drei Warenkörbe in Sitzungen angelegt, keine Bestellung.
 - Meta nur gelesen (Ereigniszahlen des Pixels 553068528208679). Arbeitskopie des Website-Repos steht wieder auf `claude/schliesszeit-2026`.
 - Playbook ergänzt (Abschnitt Gutschein-Tracking, Zeile in Änderungen). In `dma-agenten` nicht committet.
+
+## 2026-12-11 | AENDERUNG (Deploy über GitHub Actions) | Stufe 1 | Status: OK
+
+- Auftrag Damian: "Deploy über GitHub Actions einrichten". Zweig `web/2026-12-11-deploy-actions` von origin/main 7b0df06, Commits 7ae47b0 (Skripte) und 206b825 (Workflows), nach origin gepusht. Kein Pull Request, kein Merge, kein Deploy, kein Workflow von Hand gestartet.
+- Gelesen: beide Deploy-Skripte. Buchung: build plus `rsync --delete` nach `public_html/probestunde/`. Theme: tar über ssh, ersetzt Theme- und Plugin-Ordner ganz, PHP-Prüfung und Zurückrollen auf dem Server. Zugang heute nur über SSH-Alias `dma` am Rechner und `.env.local`.
+- Neu: `.github/workflows/pruefung.yml`, `.github/workflows/deploy.yml`. Geändert: beide `deploy.sh` um `DRY_RUN=1` ergänzt (61 Zeilen dazu, nichts entfernt).
+- Lokal geprüft: actionlint 1.7.12 mit shellcheck ohne Befund, YAML lädt, `npm ci` und `npm run build` ok, `php -l` 39 Dateien ohne Fehler, `bash -n` alle 4 Skripte ok. Probelauf beider Skripte gegen nachgebautes ssh und rsync in einer Kopie: Theme listet neu, geändert, weg; Buchung ruft rsync mit `--dry-run` auf; ohne DRY_RUN unverändert.
+- Nicht prüfbar: echter Deploy, SSH zum Server, ob der Runner die Secrets bekommt, Ergebnis des Prüfungs-Laufs in GitHub (gh-Zugriff in der Sitzung gesperrt), ob die Pflicht-Freigabe im GitHub-Tarif verfügbar ist.
+- Anleitung: `freigaben/2026-12-11-deploy-actions/einrichtung.md`. Playbook ergänzt. In `dma-agenten` nicht committet.

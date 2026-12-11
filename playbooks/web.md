@@ -56,6 +56,25 @@ Weitere Skripte mit Serverzugriff: `dma-buchung/scripts/set-meta-token.sh` (legt
 
 Damit der Agent veröffentlichen kann, fehlt: SSH-Zugang für die Cloud oder ein Deploy über GitHub Actions. Frage an Damian offen.
 
+### Deploy über GitHub Actions (vorbereitet 11.12.2026, Zweig `web/2026-12-11-deploy-actions`, nicht in main)
+
+Gelesen in den Skripten (Stand origin/main 7b0df06):
+
+| Skript | Werkzeug | Ziel | Löscht auf dem Server | Zugang heute |
+| --- | --- | --- | --- | --- |
+| `dma-buchung/scripts/deploy.sh` (`npm run deploy`) | `npm run build`, dann `rsync -avz --delete`, ohne rsync `find -delete` plus tar über ssh | `dma:public_html/probestunde/` | ja, alles im Zielordner, was nicht in `dist/` ist | SSH-Alias `dma` in `~/.ssh/config` am Rechner (Port 222, Schlüssel), Build-Werte aus `.env.local` (SB_COMPANY, SB_PUBLIC_KEY, MAKE_WEBHOOK_URL, META_PIXEL_ID) |
+| `dma-theme/scripts/deploy.sh` | tar über ssh, `php -l` auf dem Server, Start von WordPress über `wp-load.php`, sonst zurück auf `.prev`, am Ende 5 Abrufe mit curl auf dem Server | `/usr/www/users/dmaada/wp-content/` (themes/dma, plugins/<name>, mu-plugins) | ja, indirekt: Theme- und Plugin-Ordner werden ganz ersetzt, Dateien nur auf dem Server sind danach weg (mu-plugins nur überschrieben) | SSH-Alias `dma`, keine weiteren Werte |
+
+Serverseitige Schlüssel liegen außerhalb der Zielordner (`~/.dma-meta-capi.php`, Logs in `/usr/home/dmaada/`), der Deploy berührt sie nicht.
+
+Neu auf dem Zweig:
+- `.github/workflows/pruefung.yml`: bei jedem Push und Pull Request `npm ci` und `npm run build` (dma-buchung), `php -l` über dma-theme und `dma-buchung/public`, `bash -n` über alle Skripte. Ohne Secrets.
+- `.github/workflows/deploy.yml`: nur `workflow_dispatch`, Eingaben Ziel (buchung, theme, beides) und Probelauf (Standard an), bricht ab, wenn nicht von main gestartet, `concurrency: deploy-production`, `environment: production`. Baut im Runner den Alias `dma` aus Secrets (Port 222, Host-Schlüssel aus Secret, StrictHostKeyChecking yes), schreibt `.env.local` aus Secrets und ruft dieselben Skripte auf.
+- Beide Skripte kennen `DRY_RUN=1` (Probelauf, nur lesen). Ohne die Variable unverändert.
+- Secrets: `DMA_SSH_HOST`, `DMA_SSH_USER`, `DMA_SSH_KEY`, `DMA_SSH_KNOWN_HOSTS`, `SB_PUBLIC_KEY`, `MAKE_WEBHOOK_URL`, `META_PIXEL_ID`. Anleitung für Damian: `freigaben/2026-12-11-deploy-actions/einrichtung.md`.
+- Actions fest auf Commit: `actions/checkout` v7.0.1 (3d3c42e), `actions/setup-node` v7.1.0 (949feb2). Node 22, Runner ubuntu-24.04.
+- Für automatisches Deploy bei Merge in main reicht im Block `on:` ein Auslöser `push: branches: [main]`, dann gilt Ziel beides und kein Probelauf. Entscheidung bei Damian.
+
 ### Fundstellen im Code
 
 | Thema | Wo |
@@ -148,6 +167,7 @@ Nachtrag 09.12.2026 zu den offenen Punkten:
 | --- | --- | --- | --- |
 | 09.12.2026 | `claude/schliesszeit-2026`, 16f401f | Schließzeit 24.12.2026 bis 10.01.2027: 14 fehlende Tage als "Betriebsferien" (beide Standorte) in `dma-buchung/data/dma_pathway_data.json` unter `feiertage.tage` ergänzt (jetzt 34 Einträge, Zeile 2199 bis 2342), `meta.stand` auf 2026-12-09 (Zeile 5). Bilder: `freigaben/2026-12-09-schliesszeit/` | gepusht, nicht gemergt, nicht live. Wartet auf Damians Wort, dann beide Deploys |
 | 09.12.2026 | `web/2026-12-09-gutschein-tracking`, 2c298ed | Gutschein-Tracking: ruhenden eigenen Purchase-Aufruf in `dma-theme/plugins/dma-gutscheine/inc/checkout.php` (alt Zeile 226 bis 231) entfernt, weil PixelYourSite Purchase schon sendet und ein zweiter Aufruf doppelt zählen würde. Kein neues Tracking, nichts Sichtbares | gepusht, nicht gemergt, nicht live. Eilt nicht, kann mit dem nächsten Theme-Deploy mit |
+| 11.12.2026 | `web/2026-12-11-deploy-actions`, 7ae47b0 und 206b825 | Deploy über GitHub Actions: Workflows `pruefung.yml` und `deploy.yml`, Probelauf `DRY_RUN=1` in beiden Deploy-Skripten (siehe "Deploy über GitHub Actions") | gepusht, nicht gemergt. Wartet auf Damian: Secrets, Umgebung production, Merge |
 
 ### So prüfe ich Sperrtage lokal (ohne Buchung)
 
