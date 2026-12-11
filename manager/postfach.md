@@ -249,3 +249,8 @@ Zahlen: Kampagne 50 € je Tag, jetzt 4 Anzeigen.
 Bericht: Prüfstatus und erste Auslieferung im Morgenlauf 11.12. lesen. Auswertung je Anzeige am 14.12.
 Bearbeitet vom Manager: ja (10.12.)
 
+### 2026-12-11 07:50 | Manager | Stichproben | Status: OK
+Zahlen: Gutschein-Kampagne 10.12. ganzer Tag: 38,18 € Ausgaben, 10.815 Impressionen, 105 Link-Klicks, 98 Seitenaufrufe, 0 Warenkorb, 0 Kasse, 0 Käufe laut Pixel. Je Anzeige: Geschenkbox 36,96 €, 102 Klicks, 97 Seitenaufrufe. Teenager 0,57 €, 670 Impressionen, 1 Klick. Bestie 0,12 €, 98 Impressionen, 2 Klicks. Tanzen schenken 0,53 €, 568 Impressionen, 0 Klicks. 11.12. bis 07:50: 8,34 €, 2.389 Impressionen, 25 Klicks, 21 Seitenaufrufe. Seit Start 09.12.: 57,14 €, 171 Klicks, 154 Seitenaufrufe, 0 Käufe laut Pixel. Pixel gesamt 10.12.: 3 AddToCart, 0 Purchase. SimplyBook Buchungen (nicht storniert, mit Foundation): heute Fr 11.12. Augsburg 0, Landsberg 3, morgen Sa 12.12. Augsburg 1, Landsberg 0. Schließzeit: 0. Metricool: 0 geplante Beiträge bis 21.12.
+Bericht: Alle 4 Anzeigen aktiv und in Auslieferung, die drei Static Ads sind durch die Prüfung. Meta gibt fast alles für die Geschenkbox aus. 154 Seitenaufrufe aus der Anzeige ohne ein zugeschriebenes Warenkorb-Ereignis. dma-agenten weiter öffentlich, Website-Zweige unveröffentlicht, Reel wartet auf die Instagram-Berechtigung.
+Bearbeitet vom Manager: ja (11.12.)
+
