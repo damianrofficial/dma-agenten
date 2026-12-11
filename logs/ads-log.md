@@ -92,3 +92,6 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Fehlt: Reichweitenschätzung für die warme Gruppe (Connector liefert keine). Vorschau als Bild (business.facebook.com gesperrt), nur Links, gültig bis etwa 18.12.
 - Regelhinweis: dritte Änderung an der Kampagne in 3 Tagen (7-Tage-Regel nicht eingehalten, auf Damians Wort). Die neue Gruppe ist in der Lernphase. Prüfdatum 14.12.2026.
 - Dateien: freigaben/2026-12-11-gutschein-ueberarbeitet/ (8 Motive, uebersicht-motive.jpg, texte-und-vorschau.md). Playbook ergänzt.
+
+### 2026-12-11 09:48 | Manager | Tausch der Gutschein-Anzeigen (Damian: A)
+- Veröffentlicht 09:47: 8 Fassungen V2 (4 kalt, 4 warm). Pausiert: die 8 alten Fassungen. Nichts gelöscht, Budget und Laufzeit unverändert.
