@@ -64,3 +64,15 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Gegenprobe: Aktivitätsprotokoll 10.12. leer. Live-Anzeige unverändert (updated_time 09.12. 16:10). Entwürfe im Konto: die drei neuen Anzeigen und der alte Entwurf an Landsberg Cold 52537508895906 (unverändert, gleicher Zeitstempel).
 - Vorschau als Bild nicht möglich (business.facebook.com gesperrt, Connector liefert nur Links). Links in freigaben/2026-12-10-gutschein-static/vorschau-links.txt, gültig bis etwa 17.12.
 - Regelhinweis: Veröffentlichen der neuen Anzeigen wäre eine Änderung an der Kampagne vor dem 16.12.2026 (7-Tage-Regel) und kann die Lernphase neu starten.
+
+### 2026-12-11 08:50 | Ads-Agent | AUSWERTUNG (Gutschein-Werbung Vorjahr) | Status: TEILWEISE
+
+- Auftrag Damian: "Schau nach wie wir die Gutscheine letztes Jahr beworben haben. Wir hatten ziemlich schnell viele Verkäufe". Nur gelesen, nur Konto 301180716. Nichts geändert, nichts angelegt.
+- Ergebnis: keine bezahlte Gutschein-Werbung im Vorjahr. 15.11.2025 bis 10.01.2026: 5 Kampagnen, 2.474,25 € (gleich Kontosumme, also nichts Gelöschtes mit Ausgaben), alle zu Probestunde, Baustellen Deal Landsberg, Neujahrs-Deal, Eröffnung. 0 Käufe laut Meta. 15.11.2024 bis 10.01.2025: 0 €.
+- Gegenproben: Namenssuche über alle Ebenen und den ganzen Zeitraum, 244 archivierte Kampagnen durchgesehen, 20 Creative-Texte von 26.11.2025 bis 20.01.2026 gelesen, 18 Instagram-Beiträge von 06.11.2025 bis 08.01.2026 gelesen, Aktivitätsprotokoll 05.01. bis 10.01.2026 gelesen. Kein Gutschein.
+- Einzige Gutschein-Kampagnen im Konto: 6114579183702 (10.12. bis 21.12.2018, Optimierung auf Purchase, 10 € je Tag, Karussell in den Shopify-Shop, "Nur 89€ statt 207€", "Nur 39€ statt 69€") und 6062050147702 (13.12. bis 24.12.2016, beworbener Facebook-Beitrag, 50 €, "Schon ab 39€"). Zahlen dazu liefert Meta nicht mehr.
+- Schnell verkauft hat im Dezember 2025 der Baustellen Deal Landsberg 6893720478902 (Mitgliedschaft): 2 Abschlüsse in 2 Tagen für 37,23 €, 8 in 7 Tagen für 192,63 €, 20 bis 10.01. für 477,56 €.
+- Laufende Kampagne 52545430177106 Stand 08:45: 60,64 €, 190 Link-Klicks, 167 Seitenaufrufe, 0 Käufe. Geschenkbox 92 % der Ausgaben. Pixel dma.dance: 07.12. ohne Anzeigen 20 Warenkorb und 4 Käufe, seit Kampagnenstart 3 Warenkorb und 0 Käufe.
+- Auffällig: Audience Network 2.433 Impressionen an 176 Konten (Frequenz 13,82). Frequenz Teenager 4,60 und Tanzen schenken 4,41 (über dem Startwert 3,0).
+- TEILWEISE, weil: Zahlen der Kampagnen von 2018 und 2016 nicht mehr abrufbar, Motive nicht ansehbar (fbcdn.net gesperrt), Stories vom Vorjahr nicht lesbar, Aktivitätsprotokoll 10.11.2025 bis 04.01.2026 nicht durchgeblättert, Pixel-Ereignisse vom Vorjahr nicht abrufbar (höchstens 28 Tage zurück).
+- Playbook ergänzt: Abschnitt "Gutschein-Werbung Vorjahr". Drei Maßnahmen als "Freigabe nötig" an den Manager, nichts umgesetzt.

@@ -91,7 +91,7 @@ Achtung beim Wiedereinschalten: In den pausierten Kampagnen stehen Anzeigen und 
 
 ## Ziele und Budget
 
-- Tagesbudget gesamt: fehlt (Frage an Damian). Letzter Stand im Konto: 250 € je Tag im November, seit 01.12. 0 €, ab 10.12.2026 30 € je Tag (nur Gutschein-Kampagne, bis 22.12.).
+- Tagesbudget gesamt: fehlt (Frage an Damian). Letzter Stand im Konto: 250 € je Tag im November, seit 01.12. 0 €, ab 10.12.2026 30 € je Tag, seit 10.12. 20:11 50 € je Tag (nur Gutschein-Kampagne, bis 22.12.).
 - Zielkosten je Probestunde: fehlt (Frage an Damian).
 - Kennzahl des Geschäfts: Abschlussquote mindestens 50 %. Eine billige Probestunde, die nicht abschließt, ist nichts wert. Sobald Abschlüsse je Standort vorliegen, zusätzlich Kosten je Abschluss rechnen.
 
@@ -223,6 +223,44 @@ Auftrag Damian 10.12.2026: "Nimm dieses Video in die Gutschein Sales Kampagne" (
 - Motive und Vorschau-Links: `freigaben/2026-12-10-gutschein-static/`.
 - Upload eigener Bilder geht seit 10.12.2026 (rupload.facebook.com freigegeben): ads_create_upload_url, curl, ads_finalize_upload.
 - Vorschau als Bild geht nicht: business.facebook.com ist gesperrt, ads_get_ad_preview liefert nur Links.
+
+## Gutschein-Werbung Vorjahr (gelesen 11.12.2026, nichts geändert)
+
+Auftrag Damian 11.12.2026: "Schau nach wie wir die Gutscheine letztes Jahr beworben haben. Wir hatten ziemlich schnell viele Verkäufe".
+
+**Ergebnis: Im Werbekonto 301180716 gab es im Vorjahr keine bezahlte Gutschein-Werbung.** Weder im Dezember 2025 noch im Dezember 2024. Die einzigen Gutschein-Kampagnen im ganzen Konto sind von 2018 und 2016.
+
+So gesucht:
+- Namen (Kampagne, Anzeigengruppe, Anzeige, ganzer Zeitraum, auch archiviert): Gutschein, Voucher, Geschenk, Weihnacht, Xmas, Christmas, X-Mas, Nikolaus, Advent, Gift, Santa. Treffer aus 2025 oder 2024: keine.
+- Zeitraum 15.11.2025 bis 10.01.2026: 5 Kampagnen mit Ausgaben, Summe 2.474,25 €. Das ist exakt die Summe auf Kontoebene, es fehlt also keine gelöschte oder archivierte Kampagne. Käufe laut Meta im Zeitraum: 0.
+- Zeitraum 15.11.2024 bis 10.01.2025: 0 € Ausgaben, keine Kampagne.
+- Texte aller Creatives mit Datum 26.11.2025 bis 20.01.2026 gelesen (20 Stück): keiner nennt Gutscheine. Creatives mit Datum November oder Dezember 2024: keine.
+- Instagram-Beiträge und Reels von dmadancestudios 06.11.2025 bis 08.01.2026 (18 Stück, über ads_get_ig_media): keiner nennt Gutscheine. Stories sind nicht mehr lesbar.
+
+| Kampagne 15.11.2025 bis 10.01.2026 (ID) | Ziel, Optimierung | Tagesbudget heute | Ausgaben | Reichweite | Link-Klicks | Ergebnis laut Meta |
+| --- | --- | --- | --- | --- | --- | --- |
+| Saisonstart 2025 Leads Cold Audience (6858773125702) | Leads, Pixel-Ereignis Schedule | 60 € (bis 06.01. 30 €) | 976,53 € | 51.198 | 843 | 40 Termine, 24,41 € |
+| Reach Baustellen Deal Landsberg (6876124168502) | Awareness, Reichweite | 20 € | 561,52 € | 144.935 | 327 | Reichweite |
+| Baustellen Deal Landsberg Mitglied (6893720478902) | Sales, eigene Conversion "DMA Mitglied Landsberg" (Seitenaufruf, Adresse enthält danke-mitglied) | 70 € (05.01. von 36 auf 43 €) | 477,56 € | 22.699 | 1.174 | 20 Abschlüsse, 23,88 € |
+| New Years Deal 2026 Sales (6896429804902) | Leads, eigene Conversion danke-mitglied-augsburg | 50 € | 253,05 € | 26.444 | 330 | 0 |
+| Landsberg Opening 10.01.26 (6895981177902) | Engagement, Beitragsinteraktionen | 40 € | 205,59 € | 8.569 | 189 | 830 Interaktionen |
+
+Was im Dezember 2025 im Konto schnell verkauft hat, war der Baustellen Deal Landsberg (Mitgliedschaft, kein Gutschein): Start 28.12.2025, erste 2 Tage 37,23 € und 2 Abschlüsse, erste 7 Tage 192,63 € und 8 Abschlüsse (24,08 € je Abschluss), bis 10.01. 20 Abschlüsse. Video, Text "DANCE FLATRATE nur 49€/Monat (statt 99€/Mo.) + 0€ Anmeldegebühr (statt 29€). Nur bis 10.01.2026.", Klick direkt auf checkout.moresports.io (Landing vvk_deal_landsberg), Button "Mehr dazu", Landsberg plus 25 km ohne Augsburg, Interessen Tanz und Hip-Hop, Eltern von 9 bis 17-Jährigen. Achtung: die Conversion zählt jede Adresse mit danke-mitglied, also beide Standorte.
+
+Frühere Gutschein-Kampagnen (archiviert, Zahlen nicht mehr abrufbar, Meta liefert 0 und leer):
+
+| Kampagne (ID) | Laufzeit | Ziel, Optimierung | Budget | Zielgruppe | Anzeige |
+| --- | --- | --- | --- | --- | --- |
+| Weihnachtsgutscheine Augsburg, Landsberg & Lauingen (6114579183702), Anzeigengruppe 6114579184102, Anzeige 6114579184702, Creative 6114579198902 | 10.12. bis 21.12.2018 | Conversions, Pixel-Ereignis Purchase | 10 € je Tag | Augsburg, Landsberg, Lauingen je 17 km, 18 bis 65, keine Interessen, nur Feed Facebook und Instagram | Karussell mit 2 Karten, Button "Jetzt einkaufen", Klick direkt auf die Produktseite im damaligen Shopify-Shop (shop.dma-dancecenter.de). Karte 1: "3 Monate ALL YOU CAN DANCE Gutschein", "Nur 89€ statt 207€!". Karte 2: gleiche Überschrift, "Nur 39€ statt 69€!" (Bilddatei heißt 1-monat). Kein Fließtext |
+| Beitrag "Verschenke einen Tanzgutschein an deine Liebsten!..." (6062050147702), Creative 6062050145102 | 13.12. bis 24.12.2016 | Beitragsinteraktionen (beworbener Facebook-Beitrag) | 50 € Laufzeitbudget | Augsburg plus 35 km, 13 bis 50, Musik- und Tanz-Interessen, Eltern, nur Facebook Feed | Foto-Beitrag, "Schon ab 39€", Anfrage per Telefon, kein Shop-Link |
+
+Motive von 2018 und 2016 nicht ansehbar: Bild-Host fbcdn.net ist in der Cloud-Umgebung gesperrt.
+
+Vergleichswerte laufende Kampagne 52545430177106 (Stand 11.12.2026 08:45): 60,64 € seit 09.12. 19:55, 17.089 Impressionen, 190 Link-Klicks, 167 Seitenaufrufe (0,36 €), Meta schreibt 0 Warenkorb, 0 Kasse, 0 Käufe zu. Geschenkbox 55,89 € (92 %), Teenager 2,33 €, Bestie 1,69 €, Tanzen schenken 0,73 €. Pixel auf dma.dance: 07.12. (ohne Anzeigen) 20 Warenkorb, 25 Kasse, 4 Käufe. 08.12. 3 Warenkorb. 09.12. 0. 10.12. 3 Warenkorb, 3 Kasse, 0 Käufe. Ob die 4 Käufe vom 07.12. echte Bestellungen oder Tests waren: fehlt (WooCommerce).
+
+Auffällig: Audience Network zeigt 2.433 Impressionen an nur 176 Konten (Frequenz 13,82, 1,40 €). Daher die Frequenz 4,60 (Teenager) und 4,41 (Tanzen schenken) nach einem halben Tag.
+
+Gutschein-Seite am 11.12.2026 gelesen: Pakete 49 €, 99 €, 199 €, 399 €, Wertgutschein 20 bis 500 €. Die Seite zeigt beim Paket 99 € "Du sparst 59 €". Die Anzeigentexte nennen keine Ersparnis. In Notion "Preise & Angebote" (Stand 02.11.2026) stehen keine Gutscheine, dort steht All You Can Dance 79 € je Monat und Foundation 69 € ab 01.12.2026.
 
 ## Änderungen
 
