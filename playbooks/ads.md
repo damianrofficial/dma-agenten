@@ -122,8 +122,9 @@ Stand 08.12.2026 (gelesen über den Connector):
 | DMA LP Probestunde 60T - ohne Schedule 180T | 52530652755706 | Website | Retargeting, eingeschlossen |
 | DMA Schedule (Probestunde gebucht) 180T | 52530652955106 | Website | Retargeting, ausgeschlossen |
 | dma_mitglieder_meta.csv | 52530653307506 | Kundenliste | Retargeting, ausgeschlossen. Stand der Liste 07.10.2026, neuere Mitglieder fehlen |
-| DMA Website 30 Tage | 6921282912902 | Website | ungenutzt |
+| DMA Website 30 Tage | 6921282912902 | Website | seit 11.12.2026 eingeschlossen in "Warm" 52545828844306 (vorher ungenutzt, Größe laut Meta am 11.12. nur 20, füllt sich vermutlich erst) |
 | 4 Lookalikes DE 1 % vom 10.10.2026 | 52531371958106, 52531371957506, 52531371957306, 52531371957106 | Lookalike | ungenutzt |
+| 4 Lookalikes vom 11.12.2026 08:56 (von Meta selbst angelegt, siehe Abschnitt "Warm") | 52545828885706, 52545828886106, 52545828885906, 52545828886306 | Lookalike | ungenutzt, hängen an keiner Anzeigengruppe |
 
 Dazu ältere Zielgruppen von 2018 bis 2024, ungenutzt. Die Retargeting-Zielgruppen heißen und sind "Augsburg": für Landsberg gibt es kein eigenes Retargeting.
 
@@ -262,6 +263,45 @@ Auffällig: Audience Network zeigt 2.433 Impressionen an nur 176 Konten (Frequen
 
 Gutschein-Seite am 11.12.2026 gelesen: Pakete 49 €, 99 €, 199 €, 399 €, Wertgutschein 20 bis 500 €. Die Seite zeigt beim Paket 99 € "Du sparst 59 €". Die Anzeigentexte nennen keine Ersparnis. In Notion "Preise & Angebote" (Stand 02.11.2026) stehen keine Gutscheine, dort steht All You Can Dance 79 € je Monat und Foundation 69 € ab 01.12.2026.
 
+## Gutschein-Kampagne: Anzeigengruppe "Warm" und überarbeitete Fassungen (11.12.2026)
+
+Freigabe Damian 11.12.2026 08:52, wörtlich: "überarbeite die anzeigen. und ja." (ja = Anzeigengruppe "Warm" live, überarbeiten = neue Fassungen als Entwurf).
+
+**Anzeigengruppe "Warm" (LIVE seit 11.12.2026 08:56):**
+
+| Objekt | ID | Stand zurückgelesen 11.12. 09:02 |
+| --- | --- | --- |
+| Anzeigengruppe "Gutscheine - Warm - Augsburg + Landsberg 25km" | 52545828844306 | status ACTIVE, effective_status ACTIVE, Start 11.12.2026 08:56, Ende 22.12.2026 23:59, Optimierung LANDING_PAGE_VIEWS, Ziel Website, kein eigenes Budget (Kampagnenbudget) |
+| Anzeige "Gutscheine 2026-12 - Geschenkbox Weihnachten - Warm" | 52545828856106 | ACTIVE, von Meta genehmigt 08:59, Creative 4145171675618193 |
+| Anzeige "Gutscheine 2026-12 - Static Teenager - Warm" | 52545828859506 | ACTIVE, genehmigt 09:01, Creative 1657219819474547 |
+| Anzeige "Gutscheine 2026-12 - Static Bestie - Warm" | 52545828862906 | ACTIVE, genehmigt 08:59, Creative 2249470892275354 |
+| Anzeige "Gutscheine 2026-12 - Static Tanzen schenken - Warm" | 52545828863706 | ACTIVE, genehmigt 08:59, Creative 1532149962099209 |
+
+- Zielgruppe: Augsburg plus 25 km und Landsberg am Lech plus 25 km, 18 bis 65, eingeschlossen 6921284432902 (Instagram-Interaktionen 90 Tage, 19.600 bis 23.100), 6921286024902 (Facebook-Interaktionen 90 Tage, 1.000 bis 1.100), 6921283772102 (Video Views 50 %, 1.000), 6921282912902 (Website 30 Tage, 20), 52530653307506 (Mitgliederliste, 1.000). Keine Ausschlüsse. Größen sind die Angaben von Meta je Liste, Überschneidungen und der Ortsfilter sind nicht abgezogen. Eine Reichweitenschätzung für die Anzeigengruppe liefert der Connector nicht: fehlt.
+- Advantage-Zielgruppe AUS (advantage_audience 0, Grund CUSTOM_AUDIENCE_ONLY) und Advantage Custom Audience AUS (targeting_relaxation_types custom_audience 0, lookalike 0). Sonst liefert Meta auch an Leute außerhalb der Listen und die Gruppe wäre nicht warm. Die kalte Gruppe 52545430206506 hat die Advantage-Zielgruppe weiter an.
+- Achtung: Meta setzt beim Anlegen "Advantage+ custom audience" von selbst auf An. Deshalb gab es um 08:56 eine zweite Veröffentlichung nur für die Anzeigengruppe (Aus). In der Minute dazwischen hat Meta 4 Lookalike-Zielgruppen selbst angelegt (52545828885706, 52545828886106, 52545828885906, 52545828886306). Sie hängen an nichts, nicht gelöscht.
+- Platzierungen: Facebook, Instagram, Threads, alle Positionen. Audience Network ist nicht dabei (in der kalten Gruppe Frequenz 13,82). Folge: manuelle Platzierungen statt Advantage-Platzierungen.
+- Standort-Arten: gesendet home und recent, live zeigt Meta zusätzlich frequently_in (wie bei der kalten Gruppe).
+- UTM: gleiche Creatives, `utm_content={{ad.name}}`. Die Anzeigennamen enden auf "- Warm", in WooCommerce sind warme Käufe also am utm_content erkennbar.
+- Kampagnenbudget unverändert 50 € je Tag für beide Gruppen zusammen, Meta verteilt selbst. Ende unverändert 22.12.2026 23:59.
+- Neue Gruppe ist in der Lernphase. Prüfen am 14.12.2026: Verteilung der Ausgaben kalt gegen warm, Frequenz warm (Startwert für Retargeting 6,0), Warenkorb, Kasse, Käufe, Bestellungen mit utm_content "Warm".
+
+**Überarbeitete Fassungen (ENTWURF, nicht live, je Hook eine Anzeige in der kalten und eine in der warmen Gruppe):**
+
+| Hook | Creative | Anzeige kalt (52545430206506) | Anzeige warm (52545828844306) | Bild Feed (Hash) | Bild Story (Hash) |
+| --- | --- | --- | --- | --- | --- |
+| V2 Geschenkbox Preisanker | 2481120522297421 | 52545829353106 | 52545829385306 | 60b7bc21f4edb6e94964450056969f52 | 23f9cd3d5e099ca2638660302c07594e |
+| V2 Teenager Preisanker | 1695927788775378 | 52545829360706 | 52545829385506 | ef4b265ed3ef650d398cea093d7246a3 | 4862a28954f08747d9f28fa2e0d13fbb |
+| V2 Bestie Friend Pass | 2681050468992579 | 52545829363506 | 52545829385706 | 09e4547891c8c7714a328f90584198a4 | 28fb2e143b360638b0fcdb3b5f384c5a |
+| V2 Sofort per Mail (ersetzt den Hook "Tanzen schenken!") | 1124466787080520 | 52545829374506 | 52545829385906 | 3c9115637027dc1bb3c0f6d1b5877fd9 | 4b7dbd38d89e356743759bc9a6a549bc |
+
+- Texte, Quellen jeder Zahl, Motive und Vorschau-Links: `freigaben/2026-12-11-gutschein-ueberarbeitet/` (Datei `texte-und-vorschau.md`).
+- Aufbau: Kaufgrund im ersten Satz, 3 kurze Blöcke, Preisanker, Frist Weihnachten und Abholtag 23.12. Link, UTM, Button, Seite, Instagram wie bisher. KI-Kennzeichnung OPT_IN bei allen vier, Advantage+ Creative Anpassungen aus.
+- Ersparnis nur im Wortlaut der Gutschein-Seite (Preisfeld, Attribut data-save): Paket 49 € "Du sparst bis zu 30 €", Paket 99 € "Du sparst 59 €", Paket 199 € "Du sparst 196 €, Friend Pass inklusive", Paket 399 € "Du sparst 312 €, Friend Pass inklusive". Verwendet: 59 € und 196 €. Ein Statt-Preis steht nicht auf der Seite, nur das Musterbild des PDF zeigt "Wert 158 €". In Notion steht keine dieser Zahlen.
+- Nicht verwendet: "einlösbar auch schon im Dezember" (Studios 24.12.2026 bis 10.01.2027 zu).
+- Veröffentlichen nur mit object_ids genau der gewünschten Anzeigen. Beim Veröffentlichen einer neuen Fassung die alte Fassung desselben Hooks pausieren, sonst teilen sich 8 Anzeigen je Gruppe 50 € je Tag.
+- Entwürfe im Konto am 11.12. 09:02: diese 8 Anzeigen und der alte Entwurf an Landsberg Cold 52537508895906 (unverändert, Zeitstempel gleich).
+
 ## Änderungen
 
 - 09.12.2026: Entwurf Kampagne 52545430177106 mit Anzeigengruppe 52545430206506 und Anzeige 52545430286506 angelegt (nicht veröffentlicht), Creative 4145171675618193, 1 Bild hochgeladen. An bestehenden Kampagnen, Zielgruppen und am Pixel nichts geändert.
@@ -270,6 +310,11 @@ Gutschein-Seite am 11.12.2026 gelesen: Pakete 49 €, 99 €, 199 €, 399 €, 
 - 09.12.2026 19:51: Anzeigengruppe 52545430206506 (Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg"): **Startzeit alt 10.12.2026 06:00, neu 09.12.2026 19:55**. Nur die Startzeit. Ende 22.12.2026 23:59, Tagesbudget 30 €, Zielgruppe, Text, Bild, Platzierungen unverändert (zurückgelesen). Freigabe Damian 09.12.2026: "Starte die Kampagne schon heute". Die Startzeit steht an der Anzeigengruppe, an der Kampagne ist sie nur lesbar (abgeleitet). Weg: ads_update_entity (gestaged), dann ads_activate_entity mit object_ids genau dieser Anzeigengruppe. Zweite Änderung an dieser Kampagne am selben Tag (7-Tage-Regel nicht eingehalten, auf Damians ausdrückliches Wort, Kampagne hatte noch nie geliefert). Nächste Änderung frühestens 16.12.2026. Prüfdatum bleibt 14.12.2026. Alle anderen Kampagnen unverändert.
 
 - 10.12.2026 19:10: Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg": drei Anzeigen als ENTWURF in Anzeigengruppe 52545430206506 angelegt (52545754868506 Static Teenager, 52545754881706 Static Bestie, 52545754885906 Static Tanzen schenken), 3 Creatives, 6 Bilder hochgeladen. Nichts veröffentlicht, live nichts geändert (Aktivitätsprotokoll 10.12. leer). Reel DgxKzZCKTEO nicht angelegt (Berechtigung instagram_basic fehlt). Zählt nicht für die 7-Tage-Regel, solange nichts veröffentlicht ist. Das Veröffentlichen neuer Anzeigen wäre eine Änderung an der Kampagne vor dem 16.12.2026.
+
+- 10.12.2026 20:11 und 20:27 (Nachtrag am 11.12. aus Postfach und Konto, vom Manager umgesetzt): Kampagne 52545430177106 Tagesbudget alt 30 €, neu 50 € (Damian: "Kampagnenbudget gerne auf 50-100€ Stellen"). Drei Static Ads 52545754868506, 52545754881706, 52545754885906 veröffentlicht (Damian: "A").
+
+- 11.12.2026 08:56: Kampagne 52545430177106 "Gutscheine 2026-12 - Augsburg + Landsberg": **neue Anzeigengruppe "Gutscheine - Warm - Augsburg + Landsberg 25km" 52545828844306 mit 4 Anzeigen (52545828856106, 52545828859506, 52545828862906, 52545828863706) angelegt und veröffentlicht (ACTIVE).** Alt: 1 Anzeigengruppe, 4 Anzeigen. Neu: 2 Anzeigengruppen, 8 Anzeigen. Gleiche Creatives, Zielgruppe nur die 5 vorhandenen Listen, Audience Network nicht dabei, Advantage-Zielgruppe und Advantage Custom Audience aus (zweite Veröffentlichung 08:56 nur für die neue Anzeigengruppe). Kampagnenbudget 50 € je Tag, Ende 22.12.2026 23:59, kalte Anzeigengruppe 52545430206506 und ihre 4 Anzeigen unverändert (zurückgelesen, gleiche Zeitstempel). Freigabe Damian 11.12.2026: "überarbeite die anzeigen. und ja.". Regelhinweis: dritte Änderung an dieser Kampagne in 3 Tagen, 7-Tage-Regel nicht eingehalten, auf Damians ausdrückliches Wort. Nächste Änderung nach der Regel frühestens 18.12.2026, Prüfdatum 14.12.2026.
+- 11.12.2026 09:00: 4 Creatives und 8 Anzeigen als ENTWURF angelegt (überarbeitete Fassungen, IDs im Abschnitt oben), 8 Bilder hochgeladen. Nichts davon veröffentlicht. Zählt nicht für die 7-Tage-Regel, solange nichts veröffentlicht ist.
 
 ## Notizen von Damian
 
