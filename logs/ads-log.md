@@ -95,3 +95,14 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 
 ### 2026-12-11 09:48 | Manager | Tausch der Gutschein-Anzeigen (Damian: A)
 - Veröffentlicht 09:47: 8 Fassungen V2 (4 kalt, 4 warm). Pausiert: die 8 alten Fassungen. Nichts gelöscht, Budget und Laufzeit unverändert.
+
+### 2026-12-12 08:00 | Ads-Agent | AUSWERTUNG (Gutschein-Kampagne: "Warm" liefert kaum) | Status: TEILWEISE
+
+- Auftrag Manager: Zahlen 11.12. und 12.12. je Anzeigengruppe und Anzeige, Ursache für die schwache Auslieferung von "Warm" 52545828844306, höchstens 2 Vorschläge, Stichprobe Konto. Nur gelesen, nur Konto 301180716. Nichts geändert, nichts angelegt.
+- Zahlen 11.12.: Kampagne 49,40 € (13.162 Impressionen, 156 Link-Klicks, 133 Seitenaufrufe), davon Kalt 48,82 €, Warm 0,58 € (221 Impressionen, Reichweite 179, 1 Klick). 12.12. bis 07:55: Kalt 10,03 €, Warm 0,05 € (14 Impressionen). Seit 09.12.: 108,47 €, 28.810 Impressionen, Reichweite 18.830, 329 Link-Klicks, 290 Seitenaufrufe (0,37 €), 0 Warenkorb, 0 Kasse, 0 Käufe laut Meta.
+- Belegt: kein Fehler, Warm ACTIVE und in der Lernphase (2 Ergebnisse). Kampagnenbudget ohne Mindestausgabe je Gruppe, 98,8 % gingen an Kalt, Tagesbudget voll verbraucht. Alle 5 Listen ACTIVE (Video Views Code 441, Website 30 Tage zeigt 20). Warm lief zu 91 % in Facebook Reels, auf Instagram 13 Impressionen in zwei Tagen. Seit 11.12. 09:53 keine Änderung im Aktivitätsprotokoll.
+- Vermutung: nutzbare Zielgruppe nach Ortsfilter klein, Kalt deckt dieselben Personen ab und gewinnt. Nicht prüfbar: Größe der Anzeigengruppe, Überschneidung, Wirkung des Ortsfilters (Connector liefert keine Schätzung). Deshalb TEILWEISE.
+- Vorschläge an den Manager (Freigabe nötig): 1. Mindestausgabe Warm 10 € je Tag. 2. Nur falls das nach 24 Stunden unter 3 € bleibt: die 5 Listen in Kalt ausschließen.
+- Stichprobe Konto: gestern 49,40 € im ganzen Konto, gleich der Gutschein-Kampagne. Sonst läuft nichts (RETARGETING 52531368657106 steht auf aktiv, Lieferung "completed" seit 30.11.). Entwürfe: nur der alte an Landsberg Cold 52537508895906.
+- Auffällig: die 4 warmen V2-Anzeigen tragen andere Creative-IDs als im Playbook notiert (gleiche Überschrift, Link, UTM). Audience Network in Kalt weiter mit Frequenz rund 13,6. Aktivitätsprotokoll ungefiltert nicht bis zum Ende durchgeblättert (kleine Seiten), dafür nach budget, targeting, ad_set und nach der warmen Gruppe gefiltert gelesen.
+- Playbook ergänzt: Abschnitt "Auswertung 12.12.2026", Nachtrag zu den Creative-IDs, Feldnamen.

@@ -132,6 +132,8 @@ Dazu ältere Zielgruppen von 2018 bis 2024, ungenutzt. Die Retargeting-Zielgrupp
 
 amount_spent (Alias spend), impressions, reach, frequency, link_click, clicks, landing_page_view, results, cost_per_result, lead, omni_purchase, cpm, ctr, status, effective_status, delivery, objective, daily_budget, lifetime_budget, start_time, stop_time (Kampagne), end_time (Anzeigengruppe), updated_time, optimization_goal, promoted_object, targeting, learning_stage_info, attribution_setting, creative_id. Filter auf Kampagne: `campaign.id` mit IN. Sortierung als ein Wort, zum Beispiel `amount_spent_descending`. ads_get_dataset_stats: Zeit als Unix-Sekunden, höchstens 28 Tage zurück.
 
+Zusätzlich geprüft 12.12.2026: omni_add_to_cart (Warenkorb), omni_initiated_checkout (Kasse), omni_view_content, unique_link_click, delivery_sub_status, bid_strategy, bid_amount, billing_event, budget_remaining, daily_min_spend_target, daily_spend_cap, pacing_type, created_time (alle Anzeigengruppe, teils auch Kampagne). `campaign.id` meldet ads_get_field_context als unbekannt, der Filter mit IN funktioniert trotzdem. Breakdowns, die funktionieren: publisher_platform mit platform_position, hourly_stats_aggregated_by_advertiser_time_zone (mit time_increment "1"). Zielgruppen: ads_get_custom_audience (Größe, delivery_status, operation_status_code), ads_get_custom_audience_adsets (wo eine Liste hängt). Aktivitätsprotokoll liefert kleine Seiten, auch leere mit next_cursor: mit event_category (budget, targeting, ad_set) oder object_id filtern.
+
 ### Offene Punkte an den Anzeigentexten (vor jedem Neustart gegen Notion "Preise & Angebote" prüfen)
 
 - Alle Deal-Anzeigen: "nur bis 30.11." abgelaufen.
@@ -301,6 +303,50 @@ Freigabe Damian 11.12.2026 08:52, wörtlich: "überarbeite die anzeigen. und ja.
 - Nicht verwendet: "einlösbar auch schon im Dezember" (Studios 24.12.2026 bis 10.01.2027 zu).
 - Veröffentlichen nur mit object_ids genau der gewünschten Anzeigen. Beim Veröffentlichen einer neuen Fassung die alte Fassung desselben Hooks pausieren, sonst teilen sich 8 Anzeigen je Gruppe 50 € je Tag.
 - Entwürfe im Konto am 11.12. 09:02: diese 8 Anzeigen und der alte Entwurf an Landsberg Cold 52537508895906 (unverändert, Zeitstempel gleich).
+- Nachtrag 12.12.2026: Die 8 Fassungen V2 sind seit 11.12. 09:47 live (Manager, Damian: "A"), die 8 alten Fassungen pausiert. Die 4 warmen V2-Anzeigen tragen live eigene Creatives, nicht die aus der Tabelle: 52545829385306 Creative 1054210534387956 (Geschenkbox), 52545829385506 Creative 3812126715610100 (Teenager), 52545829385706 Creative 1198429382744523 (Bestie), 52545829385906 Creative 1133412962905504 (Sofort per Mail). Überschrift, Link, Button und UTM gleich. Die kalten V2-Anzeigen tragen die Creatives aus der Tabelle.
+
+### Auswertung 12.12.2026 07:55: "Warm" liefert kaum (nur gelesen, nichts geändert)
+
+Zahlen (Konto-Zeitzone, 12.12. bis 07:55):
+
+| Zeitraum | Gruppe | Ausgaben | Impressionen | Reichweite | Frequenz | Link-Klicks | Seitenaufrufe |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11.12. | Kampagne | 49,40 € | 13.162 | 9.359 | 1,41 | 156 | 133 |
+| 11.12. | Kalt 52545430206506 | 48,82 € | 12.941 | 9.216 | 1,40 | 155 | 132 |
+| 11.12. | Warm 52545828844306 | 0,58 € | 221 | 179 | 1,23 | 1 | 1 |
+| 12.12. bis 07:55 | Kalt | 10,03 € | 2.430 | 2.151 | 1,13 | 25 | 23 |
+| 12.12. bis 07:55 | Warm | 0,05 € | 14 | 14 | 1,00 | 1 | 1 |
+| 09.12. bis 12.12. 07:55 | Kampagne | 108,47 € | 28.810 | 18.830 | 1,53 | 329 | 290 (0,37 €) |
+
+Warenkorb, Kasse, Käufe laut Meta: in allen Zeilen 0. Tage: 09.12. 10,63 €, 10.12. 38,32 €, 11.12. 49,40 €.
+
+Belegt:
+- Kein Fehler, keine Sperre: ads_get_errors leer. Warm status ACTIVE, Lieferung active, Unterstatus in_learning_phase, learning_stage_info LEARNING mit 2 Ergebnissen, letzte wesentliche Änderung laut Meta 11.12. 08:57:07 (der Anzeigentausch 09:47 zählt dort nicht). Alle 4 warmen V2-Anzeigen 09:49 bis 09:50 genehmigt, je ein Eintrag "Started delivery" (10:10, 10:36, 18:35, 19:44).
+- Budget: Kampagnenbudget 50 € je Tag, Gebot "Highest volume", kein Gebotslimit, an beiden Anzeigengruppen weder Mindestausgabe (daily_min_spend_target) noch Obergrenze (daily_spend_cap). Die Kampagne hat am 11.12. 49,40 € von 50 € ausgegeben, davon 98,8 % kalt. Warm ist also nicht blockiert, es bekommt keinen Anteil.
+- Stundenwerte 11.12.: höchster Wert Warm 46 Impressionen (22 Uhr). Von 10:00 bis 13:59 gab Kalt nach dem Anzeigentausch nur 1,64 € aus (bis 09:59 waren erst 14,92 € weg), Warm in derselben Zeit 0,09 € und 32 Impressionen. Freies Budget allein hat Warm also nicht anlaufen lassen.
+- Listen (alle Lieferstatus ACTIVE): Instagram-Interaktionen 19.900 bis 23.400 (Code 200), Facebook-Interaktionen 1.000 bis 1.100 (200), Video Views 50 % 1.000 (Code 441 ohne Text, zuletzt aktualisiert 11.12. 16:58), Website 30 Tage 20 (200, zuletzt aktualisiert 08.03.2026, hängt nur an Warm), Mitgliederliste 1.000 (200, Stand 07.10.2026). Bei 1.000 und 20 sind Unter- und Obergrenze gleich. Der Pixel zählt rund 28.000 PageViews in 28 Tagen, die 20 können also nicht die echte Besucherzahl sein.
+- Platzierungen Warm 11. und 12.12. (235 Impressionen): Facebook Reels Overlay 167 (71 %), Facebook Reels 46 (20 %), Instagram zusammen 13 (5,5 %). Kalt im selben Zeitraum: Instagram 7.593 von 15.371 (49 %). Warm erreicht auf Instagram fast niemanden, obwohl die größte Liste eine Instagram-Liste ist.
+- Aktivitätsprotokoll seit 11.12. 08:50: 08:56 Warm angelegt, Advantage Custom Audience aus, 08:57 aktiv, Gebot automatisch. 09:47 bis 09:53 Tausch der 8 Anzeigen. Danach nur Liefermeldungen von Meta und 23:43 eine Abbuchung 38,21 €. Kategorien budget, targeting, ad_set vollständig gelesen: keine weitere Änderung.
+- Meta-Hilfe zum Kampagnenbudget: Anzeigengruppen mit der größten Zielgruppe bekommen voraussichtlich das meiste Budget, ohne Mindestausgabe geht es dorthin, wo es kurzfristig am günstigsten ist. Eine Mindestausgabe ist ein Zielwert, keine Garantie.
+- Opportunity Score Konto 96, einzige Empfehlung betrifft Kalt (Bild und Video mischen). Zu Warm nichts.
+
+Vermutung (nicht belegbar über den Connector):
+- Die nutzbare Zielgruppe (Listen, davon nur 25 km um Augsburg und Landsberg, 18 bis 65) ist deutlich kleiner als die Summe der Listen (höchstens rund 26.500 vor Überschneidung und Ortsfilter).
+- Kalt deckt dieselben Personen ab (gleiche Region, Advantage-Zielgruppe an, Lernphase fertig). Meta lässt je Person nur eine Anzeige des Kontos in die Auktion, Kalt gewinnt. Die warmen Personen sehen die Gutscheine dann vermutlich trotzdem, nur über Kalt.
+- Code 441 heißt nach meiner Kenntnis "Liste wird gerade befüllt". Der Connector liefert dazu keinen Text.
+- Website 30 Tage war seit 03/2026 ungenutzt und füllt sich erst seit 11.12.
+
+Nicht prüfbar: geschätzte Größe der Anzeigengruppe (keine Reichweitenschätzung im Connector), Überschneidung der Listen untereinander und mit Kalt, Anteil der Listen im Ortsfilter, aus welcher Liste die 179 erreichten Personen stammen.
+
+Vorschläge (nicht umgesetzt, Freigabe nötig):
+1. Mindestausgabe für Warm 10 € je Tag (Feld daily_min_spend_target an 52545828844306, sonst nichts, Kampagnenbudget bleibt 50 €). Ob ads_update_entity das Feld schreibend annimmt, ist nicht geprüft.
+2. Nur wenn Warm 24 Stunden nach 1 unter 3 € bleibt: die 5 Listen in Kalt 52545430206506 ausschließen. Startet bei Kalt vermutlich die Lernphase neu.
+
+Weitere Beobachtungen:
+- Meta legt zu Anzeigen mit zwei Bildformaten eigene Unterobjekte an ("<Anzeigenname>_Group_1", zum Beispiel 52545839547506). Sie tauchen nur im Aktivitätsprotokoll auf, nicht in der Anzeigenliste.
+- Audience Network in Kalt läuft weiter: 11. und 12.12. 1.946 Impressionen an 149 Konten für 1,58 € (Frequenz rund 13,6).
+- Frequenz je Anzeige seit 09.12.: alle aktiven Anzeigen 1,02 bis 1,23. Über 3,0 nur zwei pausierte alte Fassungen (Tanzen schenken 4,90, Teenager 4,24).
+- Entwürfe im Konto 12.12.: nur der alte an Landsberg Cold 52537508895906 (unverändert).
 
 ## Änderungen
 
