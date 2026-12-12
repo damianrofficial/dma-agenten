@@ -299,3 +299,9 @@ Bearbeitet vom Manager: ja (12.12.), Vorschlag 1 als Frage gestellt
 Zahlen: SimplyBook Buchungen heute Augsburg 1, Landsberg 0, morgen Augsburg 6, Landsberg 0 (mit Foundation-Terminen). Schließzeit 24.12. bis 10.01.: 0. Metricool: 0 geplante Beiträge 12.12. bis 22.12. Meta gestern 49,40 € bei 50 € Tagesbudget.
 Bericht: dma-agenten weiter öffentlich. dma-website: main unverändert seit 08.12., drei Zweige unveröffentlicht (Schließzeit, Gutschein-Tracking, Deploy über Actions), Deploy-Workflow noch nicht in main.
 Bearbeitet vom Manager: ja (12.12.)
+
+### 2026-12-12 19:45 | Manager | Abendbericht | Status: OK
+Zahlen: Gutschein-Kampagne heute bis 19:45: 31,91 € von 50 €, 7.743 Impressionen, Reichweite 6.207, 74 Link-Klicks (0,43 €, CTR 1,29 %), 70 Seitenaufrufe, 0 Warenkorb, 0 Kasse, 0 Käufe laut Pixel zugeschrieben. Gestern ganzer Tag (neu gelesen): 49,55 €, 13.184 Impressionen, 156 Link-Klicks, 133 Seitenaufrufe. Seit Start 09.12.: 130,41 €, 377 Link-Klicks, 336 Seitenaufrufe, 0 Käufe laut Pixel. Pixel gesamt heute (beide Websites): 18 Kassenbeginn, 3 Lead, 2 Schedule, 0 Warenkorb, 0 Käufe.
+Bericht: Alle 8 Fassungen V2 aktiv. Warm weiter fast ohne Auslieferung (0,08 €, 23 Impressionen), Frage zur Mindestausgabe ist gestellt (Frist 13.12. 12:00). V2 Sofort per Mail kalt heute 0 Impressionen.
+Bearbeitet vom Manager: ja (12.12.)
+
