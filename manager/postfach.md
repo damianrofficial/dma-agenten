@@ -87,6 +87,8 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - 11.12.2026 09:59 | Damian: "Deploy über GitHub Actions einrichten" | Umsetzung: Web-Agent AENDERUNG, Zweig web/2026-12-11-deploy-actions in dma-website (206b825), Deploy nur per Knopf und nur von main, Probelauf vorbelegt. Nicht gemergt, kein Deploy. Secrets legt Damian an.
 
+- 13.12.2026 | Damian: "Es war aber nur 1 Verkauf. In Höhe von 399€" | Umsetzung: Pixel geprüft. Die 3 Purchase-Ereignisse vom 13.12. liegen alle in der Stunde ab 10:00, Adresse dma.dance, 1 aus dem Browser und 2 vom Server, also ein Kauf dreifach gemeldet. Meta schreibt ihn der Anzeige nicht zu (Stand 21:05). Ab jetzt gilt: Rohzahl Purchase im Pixel ist keine Zahl der Verkäufe, im Abendbericht wird sie als Ereignisse ausgewiesen. Echte Verkäufe seit Kampagnenstart laut Damian: 1 (399 €, 13.12.). Für den Web-Agenten am 14.12.: klären, warum der Server zwei Purchase sendet.
+
 ## Aufträge der Leitungen
 
 Format: `- TT.MM. HH:MM | Standort | Rolle | Stichwort | Einordnung | Status`
