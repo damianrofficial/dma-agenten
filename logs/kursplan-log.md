@@ -52,3 +52,15 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Stand vorher und Soll-Text im Playbook, Abschnitt "Foundation-Preis Augsburg". Preisangabe steht je Service an einer Stelle.
 - Befund: update_service kann recurring_settings, limit_booking und tax_id nicht mitgeben, Erhalt beim Schreiben ungeprüft.
 - Nichts in SimplyBook geändert.
+
+### 2026-12-14 | WOCHE | Stufe 1 | Status: OK
+
+- Konto geprüft (dmadancecenter, DMA Dance Studios). Nur gelesen, nichts gesperrt, nichts geändert.
+- KW 50 (07.12. bis 13.12.): Augsburg 43 Buchungen, davon 11 Foundation-Termine, erste Foundation-Termine 0, Probestunden 32. Landsberg 17.
+- KW 51 (Stand 14.12. früh): Augsburg 21, Landsberg 10, keine Foundation. Stärkste Class 182 Contemporary Beginner Augsburg mit 6. KW 52 bis 23.12.: je Standort 1.
+- Zulauf Anlagetag 07.12. bis 13.12.: Augsburg 33 (darin 1 Foundation-Anmeldung mit 4 Terminen), Landsberg 17.
+- Methode erster Foundation-Termin festgelegt (über das Anlagedatum, Playbook). Dafür 11 Datensätze gelesen (153 am 09.12., 139 am 07.12.), nur Anlagetag ausgewertet, nichts notiert.
+- Befund: created_date_to wird ignoriert, created_date_from zählt genau einen Tag. Zulauf ab jetzt je Tag. Die Zulaufzahl vom 08.12. war vermutlich nur der 01.12.
+- Schließzeit: 36 von 36 Sperren stehen, 0 Buchungen. Steuersatz 139 und 153 weiter leer.
+- Notion und Online-Stundenplan unverändert. Neu: Foundation in SimplyBook jede Woche buchbar (Notion: nur Starttermin alle vier Wochen), Starts 15.12. bis 23.12. möglich mit Folgeterminen in der Schließzeit.
+- Playbook ergänzt (Zählweise, Methode Foundation, Ist-Stand 14.12.).

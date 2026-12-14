@@ -106,3 +106,17 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Stichprobe Konto: gestern 49,40 € im ganzen Konto, gleich der Gutschein-Kampagne. Sonst läuft nichts (RETARGETING 52531368657106 steht auf aktiv, Lieferung "completed" seit 30.11.). Entwürfe: nur der alte an Landsberg Cold 52537508895906.
 - Auffällig: die 4 warmen V2-Anzeigen tragen andere Creative-IDs als im Playbook notiert (gleiche Überschrift, Link, UTM). Audience Network in Kalt weiter mit Frequenz rund 13,6. Aktivitätsprotokoll ungefiltert nicht bis zum Ende durchgeblättert (kleine Seiten), dafür nach budget, targeting, ad_set und nach der warmen Gruppe gefiltert gelesen.
 - Playbook ergänzt: Abschnitt "Auswertung 12.12.2026", Nachtrag zu den Creative-IDs, Feldnamen.
+
+### 2026-12-14 08:10 | Ads-Agent | AUSWERTUNG (Montag, KW 50, Gutschein-Kampagne) | Status: TEILWEISE
+
+- Auftrag Manager: KW 50 im Konto, Gutschein-Kampagne je Gruppe und Anzeige, alt gegen V2, Warm, Pixel je Tag und Adresse, Rechnung gegen 1 belegten Verkauf (399 €), höchstens 2 Vorschläge. Nur gelesen, nur Konto 301180716. Nichts geändert, nichts angelegt.
+- KW 50 Konto: 210,57 € (09.12. 10,63 €, 10.12. 38,32 €, 11.12. 49,56 €, 12.12. 48,74 €, 13.12. 63,32 €, 07. und 08.12. 0 €), alles Gutschein-Kampagne 52545430177106, Probestunden-Werbung 0 €. 525 Seitenaufrufe, 0,40 €. Standorte nicht trennbar. KW 46 bis 49: 2.360,36 €, 2.279,58 €, 2.118,78 €, 65,26 €.
+- Kampagne 09.12. bis 14.12. 07:52: 216,06 €, 55.783 Impressionen, Reichweite 31.679, Frequenz 1,76, 594 Link-Klicks, 1,06 %, 540 Seitenaufrufe, 0,40 €. Kalt 214,41 €, Warm 1,65 €. Warenkorb, Kasse, Käufe laut Meta auf jeder Ebene 0. Der Kauf vom 13.12. ist keiner Anzeige zugeschrieben (Fenster 7 Tage Klick plus 1 Tag Ansicht).
+- Alt gegen V2 (Kalt): alt 63,87 €, 1,11 % Klickrate, 0,36 € je Seitenaufruf, CPM 3,49 €. V2 150,54 €, 1,04 %, 0,42 €, CPM 4,08 €. Kein belegbarer Vorteil von V2 bei Klicks, Verkäufe laut Meta beide 0. Kein paralleler Test.
+- Warm: 0,58 €, 0,15 €, 0,90 €, 0,02 € je Tag, zusammen 1,65 € (0,76 %), Lernphase, 97 % Facebook. Unverändert schwach. Mindestausgabe nicht erneut vorgeschlagen (keine neuen Zahlen).
+- Pixel 07.12. bis 13.12. (Ereignisse, unsere Tage): PageView 7.977, ViewContent 1.317, AddToCart 29, InitiateCheckout 261, Purchase 7. Neu: jedes Ereignis kommt rund dreifach (Browser 1, Server 2). InitiateCheckout dma.dance 34, probestunde.dma.dance 172, ohne Adresse 55. Seit Kampagnenstart auf dma.dance rund 2 Warenkörbe, 2 Kassenbeginne, 1 Kauf.
+- Rechnung: 216,06 € gegen 399 € (Paket "8 Monate Dance Flat" kostet laut Gutschein-Seite 399 €, Paket oder Wertgutschein zeigt nur WooCommerce). Rest bei 50 € je Tag rund 445 €, Endstand rund 660 €.
+- Vorschläge an den Manager (Freigabe nötig): zuerst Bestellung vom 13.12. auf utm_source prüfen. Ohne meta: Tagesbudget 50 auf 30 € (Regelhinweis 7-Tage-Regel und Lernphase Warm). Mit meta: nichts ändern.
+- Aktivitätsprotokoll seit 12.12. 07:00: nur zwei Abbuchungen, keine Änderung. Frequenz aktive Anzeigen 1,02 bis 1,57, Audience Network 12,50 bei 1,89 €.
+- TEILWEISE, weil: Käufe je Attributionsfenster getrennt liefert der Connector nicht, Pixel nach URL kam leer, Aufteilung nach Adresse deckt nicht alle Ereignisse ab, PageView und ViewContent nach Adresse nur als Summe, Herkunft des Verkaufs nur in WooCommerce prüfbar.
+- Playbook ergänzt: Abschnitt "Auswertung 14.12.2026", Nachtrag Messung, Feldnamen.

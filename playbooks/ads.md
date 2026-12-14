@@ -111,6 +111,7 @@ Stand 08.12.2026 (gelesen über den Connector):
 - Klicks gegen Seitenaufrufe: 12.473 Link-Klicks, aber nur 828 Landing-Page-Views in den Lead-Kampagnen (6,6 %). Entweder gehen die meisten Klicks nicht auf die Website (Profil, "Link in Bio" im Text) oder der Pixel lädt nach dem Klick meist nicht (Einwilligung, Ladezeit). Ursache fehlt.
 - Zielseiten je Anzeige: liefert der Connector nicht (link_url und object_story_spec kommen leer zurück): fehlt. UTM-Anhang der neueren Anzeigen: `utm_source=meta&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}`.
 - Seite und Profil der Anzeigen: Facebook-Seite 262952680387443, Instagram-Konto 17841402085789478.
+- Nachtrag 14.12.2026: Der Pixel meldet jedes Ereignis rund dreifach (1 Browser, 2 Server, bei allen Ereignisarten). Rohzahlen sind "Ereignisse". Für echte Zahlen den Filter event_source WEB_ONLY nehmen. ViewContent feuert nur auf probestunde.dma.dance, auf dma.dance feuern PageView, AddToCart, InitiateCheckout, Purchase. Details im Abschnitt "Auswertung 14.12.2026".
 
 ### Zielgruppen (Custom Audiences, nur Namen und IDs, keine Personendaten gelesen)
 
@@ -133,6 +134,8 @@ Dazu ältere Zielgruppen von 2018 bis 2024, ungenutzt. Die Retargeting-Zielgrupp
 amount_spent (Alias spend), impressions, reach, frequency, link_click, clicks, landing_page_view, results, cost_per_result, lead, omni_purchase, cpm, ctr, status, effective_status, delivery, objective, daily_budget, lifetime_budget, start_time, stop_time (Kampagne), end_time (Anzeigengruppe), updated_time, optimization_goal, promoted_object, targeting, learning_stage_info, attribution_setting, creative_id. Filter auf Kampagne: `campaign.id` mit IN. Sortierung als ein Wort, zum Beispiel `amount_spent_descending`. ads_get_dataset_stats: Zeit als Unix-Sekunden, höchstens 28 Tage zurück.
 
 Zusätzlich geprüft 12.12.2026: omni_add_to_cart (Warenkorb), omni_initiated_checkout (Kasse), omni_view_content, unique_link_click, delivery_sub_status, bid_strategy, bid_amount, billing_event, budget_remaining, daily_min_spend_target, daily_spend_cap, pacing_type, created_time (alle Anzeigengruppe, teils auch Kampagne). `campaign.id` meldet ads_get_field_context als unbekannt, der Filter mit IN funktioniert trotzdem. Breakdowns, die funktionieren: publisher_platform mit platform_position, hourly_stats_aggregated_by_advertiser_time_zone (mit time_increment "1"). Zielgruppen: ads_get_custom_audience (Größe, delivery_status, operation_status_code), ads_get_custom_audience_adsets (wo eine Liste hängt). Aktivitätsprotokoll liefert kleine Seiten, auch leere mit next_cursor: mit event_category (budget, targeting, ad_set) oder object_id filtern.
+
+Zusätzlich geprüft 14.12.2026: website_ctr (Klickrate auf Link-Klicks, ctr zählt alle Klicks), cost_per_link_click, cost_per_omni_landing_page_view, omni_purchase_values, offsite_conversion_fb_pixel_purchase, offsite_conversion_fb_pixel_purchase_values. `action_attribution_windows` wirkt nur auf results und cost_per_result, nicht auf omni_purchase. ads_get_dataset_stats: `event_source` WEB_ONLY oder SERVER_ONLY (nur mit aggregation event), `aggregation` host mit `event_name`, Zeitstempel in Pazifik-Zeit (minus 8 Stunden UTC).
 
 ### Offene Punkte an den Anzeigentexten (vor jedem Neustart gegen Notion "Preise & Angebote" prüfen)
 
@@ -347,6 +350,76 @@ Weitere Beobachtungen:
 - Audience Network in Kalt läuft weiter: 11. und 12.12. 1.946 Impressionen an 149 Konten für 1,58 € (Frequenz rund 13,6).
 - Frequenz je Anzeige seit 09.12.: alle aktiven Anzeigen 1,02 bis 1,23. Über 3,0 nur zwei pausierte alte Fassungen (Tanzen schenken 4,90, Teenager 4,24).
 - Entwürfe im Konto 12.12.: nur der alte an Landsberg Cold 52537508895906 (unverändert).
+
+### Auswertung 14.12.2026 07:52 (KW 50, nur gelesen, nichts geändert)
+
+Fakten vom Manager: Echte Verkäufe seit Kampagnenstart laut Damian (13.12.): 1, über 399 €. Purchase im Pixel sind "Ereignisse", nicht Verkäufe. Die Frage "Mindestausgabe 10 € je Tag für Warm" ist am 13.12. 12:00 ohne Antwort abgelaufen, nichts geändert.
+
+**Konto KW 50 (07.12. bis 13.12.):** 07.12. 0 €, 08.12. 0 €, 09.12. 10,63 €, 10.12. 38,32 €, 11.12. 49,56 €, 12.12. 48,74 €, 13.12. 63,32 €. Summe 210,57 €, alles Gutschein-Kampagne 52545430177106 (Kampagnensumme gleich Kontosumme). Probestunden-Werbung 0 €. Nach Standort nicht trennbar (eine Kampagne für Augsburg und Landsberg). 54.366 Impressionen, Reichweite 31.067, Frequenz 1,75, 580 Link-Klicks, 525 Seitenaufrufe, 0,40 € je Seitenaufruf. Der 13.12. lag 27 % über dem Tagesbudget von 50 € (Meta gleicht über die Woche aus). 4 Wochen davor: KW 46 2.360,36 €, KW 47 2.279,58 €, KW 48 2.118,78 €, KW 49 65,26 €.
+
+**Gutschein-Kampagne 09.12. 19:55 bis 14.12. 07:52:** 216,06 €, 55.783 Impressionen, Reichweite 31.679, Frequenz 1,76, 594 Link-Klicks (559 Personen), Klickrate 1,06 %, 0,36 € je Klick, 540 Seitenaufrufe, 0,40 € je Seitenaufruf. Warenkorb, Kasse, Käufe, Kaufwert laut Meta: 0 auf jeder Ebene (Kampagne, Anzeigengruppe, Anzeige).
+
+| Gruppe oder Anzeige (ID) | Ausgaben | Impressionen | Reichweite | Frequenz | Link-Klicks | Klickrate | je Klick | Seitenaufrufe | je Seitenaufruf |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Kalt 52545430206506 | 214,41 € | 55.227 | 31.568 | 1,75 | 588 | 1,06 % | 0,36 € | 534 | 0,40 € |
+| Warm 52545828844306 | 1,65 € | 556 | 346 | 1,61 | 6 | 1,08 % | 0,28 € | 6 | 0,28 € |
+| Kalt alt: Geschenkbox Weihnachten 52545430286506 | 58,09 € | 14.276 | 11.781 | 1,21 | 178 | 1,25 % | 0,33 € | 164 | 0,35 € |
+| Kalt alt: Static Teenager 52545754868506 | 2,94 € | 2.192 | 517 | 4,24 | 17 | 0,78 % | 0,17 € | 9 | 0,33 € |
+| Kalt alt: Static Bestie 52545754881706 | 1,98 € | 860 | 471 | 1,83 | 8 | 0,93 % | 0,25 € | 6 | 0,33 € |
+| Kalt alt: Static Tanzen schenken 52545754885906 | 0,86 € | 965 | 197 | 4,90 | 0 | 0 % | | 0 | |
+| Kalt V2 Geschenkbox Preisanker 52545829353106 | 81,03 € | 20.545 | 13.895 | 1,48 | 203 | 0,99 % | 0,40 € | 185 | 0,44 € |
+| Kalt V2 Bestie Friend Pass 52545829363506 | 65,35 € | 15.390 | 11.923 | 1,29 | 170 | 1,10 % | 0,38 € | 158 | 0,41 € |
+| Kalt V2 Teenager Preisanker 52545829360706 | 3,93 € | 932 | 855 | 1,09 | 11 | 1,18 % | 0,36 € | 11 | 0,36 € |
+| Kalt V2 Sofort per Mail 52545829374506 | 0,23 € | 67 | 66 | 1,02 | 1 | 1,49 % | 0,23 € | 1 | 0,23 € |
+| Warm V2 Bestie Friend Pass 52545829385706 | 1,31 € | 428 | 272 | 1,57 | 6 | 1,40 % | 0,22 € | 6 | 0,22 € |
+| Warm V2 Sofort per Mail 52545829385906 | 0,25 € | 83 | 70 | 1,19 | 0 | | | 0 | |
+| Warm V2 Geschenkbox 52545829385306 | 0,05 € | 22 | 18 | 1,22 | 0 | | | 0 | |
+| Warm V2 Teenager 52545829385506 | 0,00 € | 2 | 2 | 1,00 | 0 | | | 0 | |
+| Warm alt, 4 Anzeigen zusammen | 0,04 € | 21 | | | 0 | | | 0 | |
+
+Kauf vom 13.12.: Meta schreibt ihn Stand 14.12. 07:52 keiner Anzeige zu. Attribution der Kampagne ist 7 Tage Klick plus 1 Tag Ansicht (1d_view_7d_click), Käufe darin 0, also in beiden Fenstern 0. Getrennt je Fenster liefert der Connector nur "Ergebnisse" (hier Seitenaufrufe), dort "Not available". Auf Kontoebene 07.12. bis 14.12. schreibt Meta 4 ViewContent, 2 Kassenbeginne und 1 Lead Anzeigen zu, keinen davon der Gutschein-Kampagne (also älteren, pausierten Anzeigen).
+
+**Alt gegen V2 (nur Kalt):**
+
+| Fassung | Zeitraum | Ausgaben | Impressionen | Link-Klicks | Klickrate | je Klick | Seitenaufrufe | je Seitenaufruf | CPM |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Alt, 4 Anzeigen | 09.12. 19:55 bis 11.12. 09:47 (rund 38 Stunden) | 63,87 € | 18.293 | 203 | 1,11 % | 0,31 € | 179 | 0,36 € | 3,49 € |
+| V2, 4 Anzeigen | 11.12. 09:47 bis 14.12. 07:52 (rund 70 Stunden) | 150,54 € | 36.934 | 385 | 1,04 % | 0,39 € | 355 | 0,42 € | 4,08 € |
+
+- Belegt: V2 klickt nicht besser (1,04 % gegen 1,11 %, Unterschied im Zufallsbereich). Der Seitenaufruf kostet mit V2 19 % mehr, davon 17 Punkte durch den höheren Preis je 1.000 Impressionen. Geschenkbox allein: alt 1,25 % und 0,35 €, V2 0,99 % und 0,44 €. Verkäufe laut Meta: beide 0.
+- Nicht belegbar: ob V2 besser oder schlechter verkauft (1 Verkauf insgesamt, keiner Anzeige zugeschrieben), und ob der Unterschied am Text liegt. Kein paralleler Test: nacheinander, andere Wochentage (Mi und Do gegen Fr bis So), Budget am 10.12. von 30 auf 50 €, näher an Weihnachten, Meta verteilt selbst.
+- Meta verschiebt innerhalb von V2 zu Bestie Friend Pass: 11.12. 4,90 €, 12.12. 13,98 €, 13.12. 41,00 € von 62,42 €, 14.12. bis 07:52 5,47 € von 5,47 €. Geschenkbox V2: 26,22 €, 33,79 €, 21,02 €, 0 €.
+
+**Warm seit 12.12.:** 11.12. 0,58 € (221 Impressionen), 12.12. 0,15 € (44), 13.12. 0,90 € (285), 14.12. bis 07:52 0,02 € (6). Zusammen 1,65 € (0,76 % der Kampagne), weiter Lernphase (6 Ergebnisse), Einstellungen unverändert seit 11.12. 08:57. 542 von 556 Impressionen auf Facebook, Instagram 13 (seit 12.12. keine neue). Fast nur eine Anzeige liefert (Bestie Friend Pass Warm, 428 Impressionen). Auslieferung hat sich nicht geändert. Neue Zahlen, die eine Mindestausgabe stützen: keine (6 Seitenaufrufe sind zu wenig).
+
+**Pixel 553068528208679, 07.12. bis 13.12. (Tage in unserer Zeit, aus Stundenwerten umgerechnet, Summe Browser plus Server):**
+
+| Tag | PageView | ViewContent | AddToCart | InitiateCheckout | Purchase |
+| --- | --- | --- | --- | --- | --- |
+| 07.12. | 1.001 | 221 | 20 | 65 | 4 |
+| 08.12. | 1.026 | 218 | 3 | 32 | 0 |
+| 09.12. | 841 | 187 | 0 | 36 | 0 |
+| 10.12. | 1.113 | 144 | 3 | 32 | 0 |
+| 11.12. | 1.419 | 182 | 0 | 24 | 0 |
+| 12.12. | 1.110 | 182 | 0 | 33 | 0 |
+| 13.12. | 1.467 | 183 | 3 | 39 | 3 |
+| Summe | 7.977 | 1.317 | 29 | 261 | 7 |
+
+- **Jedes Ereignis kommt rund dreifach an (1 Browser, 2 Server), nicht nur Purchase.** Browser gegen Server 07.12. bis 14.12.: PageView 2.582 gegen 5.464, ViewContent 416 gegen 902, InitiateCheckout 84 gegen 177, AddToCart 8 gegen 21, Purchase 2 gegen 5, Lead 18 gegen 36. Die echte Zahl liegt nahe an der Browser-Zahl (Filter event_source WEB_ONLY). Alle Rohzahlen aus dem Pixel in diesem Playbook (auch die 307 Lead vom 08.12.) sind deshalb rund dreimal zu hoch.
+- InitiateCheckout nach Adresse (Ereignisse, 07.12. bis 13.12.): dma.dance 34 (07.12. 25, 08.12. 3, 10.12. 3, 13.12. 3), probestunde.dma.dance 172 (35, 27, 28, 22, 20, 18, 22), ohne Adresse 55. Seit Kampagnenstart auf dma.dance: 6 Ereignisse, also rund 2 Kassenbeginne (10.12. 18 Uhr, 13.12. 10 Uhr).
+- AddToCart und Purchase nur auf dma.dance. AddToCart: 07.12. 20 (Browser 5), 08.12. 3 (1), 10.12. 3 (1), 13.12. 3 (1). Purchase: 07.12. 19 und 20 Uhr 4 (Browser 1), 13.12. 10 Uhr 3 (Browser 1). Seit Kampagnenstart also rund 2 Warenkörbe und 1 Kauf bei 540 Seitenaufrufen aus Anzeigen.
+- ViewContent feuert nur auf probestunde.dma.dance (und dmadancecenter.simplybook.it), nie auf dma.dance. PageView nach Adresse (nur 4.296 von 8.046 Ereignissen tragen eine Adresse): dma.dance 3.566, probestunde.dma.dance 715, simplybook 13, www.dma-dancecenter.de 2.
+- Grenzen des Connectors: Tageswerte von ads_get_dataset_stats laufen in Pazifik-Zeit (Tag gleich 09:00 bis 09:00 bei uns), für unsere Tage Stundenwerte holen und 9 Stunden addieren. Aufteilung nach Adresse (host) deckt nicht alle Ereignisse ab. Aufteilung nach URL kam leer zurück, ob ein InitiateCheckout auf dma.dance die Gutschein-Kasse ist, zeigt nur die gleiche Stunde wie AddToCart.
+
+**Rechnung:** 216,06 € Ausgaben gegen 1 belegten Verkauf über 399 € (399 € ist auf der Gutschein-Seite, gelesen 14.12., der Preis des Pakets "8 Monate Dance Flat", ein Wertgutschein über 399 € wäre auch möglich, das zeigt nur WooCommerce). Käme der Verkauf aus der Werbung (nicht belegt): 216 € je Verkauf, Umsatz 1,85 € je Werbe-Euro. Laut Meta: 0 Verkäufe. Kosten je Seitenaufruf 0,40 €. Rest bei 50 € je Tag: 44,51 € heute plus 8 Tage zu 50 €, rund 445 €, Endstand rund 660 €.
+
+**Frequenz:** alle aktiven Anzeigen 1,02 bis 1,57. Audience Network in Kalt: 3.726 Impressionen an 298 Konten, Frequenz 12,50, 1,89 € (0,9 % der Ausgaben), 16 Klicks, 8 Seitenaufrufe. Über dem Startwert 3,0, wegen 1,89 € keine Maßnahme.
+
+**Aktivitätsprotokoll 12.12. 07:00 bis 14.12. 07:52:** nur zwei Abbuchungen (12.12. 49,49 €, 13.12. 48,86 €), keine Änderung.
+
+Vorschläge (nicht umgesetzt, Freigabe nötig, zuerst die Bestellung vom 13.12. in WooCommerce auf utm_source prüfen):
+1. Trägt die Bestellung nicht utm_source=meta: Tagesbudget der Kampagne von 50 € auf 30 €. Regelhinweis: vor dem 18.12. (7-Tage-Regel), und Warm ist in der Lernphase.
+2. Trägt sie utm_source=meta: nichts ändern bis 22.12.
 
 ## Änderungen
 

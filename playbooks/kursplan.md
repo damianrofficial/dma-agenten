@@ -64,9 +64,25 @@ Der Online-Stundenplan (probestunde.dma.dance/stundenplan) wird per Skript gelad
 
 - `get_bookings` mit filter `date_from`, `date_to`, `unit_group_id` (1 oder 4), `booking_type` "non_cancelled", `onPage` 1 und **`page` 999**. Die Zahl steht im Feld `total`, die Liste bleibt leer. Befund 08.12.2026: `onPage` 1 allein wird ignoriert, es kommen 10 volle Datensätze mit Personendaten zurück. Mit `page` 999 kommt nur die Zahl (geprüft: gleiche Summe 44).
 - Je Tag: date_from = date_to = der Tag. Das sind 7 Abfragen je Standort.
-- Foundation (Regel von Damian, 09.12.2026): Nur der **erste** Termin einer Foundation-Buchung zählt als Probestunde, die Folgetermine nicht. Services 139 und 153 (Augsburg, je Buchung 4 Termine) sowie 186 und 187 (Landsberg, Einzeltermine, erster Termin 12.01. bzw. 15.01.2027). Vorgehen: Foundation-Termine der Woche mit `event_id` getrennt zählen, davon nur die ersten Termine mitrechnen. Wie der erste Termin ohne Personendaten sicher erkannt wird (z. B. über das Startdatum der Kohorte oder das Anlagedatum), legt der Agent im nächsten Lauf WOCHE fest und trägt es hier ein. Die alte Zählweise (alle Foundation-Termine abziehen) gilt nicht mehr.
+- Foundation (Regel von Damian, 09.12.2026): Nur der **erste** Termin einer Foundation-Buchung zählt als Probestunde, die Folgetermine nicht. Services 139 und 153 (Augsburg, je Buchung 4 Termine) sowie 186 und 187 (Landsberg, Einzeltermine, erster Termin 12.01. bzw. 15.01.2027). Vorgehen: Foundation-Termine der Woche mit `event_id` getrennt zählen, davon nur die ersten Termine mitrechnen. Wie der erste Termin erkannt wird: Abschnitt "Erster Foundation-Termin erkennen" (festgelegt 14.12.2026, über das Anlagedatum). Das Startdatum der Kohorte taugt nicht: SimplyBook lässt jede Woche einen Start zu, die Gruppe 153 begann am 18.11., nicht im Vier-Wochen-Rhythmus aus Notion. Die alte Zählweise (alle Foundation-Termine abziehen) gilt nicht mehr.
 - Eine Begleitung (+1) ist eine eigene Buchung und zählt mit.
-- Zulauf: `created_date_from` und `created_date_to` für die letzten 7 Tage.
+- Zulauf: je Anlagetag eine Abfrage mit `created_date_from` = der Tag (dazu `unit_group_id`, `booking_type` "non_cancelled", `onPage` 1, `page` 999), 7 Abfragen je Standort. **Befund 14.12.2026:** `created_date_from` wirkt als genau ein Tag, `created_date_to` wird ignoriert (geprüft an Datensätzen mit bekannten Anlagetagen 04.11. bis 15.11.: Filter 04.11. bis 15.11. liefert 2, das sind genau die vom 04.11.; Filter ab 01.11. ohne Ende liefert 0). Die Zulaufzahl im Ist-Stand 08.12. ("01.12. bis 08.12.: Augsburg 11, Landsberg 3") zählt deshalb vermutlich nur den 01.12. Eine Foundation-Anmeldung erscheint im Zulauf als 4 Buchungen (alle 4 Termine haben dasselbe Anlagedatum), deshalb Foundation getrennt nennen (`event_id` 139, 153, 186, 187 mit demselben Tagesfilter).
+
+### Erster Foundation-Termin erkennen (festgelegt 14.12.2026, Regel Damian 09.12.2026)
+
+Grundlage: Eine Foundation-Buchung legt alle 4 Termine auf einmal an. Jeder Termin ist ein eigener Datensatz mit eigenem Buchungscode, alle 4 tragen dasselbe Anlagedatum (`record_date`, sekundengenau). Ein Feld für die Serie gibt es nicht (`batch_id` leer, `is_sequential` false). Ein Termin ist Folgetermin, wenn derselbe Service eine Woche vorher einen Termin mit demselben Anlagedatum hat. Die Folgetermine sind also auch über einen gezählten Termin erkennbar, ohne eine Person anzusehen.
+
+Ablauf je Foundation-Tag d (nur Tage, an denen `event_id` 139, 153, 186 oder 187 überhaupt Termine hat):
+1. N(d) zählen: `event_id`, date_from = date_to = d, page 999. Ist N(d) 0: fertig.
+2. Vortermin p = d minus 7 Tage. N(p) zählen. Ist N(p) 0: alle N(d) sind erste Termine, fertig (nur Zahlen, kein Datensatz gelesen).
+3. Sonst die Datensätze von d lesen (`event_id`, Tag d, `page` 1, `onPage` bis 50). Ausgewertet wird nur `record_date` (Anlagetag), zur Kontrolle `start_datetime` und `code`. Nichts davon wird notiert, ausgegeben oder gespeichert. Ergebnis: Zahl der Termine je Anlagetag c, N(d, c).
+4. Je Anlagetag c eine Zählabfrage für p: `event_id`, Tag p, `created_date_from` c, page 999, ergibt N(p, c).
+5. Erste Termine an d = Summe über alle c von max(0, N(d, c) minus N(p, c)). Liegt der Anlagetag aller Datensätze nach p, sind alle Termine erste Termine (Schritt 4 entfällt).
+6. Probestunden = Buchungen gesamt minus Foundation-Termine plus erste Foundation-Termine. Im Bericht stehen beide Zahlen (Damians Zählweise und Rohzahl mit allen Foundation-Terminen).
+
+Grenzen: Fällt p auf einen Sperrtag (Schließzeit), hat die Serie dort keinen Termin (`recurring_settings` mode "skip", Verhalten über Sperrtage ungeprüft). Dann p = letzter Kurstag des Service vor d und den Fall im Bericht nennen. Storniert jemand nur einen Einzeltermin, kann ein Folgetermin als erster zählen; das ist selten und bleibt sichtbar, weil die Rohzahl mitgemeldet wird.
+
+Erstanwendung 14.12.2026: 153 am Mi 09.12. (10 Termine, Anlagetage 04.11. bis 15.11.), Vortermin 02.12.: alle 10 Anlagetage dort ebenso vorhanden, also 0 erste Termine (Gruppe ab 18.11., 4. Termin). 139 am Mo 07.12. (1 Termin, Anlagetag 19.09.), am 30.11. derselbe Anlagetag vorhanden, also 0 erste Termine. Gelesen wurden dafür 11 Datensätze, nichts davon steht im Repo.
 - Die Antwort einer vollen Liste ist sehr groß (rund 3.000 Zeichen je Buchung, mit Personendaten). Nur für eine einzelne Class und mit kleinem onPage abrufen.
 - Buchungen tragen ein Feld user_status_id (gesehen: 2 und 4). Bedeutung fehlt, vermutlich der Status für die WhatsApp-Follow-ups über Make.com. Nie ändern.
 
@@ -217,6 +233,19 @@ Gesetzt mit update_schedule je Anbieter (ganzer Standort), je Datum `is_day_off`
 - Stichprobe get_first_available_time: 177 Female Beginner Augsburg ab 27.12. liefert Di 12.01.2027 19:00. 167 Urban Dance Beginner Landsberg ab 02.01. liefert Fr 15.01.2027 17:00 (Di 12.01. ist für 167 wegen der Foundation gesperrt). Kein freier Termin in der Schließzeit.
 - Aufheben einer Sperre: delete_special_day mit provider_id und Datum, nur auf Damians Wort.
 - Offen: Ansicht im Buchungsassistenten auf der Seite selbst ist noch nicht nachgesehen (nur über die Schnittstelle geprüft). Die Seite /stundenplan/ zeigt Sperrtage nicht an.
+
+## Ist-Stand 14.12.2026 (WOCHE, nur gelesen)
+
+- KW 50 (07.12. bis 13.12.), gelesen 14.12.: Augsburg 43 Buchungen (Mo 8, Di 3, Mi 23, Do 5, Fr 0, Sa 0, So 4), davon 11 Foundation-Termine (139 Mo 07.12.: 1, 153 Mi 09.12.: 10), erste Foundation-Termine 0. Probestunden nach Damians Regel 32. Landsberg 17 (Mo 3, Di 7, Mi 1, Do 1, Fr 3, Sa 0, So 2), keine Foundation. Am 08.12. gelesen waren es 44 und 14.
+- KW 51 (14.12. bis 20.12.), Stand 14.12. früh: Augsburg 21 (Mo 3, Di 3, Mi 9, Do 3, Fr 0, Sa 3, So 0), Landsberg 10 (Mo 0, Di 4, Mi 4, Do 2, Fr 0, Sa 0, So 0). Keine Foundation-Termine. Je Class Augsburg: 182: 6, 183: 3, 177: 3, 157: 3, je 1: 140, 142, 146, 148, 151, 155, Rest 0. Landsberg: 172: 3, 159: 2, 185: 2, je 1: 160, 169, 170, Rest 0.
+- KW 52 bis 23.12.: Augsburg 1 (Mo 21.12.), Landsberg 1 (Mo 21.12.).
+- Zulauf (Anlagetag 07.12. bis 13.12.): Augsburg 33 (2, 7, 11, 7, 0, 2, 4), darin 1 Foundation-Anmeldung 139 mit 4 Terminen (angelegt 10.12., Start Fr 15.01.2027). Landsberg 17 (1, 4, 1, 5, 3, 0, 3).
+- Schließzeit 24.12. bis 10.01.: alle 36 Sperren stehen (je Standort 18 von 18, is_day_off 1, is_special_day 1), Buchungen 0 / 0.
+- Foundation Augsburg 139 und 153: Preis 69 EUR, Steuersatz weiter leer (tax_id null). Nächster Start: 139 Fr 15.01.2027 mit 1 Anmeldung, 153 keine Anmeldung nach der Schließzeit. Landsberg 186 und 187: 0.
+- Foundation in SimplyBook jede Woche buchbar: get_first_available_time liefert 139 Di 15.12. 19:00 und 153 Mi 16.12. 19:00. Notion (DMA Kurssystem): "Alle vier Wochen startet eine neue Gruppe. Buchbar ist nur der Starttermin." Ein Start 15.12. bis 23.12. hätte Folgetermine in der Schließzeit.
+- Augsburg Freitag: KW 50 und KW 51 je 0 Buchungen, obwohl Fr 18.12. offen und buchbar ist (Stichprobe 142 Fr 18:00, 154 Fr 16:00).
+- 139 hatte bis Mo 07.12. eine Serie montags 17:00 (Anlagetag 19.09.), obwohl Master und Online-Plan Montags-Foundation nur bis 12.10. führen und der Service-Plan montags geschlossen ist. Danach keine Montagstermine mehr.
+- Master Stundenplan Augsburg (zuletzt bearbeitet 11.11.2026), DMA Kurssystem (02.11.2026) und Online-Stundenplan (87 Einträge, Skript footer-BTTc0LO-.js) unverändert gegenüber 08.12.
 
 ## Notizen von Damian
 
