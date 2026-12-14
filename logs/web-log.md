@@ -59,3 +59,12 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Lokal geprüft: actionlint 1.7.12 mit shellcheck ohne Befund, YAML lädt, `npm ci` und `npm run build` ok, `php -l` 39 Dateien ohne Fehler, `bash -n` alle 4 Skripte ok. Probelauf beider Skripte gegen nachgebautes ssh und rsync in einer Kopie: Theme listet neu, geändert, weg; Buchung ruft rsync mit `--dry-run` auf; ohne DRY_RUN unverändert.
 - Nicht prüfbar: echter Deploy, SSH zum Server, ob der Runner die Secrets bekommt, Ergebnis des Prüfungs-Laufs in GitHub (gh-Zugriff in der Sitzung gesperrt), ob die Pflicht-Freigabe im GitHub-Tarif verfügbar ist.
 - Anleitung: `freigaben/2026-12-11-deploy-actions/einrichtung.md`. Playbook ergänzt. In `dma-agenten` nicht committet.
+
+## 2026-12-14 | BESTANDSAUFNAHME (Purchase doppelt) | Stufe 1 | Status: TEILWEISE
+
+- Auftrag: Woher kommt die zweite Server-Meldung Purchase vom 13.12. (1 Verkauf, 3 Meldungen: 1 Browser, 2 Server)?
+- Repo: `git fetch`, gelesen auf origin/main 7b0df06, keine Zweige verändert, Arbeitskopie sauber. Im Repo sendet nichts einen Purchase an den Server. `capi.php` (probestunde) nimmt nur probestunde.dma.dance an. Zweig `web/2026-12-09-gutschein-tracking` berührt die Server-Meldungen nicht.
+- Meta gelesen (Pixel 553068528208679, je Tag): 07.12. und 13.12. je 1 Browser plus 2 Server in derselben Stunde, 07.12. dazu 1 Server um 20 Uhr. Keine Kampagne optimiert auf Purchase, keine Käufe Anzeigen zugeordnet (09. bis 13.12.).
+- Live: 1 Abruf der HTML von dma.dance/gutscheine/ um 07:52 Uhr (curl, Kennzeichen steht auf der Bot-Liste von PixelYourSite, kein Skript ausgeführt) und 1 Abruf von `pixelyoursite/dist/scripts/public.js`. Kein Durchlauf bis zur Kasse, kein Warenkorb, keine Test-Ereignisse ausgelöst. PixelYourSite ist jetzt 11.4.9.
+- Ergebnis: Ursache liegt in WordPress (PixelYourSite oder ein zweites Meta-Plugin), nicht im Repo. Vermutung, nicht belegt. Kein Zweig angelegt, weil die Behebung nicht im Repo liegt.
+- Playbook ergänzt (Gutschein-Tracking, Abschnitt "Purchase doppelt vom Server"). In `dma-agenten` nicht committet.

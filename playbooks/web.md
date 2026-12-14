@@ -187,6 +187,18 @@ Live geprüft mit Chromium auf https://dma.dance/gutscheine/ bis zur Kassenseite
 - UTM-Werte der Anzeige landen als verstecktes Feld an der Bestellung (`_dma_gs_utm_source` usw.), sind im Backend aber nirgends sichtbar.
 - Nicht prüfbar aus der Cloud: der PHP-Code von PixelYourSite (wordpress.org gesperrt), also ob Purchase bei jedem Status und nur einmal je Bestellung feuert. Prüfweg: Testbestellung, Events Manager.
 
+### Purchase doppelt vom Server (Prüfung 14.12.2026)
+
+Anlass: 13.12. 1 Gutschein-Verkauf (399 €), Pixel zeigt 3 Purchase (Stunde ab 10:00, dma.dance): 1 Browser, 2 Server.
+
+- Belegt im Repo (origin/main 7b0df06): Nichts im Repo sendet einen Purchase an den Server. `dma-gutscheine` hat nur den toten Browser-Aufruf in `inc/checkout.php` Zeile 226 bis 231 (fbq, eventID `order-<id>`, läuft nie, weil der Parameter `consent` nirgends gesetzt wird). Kein Hook an Zahlung, Status oder Mollie sendet an Meta (`codes.php` 138 bis 146 erzeugt nur Codes, `dma-foundation-pay` leitet nur zurück). Theme und mu-plugin: kein "Purchase", "graph.facebook.com", "fbq(".
+- `~/.dma-meta-capi.php` liest nur `dma-buchung/public/api/capi.php` (probestunde). Der nimmt nur Meldungen an, deren Seite `probestunde.dma.dance` ist (Zeile 14, 47, 58), kann also keine dma.dance-Meldung erzeugen.
+- Zweig `web/2026-12-09-gutschein-tracking` entfernt nur den toten Browser-Aufruf: berührt die Server-Meldungen nicht, löst und verschlimmert nichts.
+- Meta, gelesen 14.12.: Purchase gab es in den letzten 8 Tagen nur am 07.12. (19 Uhr: 1 Browser, 2 Server; 20 Uhr: 1 Server) und 13.12. (10 Uhr: 1 Browser, 2 Server). Muster 1 plus 2 also schon vor dem 13.12. (Der Eintrag oben "07.12.: 4, davon 3 vom Server" war anders aufgeschlüsselt, heute 1 Browser, 3 Server.) Purchase-Serverdaten mit E-Mail, Telefon, Name zu 100 % (kommen aus der Bestellung, der Browser schickt keine). Keine Kampagne nutzt Purchase, 09. bis 13.12. kein Kauf einer Anzeige zugeordnet.
+- PixelYourSite live jetzt 11.4.9 (am 09.12. noch 11.4.8). Einstellungen aus `pysOptions`: Server-Kopie an, Server-Kopien statischer Ereignisse über den Browser (`ajaxForServerStaticEvent` 1), neuer Sammelweg `/wp-json/pys/v1/events`, Ausweichweg `/wp-json/pys-facebook/v1/event`, erweiterter Abgleich im Browser aus. Im Skript `public.js`: je Ereignis eine Server-Kopie mit derselben event_id wie der Browser. Ausnahme: scheitert der Sammelweg (fetch abgelehnt), schickt das Skript nach 1 Sekunde dieselbe Meldung über den Ausweichweg nochmal, mit derselben event_id.
+- Nicht prüfbar aus der Cloud: der PHP-Teil von PixelYourSite (ob er Purchase zusätzlich selbst sendet, etwa bei Zahlung oder Statuswechsel, und mit welcher event_id), die Plugin-Liste in WordPress, die event_id der einzelnen Meldungen. Das Meta-Werkzeug liefert dafür keine Aufschlüsselung.
+- Werkzeug-Hinweis: `ads_get_dataset_stats` liefert bei Zeiträumen über einen Tag leer zurück, deshalb je Tag einzeln abfragen.
+
 So prüfe ich das wieder: Chromium mit normalem Browser-Kennzeichen und `--disable-blink-features=AutomationControlled` starten (PixelYourSite überspringt sonst alles als Bot), `window.fbq.queue` und `window.dataLayer` je Schritt auslesen (die Tracking-Adressen selbst sind in der Cloud gesperrt, die Aufrufe bleiben in der Warteschlange lesbar). Die Adressen `/wp-json/pys/` UND `/wp-json/pys-facebook/` im Test sperren, sonst gehen die Server-Kopien des Testbesuchs wirklich an Meta. Der Sprung in die Kasse legt nur einen Warenkorb in der Sitzung an, keine Bestellung.
 
 ## Notizen von Damian
