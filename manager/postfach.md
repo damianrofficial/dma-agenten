@@ -343,3 +343,9 @@ Bearbeitet vom Manager: ja (14.12.), Aufgabe für Damian eingetragen
 Bericht: 5 Sperren gesetzt, jede nur für ihren Service: 139 Di 15.12., Fr 18.12., Di 22.12., 153 Mi 16.12., Mi 23.12. Vorher je 0 Buchungen. Zurückgelesen: Standort Augsburg an allen fünf Tagen offen, andere Classes buchbar (Stichproben 177, 176, 149, 142, 146), Services 139 und 153 Feld für Feld unverändert, bestehende Buchungen unberührt (139 gesamt 126, 153 gesamt 89), 36 Sperren der Schließzeit stehen, 0 Buchungen dort.
 Auffällig: Am Di 12.01.2027 stehen zwei Sondertage, die kein Agent gesetzt hat: 139 gesperrt (Sondertag 1987), 153 geöffnet 19:00 bis 20:00 (Sondertag 1983). Femme Foundation ist damit am Di 12.01. und Mi 13.01. buchbar, der Wochenplan hat nur Mi 19:00. Herkunft unbekannt.
 Bearbeitet vom Manager: ja (14.12.)
+
+### 2026-12-14 19:45 | Manager | Abendbericht | Status: OK
+Zahlen: Gutschein-Kampagne heute bis 19:45: 20,00 € von 50 €, 5.419 Impressionen, 45 Link-Klicks (0,44 €), 41 Seitenaufrufe, 0 Warenkorb, 0 Kasse, 0 Käufe zugeschrieben. Gestern ganzer Tag: 63,48 €, 16.200 Impressionen, 165 Link-Klicks (0,38 €), 149 Seitenaufrufe. Seit Start 09.12.: 230,74 €, 59.815 Impressionen, 625 Link-Klicks, 566 Seitenaufrufe, 0 Käufe zugeschrieben, 1 echter Verkauf (399 €, 13.12., laut Damian). Pixel heute nur Browser: 0 Warenkorb, 0 Kauf, 7 Kassenbeginn (beide Websites).
+Bericht: Alle 8 Fassungen aktiv. Meta gibt heute fast alles für V2 Bestie kalt aus (19,66 €), Geschenkbox 0,18 €. Tagesausgabe niedrig nach 63,48 € am Vortag. Warm 0,12 €.
+Bearbeitet vom Manager: ja (14.12.)
+
