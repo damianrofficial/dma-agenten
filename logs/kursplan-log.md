@@ -64,3 +64,16 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Schließzeit: 36 von 36 Sperren stehen, 0 Buchungen. Steuersatz 139 und 153 weiter leer.
 - Notion und Online-Stundenplan unverändert. Neu: Foundation in SimplyBook jede Woche buchbar (Notion: nur Starttermin alle vier Wochen), Starts 15.12. bis 23.12. möglich mit Folgeterminen in der Schließzeit.
 - Playbook ergänzt (Zählweise, Methode Foundation, Ist-Stand 14.12.).
+
+### 2026-12-14 | SPERREN (Foundation-Starts Augsburg 15.12. bis 23.12.) | Stufe 1 mit Freigabe | Status: OK
+
+- Freigabe Damian, 14.12.2026, Antwort "A" (über den Manager). Liste: 139 am 15.12., 18.12., 22.12., 153 am 16.12., 23.12.
+- Konto geprüft (dmadancecenter, DMA Dance Studios). Buchungen je Service und Tag vorher (page 999, nur total): alle 5 Tage 0.
+- Stand vorher gelesen: get_service_item 139 und 153, Wochenplan beider, Anbieter 1 am 15.12., 177 und 176 am 15.12. buchbar.
+- Probe: 139 am 15.12. mit service_id gesperrt, zurückgelesen (is_day_off 1, is_special_day 1). Anbieter 1 am 15.12. offen, 177 (19:00) und 176 (17:00) weiter buchbar, 139 Service-Daten und Wochenplan unverändert. Dann 139 am 18.12. und 22.12., 153 am 16.12. und 23.12. gesetzt.
+- Alle 5 zurückgelesen: is_day_off 1, is_special_day 1. Anbieter 1 an allen 5 Tagen offen. Stichproben 149, 142, 177, 146 an den Sperrtagen buchbar.
+- get_first_available_time ab 15.12.: 139 Fr 15.01.2027 18:00, 153 Di 12.01.2027 19:00.
+- Buchungen vorher und nachher gleich: 139 gesamt 126, 153 gesamt 89, Augsburg ab 14.12. 27.
+- Schließzeit: 36 von 36 Sperren stehen, Buchungen 0 / 0.
+- Neu gesehen, nicht angefasst: am Di 12.01.2027 ist 139 als Sondertag gesperrt und 153 als Sondertag geöffnet (19:00). Nicht von diesem Agenten gesetzt.
+- Nichts gelöscht, kein update_service, kein Wochenplan geändert, keine Personendaten abgerufen. Playbook ergänzt ("Gesetzte Sperren").

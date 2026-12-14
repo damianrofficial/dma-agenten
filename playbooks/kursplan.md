@@ -234,6 +234,28 @@ Gesetzt mit update_schedule je Anbieter (ganzer Standort), je Datum `is_day_off`
 - Aufheben einer Sperre: delete_special_day mit provider_id und Datum, nur auf Damians Wort.
 - Offen: Ansicht im Buchungsassistenten auf der Seite selbst ist noch nicht nachgesehen (nur über die Schnittstelle geprüft). Die Seite /stundenplan/ zeigt Sperrtage nicht an.
 
+### 14.12.2026: Foundation-Starts Augsburg 15.12. bis 23.12. (5 Sperren, je ein Service)
+
+Freigabe Damian, 14.12.2026, Antwort "A" (über den Manager). Grund: Folgetermine eines Starts in diesem Zeitraum fielen in die Schließzeit 24.12.2026 bis 10.01.2027.
+
+Gesetzt mit update_schedule und `service_id` (nicht Anbieter), je Datum `is_day_off` true, 00:00 bis 00:00, keine Pausen. Zuerst 139 am 15.12. allein, geprüft, dann die übrigen vier in je einem Aufruf je Service.
+
+| Service | Datum | Buchungen vorher | Gesetzt | Zurückgelesen (is_day_off 1, is_special_day 1) |
+| --- | --- | --- | --- | --- |
+| 139 Urban Foundation | Di 15.12. | 0 | ja | ja (Sondertag 2024) |
+| 139 Urban Foundation | Fr 18.12. | 0 | ja | ja (2025) |
+| 139 Urban Foundation | Di 22.12. | 0 | ja | ja (2026) |
+| 153 Femme Foundation | Mi 16.12. | 0 | ja | ja (2027) |
+| 153 Femme Foundation | Mi 23.12. | 0 | ja | ja (2028) |
+
+- Befund: Eine Sperre mit `service_id` trifft nur diesen Service. Anbieter 1 bleibt am 15.12., 16.12., 18.12., 22.12. und 23.12. offen (09:00 bis 23:30, kein Sondertag). Andere Classes weiter buchbar: 177 Di 15.12. 19:00 (gleiche Uhrzeit wie 139), 176 Di 15.12. 17:00, 149 Mi 16.12. 19:00 (gleiche Uhrzeit wie 153), 142 Fr 18.12. 18:00, 177 Di 22.12. 19:00, 146 Mi 23.12. 18:00.
+- 139 und 153 nach dem Sperren unverändert (get_service_item, Feld für Feld gleich wie vorher): Preis 69 EUR, Text gleich, recurring_settings 7 Tage, 4 Termine, fixed, skip, limit_booking 30, sichtbar und aktiv, tax_id weiter leer. Wochenplan 139 Di 19:00 und Fr 18:00, 153 Mi 19:00, unverändert.
+- get_first_available_time ab 15.12.: 139 liefert Fr 15.01.2027 18:00, 153 liefert Di 12.01.2027 19:00. Kein Foundation-Start mehr vor der Schließzeit.
+- Bestehende Buchungen unberührt: 139 gesamt 126, 153 gesamt 89, Augsburg 14.12.2026 bis 31.03.2027 gesamt 27, je vor und nach dem Sperren gleich. Künftige Foundation-Termine: 139: 4 (Gruppe ab 15.01.2027), 153: 0. Keine laufende Gruppe hatte Termine an den gesperrten Tagen.
+- Schließzeit: alle 36 Sperren stehen weiter (je Standort 18 von 18), Buchungen 0 / 0.
+- Neu gesehen, nicht von diesem Agenten, nicht angefasst: Sondertage am Di 12.01.2027, 139 gesperrt (Sondertag 1987), 153 geöffnet 19:00 bis 20:00 (Sondertag 1983). 153 ist damit Di 12.01. und Mi 13.01. buchbar. Herkunft und Absicht fehlen.
+- Aufheben: delete_special_day mit service_id und Datum, nur auf Damians Wort.
+
 ## Ist-Stand 14.12.2026 (WOCHE, nur gelesen)
 
 - KW 50 (07.12. bis 13.12.), gelesen 14.12.: Augsburg 43 Buchungen (Mo 8, Di 3, Mi 23, Do 5, Fr 0, Sa 0, So 4), davon 11 Foundation-Termine (139 Mo 07.12.: 1, 153 Mi 09.12.: 10), erste Foundation-Termine 0. Probestunden nach Damians Regel 32. Landsberg 17 (Mo 3, Di 7, Mi 1, Do 1, Fr 3, Sa 0, So 2), keine Foundation. Am 08.12. gelesen waren es 44 und 14.
