@@ -66,9 +66,23 @@ Auffälligkeiten an veröffentlichten Beiträgen (nichts geändert, nur gemeldet
 
 Metrik-IDs für die Auswertung (getAnalyticsDataByMetrics): Konto je Tag IGEV01 Follower, IGEV04 Feed-Posts, IGEV22 Reels, IGEV16 Stories, IGEV05 Aufrufe, IGEV06 Reichweite, IGEV43 und IGEV44 Follower plus und minus. Je Reel IGRE02 Zeit, IGRE03 Text, IGRE06 Link, IGRE11 Reichweite, IGRE23 Aufrufe, IGRE09 Interaktionen. Je Feed-Post IGPO02, IGPO03, IGPO07 Typ, IGPO14 Reichweite. Je Story IGST02, IGST07, IGST10. Facebook FBEV17 Follower, FBEV21 Reels, FBEV35 Stories, FBEV49 Aufrufe. Achtung: IGEV37 "Total Content" zählt hier Stories mit, nicht verwenden.
 
+## Beste Zeiten laut Metricool (gelesen 14.12.2026 für 14.12. bis 20.12.)
+
+Die Kurve ist jetzt je Wochentag verschieden. Instagram Spitze: Mo 20, Di 20, Mi 19, Do 20, Fr 21, Sa 20, So 20 Uhr. Facebook Spitze: vormittags, Mo, Di, Do, Fr, Sa, So 10 Uhr, Mi 12 Uhr. Entwürfe weiter nicht auf 17:05 und 19:05 legen, dort kommen die Reels der Menschen.
+
+## Wochen-Ist
+
+| Woche | Instagram | Facebook | Mischung | Bemerkung |
+| --- | --- | --- | --- | --- |
+| KW 50 (07.12. bis 13.12.2026) | 0 Feed-Posts, 17 Reels, 41 Stories (12.12. keine). Reels zusammen 40.710 Reichweite, Median 1.751, 2.439 Interaktionen. Follower 9.435 auf 9.478 | 0 Feed-Posts, 17 Reels, 24 Stories, Follower 6.576 auf 6.585 | 14 Breaking-Battle (82 %), 1 Weihnachtsfeier (6 %), 2 Gutschein (12 %) | Reels jetzt werktags und am Wochenende zweimal täglich, um 17:0x und 19:0x. Gleiche Caption mehrfach: "Finale Caribes vs Chaotic Tribe" 4 Reels, "Top 8 IzMe Luisa vs Tzoky MK" 3, Gutschein-Reel 2 |
+
 ## Geplant und veröffentlicht
 
-(noch nichts durch den Agenten)
+- 14.12.2026, Vorschlag KW 51 (nichts in Metricool angelegt, wartet auf Freigabe und auf die Antwort, wer postet). Dateien in `freigaben/2026-12-14-social-kw51/`:
+  - B1 Feed-Post Winterpause, Di 15.12., Instagram 20:00, Facebook 10:00 (oder beide 20:00), `b1-winterpause-feed-1080x1350.png`
+  - B2 Story Gutschein Last Call (Abholung bis 23.12., PDF bis 31.12.), Mo 21.12. 20:00, `b2-gutschein-last-call-story-1080x1920.png`
+  - B3 Story Ab morgen Winterpause, Wiederstart Mo 11.01., Mi 23.12. 19:00, `b3-ab-morgen-pause-story-1080x1920.png`
+  - Bildquellen: nur Typografie, DMA-Logo und Vorderseite des Druck-Gutscheins von dma.dance (Grafik, keine Personen). Keine Tanzbilder von dma.dance (KI-Frage offen).
 
 ## Notizen von Damian
 
