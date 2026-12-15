@@ -168,6 +168,14 @@ Nachtrag 09.12.2026 zu den offenen Punkten:
 | 09.12.2026 | `claude/schliesszeit-2026`, 16f401f | Schließzeit 24.12.2026 bis 10.01.2027: 14 fehlende Tage als "Betriebsferien" (beide Standorte) in `dma-buchung/data/dma_pathway_data.json` unter `feiertage.tage` ergänzt (jetzt 34 Einträge, Zeile 2199 bis 2342), `meta.stand` auf 2026-12-09 (Zeile 5). Bilder: `freigaben/2026-12-09-schliesszeit/` | gepusht, nicht gemergt, nicht live. Wartet auf Damians Wort, dann beide Deploys |
 | 09.12.2026 | `web/2026-12-09-gutschein-tracking`, 2c298ed | Gutschein-Tracking: ruhenden eigenen Purchase-Aufruf in `dma-theme/plugins/dma-gutscheine/inc/checkout.php` (alt Zeile 226 bis 231) entfernt, weil PixelYourSite Purchase schon sendet und ein zweiter Aufruf doppelt zählen würde. Kein neues Tracking, nichts Sichtbares | gepusht, nicht gemergt, nicht live. Eilt nicht, kann mit dem nächsten Theme-Deploy mit |
 | 11.12.2026 | `web/2026-12-11-deploy-actions`, 7ae47b0 und 206b825 | Deploy über GitHub Actions: Workflows `pruefung.yml` und `deploy.yml`, Probelauf `DRY_RUN=1` in beiden Deploy-Skripten (siehe "Deploy über GitHub Actions") | gepusht, nicht gemergt. Wartet auf Damian: Secrets, Umgebung production, Merge |
+| 15.12.2026 | `web/2026-12-15-minis-raus`, 01d2f66, 880f7f8, 77c6d6a (von origin/main 68e3100) | Minis Dance ab 4 raus (Damian 15.12.: ab 2027 nicht mehr beworben, Kurs endet zu den Osterferien 2027). JSON: Zeile So 15:00 (Service 158), Eintrag 158 in `simplybook_services`, `kids_texte` entfernt. Assistent: Altersgruppe "Unter 6" (`minis`) aus `AGES` in `data.js` und aus `theme/parts/quickstart.php`. Texte "ab 4" auf "ab 6" (nächste Gruppe Kids Dance ab 6, Notion DMA Kurssystem): `src/index.html`, `front-page.php` (3), `location-page.php` (2), `page-gutscheine.php` (2). Regel in beiden CLAUDE.md angepasst. Bilder und `theme.diff`: `freigaben/2026-12-15-minis-raus/` | gepusht, Prüfung grün, nicht gemergt, nicht live. Braucht beide Deploys (JSON) |
+
+### Minis Dance ab 4 (Stand 15.12.2026)
+
+- SimplyBook-Service 158, Kategorie 21, So 15:00 Augsburg, Studio 2. Nach dem Merge steht 158 nirgends mehr im gebauten Stand der Website. In SimplyBook bleibt der Service bestehen (Teilnehmer bis Ostern); ob er dort sichtbar und direkt buchbar bleibt, entscheidet der Kursplan-Agent mit Damian.
+- Bewusst nicht geändert: `dma-buchung/public/api/report.php` Zeile 45 (Beschriftung `minis` für alte Herkunfts-Einträge, nur intern mit Schlüssel), `dma-buchung/prototype/` (Archiv, wird nicht gebaut), `docs/api-notes.md` (Verlauf mit 158).
+- Altersraster: 5 statt 6 Kacheln. probestunde Desktop 3 plus 2, Handy 2, 2, 1; dma.dance Schnellstart 2, 2, 1. Nichts verschoben, eine Lücke rechts unten.
+- Notion DMA Kurssystem (Stand 02.11.2026) nennt Minis noch bei Kids und im Angebot Augsburg.
 
 ### So prüfe ich Sperrtage lokal (ohne Buchung)
 

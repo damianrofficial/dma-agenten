@@ -1,0 +1,97 @@
+diff --git a/dma-theme/CLAUDE.md b/dma-theme/CLAUDE.md
+index 783438c..b3bd477 100644
+--- a/dma-theme/CLAUDE.md
++++ b/dma-theme/CLAUDE.md
+@@ -5,7 +5,7 @@ WordPress-Theme für dma.dance, code-basiert. Änderungen an der Website laufen
+ ## Regeln
+ 
+ 1. **JSON ist Wahrheit.** Kurse, Stil-Texte, Preise, Standorte und Kontaktdaten kommen aus `../dma-buchung/data/dma_pathway_data.json`. Das Deploy-Skript kopiert sie nach `theme/data/`. Nichts davon im Theme hart duplizieren. Neue Daten zuerst dort ergänzen (gilt dann auch für probestunde.dma.dance).
+-2. **Stile mit der Buchungsseite abgleichen.** 7 Stile: Urban Dance, K-Pop, Female, Heels, Reggaeton, Commercial, Contemporary. Kein Breakdance. Crews nur auf Einladung, Kinder ab 4.
++2. **Stile mit der Buchungsseite abgleichen.** 7 Stile: Urban Dance, K-Pop, Female, Heels, Reggaeton, Commercial, Contemporary. Kein Breakdance. Crews nur auf Einladung, Kinder ab 6 (Minis ab 4 seit 15.12.2026 nicht mehr auf der Website).
+ 3. **Probestunde = probestunde.dma.dance.** Links über `dma_booking_url(['loc' => ..., 'age' => ...])`, dann überspringt der Assistent die bekannten Schritte. Die Alters-IDs müssen zu `AGES` in `dma-buchung/src/js/data.js` passen.
+ 4. **Sicherheit bleibt aktiv** (mu-plugin `dma-security.php`, Block „DMA Sicherheit“ in `.htaccess`, siehe Memory). Keine Google Fonts von extern, Schriften liegen in `theme/assets/fonts`.
+ 5. **Design:** nach den 20 Design-Gesetzen (charles-design-laws: Aufgaben benennen, streichen was keiner Aufgabe hilft, gruppieren, genau ein Element hebt sich ab, Feinschliff zuletzt) und aktuellen UI/UX-Regeln (WCAG 2.2 AA, Touch-Ziele ab 44 px, reduzierte Bewegung respektieren). Keine KI-Optik: keine Verläufe, Glows, Badges über Überschriften, Icon-Deko, gleichförmige Kachelraster mit Etiketten. Gestaltung wie probestunde.dma.dance (gleiche Farbwerte, Lila-Blau-Verlauf `--grad` nur für die Hauptaktion der Ansicht, Schnellstart = Assistent-Karte mit Kacheln wie `.tile`, Kurskarten wie `.style-card`). Ändert sich dort die Gestaltung, hier nachziehen. Überschriften in Monoton, alles andere Poppins.
+diff --git a/dma-theme/theme/front-page.php b/dma-theme/theme/front-page.php
+index 3619fc0..8c96bae 100644
+--- a/dma-theme/theme/front-page.php
++++ b/dma-theme/theme/front-page.php
+@@ -19,7 +19,7 @@ $styles = array_values(array_filter(dma_styles(), fn($s) => !in_array($s['id'],
+   <div class="hero__inner wrap">
+     <div class="hero__copy">
+       <h1 class="display">Tanzschule in Augsburg und Landsberg</h1>
+-      <p class="hero__sub">Hip-Hop, K-Pop, Heels und mehr. Über 40 Classes pro Woche, ab 4 Jahren. Deine erste Stunde ist gratis.</p>
++      <p class="hero__sub">Hip-Hop, K-Pop, Heels und mehr. Über 40 Classes pro Woche, ab 6 Jahren. Deine erste Stunde ist gratis.</p>
+     </div>
+ 
+     <?php get_template_part('parts/quickstart'); ?>
+@@ -50,7 +50,7 @@ $styles = array_values(array_filter(dma_styles(), fn($s) => !in_array($s['id'],
+         <img src="<?php echo esc_url("$up/2020/02/kinder-tanzkurse.jpg"); ?>" alt="" loading="lazy" width="500" height="500">
+         <span class="style__body">
+           <span class="style__name">Kids und Teens</span>
+-          <span class="style__line">Spielerisch tanzen lernen · ab 4 Jahren</span>
++          <span class="style__line">Spielerisch tanzen lernen · ab 6 Jahren</span>
+         </span>
+       </a>
+     </li>
+@@ -99,7 +99,7 @@ $styles = array_values(array_filter(dma_styles(), fn($s) => !in_array($s['id'],
+   <details>
+     <summary>Mehr über DMA Dance Studios</summary>
+     <h2>Tanzen lernen in Augsburg und Landsberg: für Kinder, Jugendliche und Erwachsene</h2>
+-    <p>Bei DMA Dance Studios findest du den passenden Tanzkurs für jedes Alter und Level. Unsere Kurse richten sich an Kinder ab 4 Jahren, Jugendliche und Erwachsene, egal ob du zum ersten Mal tanzt oder schon Bühnenerfahrung mitbringst. Mit über 40 wöchentlichen Kursen in 7 Tanzstilen bieten wir die größte Auswahl an Urban Dance Kursen in der Region.</p>
++    <p>Bei DMA Dance Studios findest du den passenden Tanzkurs für jedes Alter und Level. Unsere Kurse richten sich an Kinder ab 6 Jahren, Jugendliche und Erwachsene, egal ob du zum ersten Mal tanzt oder schon Bühnenerfahrung mitbringst. Mit über 40 wöchentlichen Kursen in 7 Tanzstilen bieten wir die größte Auswahl an Urban Dance Kursen in der Region.</p>
+     <p>Unsere Hip-Hop Kurse sind das Herzstück der Tanzschule in Augsburg: von Oldschool über Newstyle bis zu aktuellen Choreografien. K-Pop Fans lernen in unseren K-Pop Kursen die Moves ihrer Idols. Wer es feminin und kraftvoll mag, ist in Heels und Female Hip-Hop richtig, und im Reggaeton bringst du karibisches Feuer auf die Tanzfläche.</p>
+     <p>Neben Augsburg sind wir auch in Landsberg am Lech. An beiden Standorten erwartet dich das gleiche Konzept: professioneller Unterricht, eine offene Community und eine Atmosphäre, in der sich jeder willkommen fühlt. Unsicher, welcher Kurs passt? Buch einfach eine kostenlose Probestunde. Unsere Kurse laufen durchgehend, du kannst jede Woche einsteigen.</p>
+   </details>
+diff --git a/dma-theme/theme/inc/location-page.php b/dma-theme/theme/inc/location-page.php
+index 79aa78f..7dc7b67 100644
+--- a/dma-theme/theme/inc/location-page.php
++++ b/dma-theme/theme/inc/location-page.php
+@@ -9,11 +9,11 @@ if (!defined('ABSPATH')) exit;
+ const DMA_LOCATION_COPY = [
+   'augsburg' => [
+     'title' => 'Tanzschule Augsburg',
+-    'about' => 'Unser Hauptstudio in Augsburg. Hier tanzen Kids ab 4, Teens und Erwachsene in Beginner, Regular und Performer Classes. Unsere Trainer bringen Erfahrung aus TV, Bühne und Battles mit. Egal ob du neu bist oder schon tanzt: hier findest du dein Level, deine Leute und deinen Style.',
++    'about' => 'Unser Hauptstudio in Augsburg. Hier tanzen Kids ab 6, Teens und Erwachsene in Beginner, Regular und Performer Classes. Unsere Trainer bringen Erfahrung aus TV, Bühne und Battles mit. Egal ob du neu bist oder schon tanzt: hier findest du dein Level, deine Leute und deinen Style.',
+   ],
+   'landsberg' => [
+     'title' => 'Tanzschule Landsberg',
+-    'about' => 'Unser Studio in Landsberg am Lech, mit demselben Konzept und denselben Trainer-Standards wie in Augsburg. Von Hip-Hop über Female und Reggaeton bis K-Pop und Kindertanz, für Einsteiger und Fortgeschrittene, Kids ab 4 und Erwachsene ab 30.',
++    'about' => 'Unser Studio in Landsberg am Lech, mit demselben Konzept und denselben Trainer-Standards wie in Augsburg. Von Hip-Hop über Female und Reggaeton bis K-Pop und Kindertanz, für Einsteiger und Fortgeschrittene, Kids ab 6 und Erwachsene ab 30.',
+   ],
+ ];
+ 
+diff --git a/dma-theme/theme/page-gutscheine.php b/dma-theme/theme/page-gutscheine.php
+index 7e63626..5375664 100644
+--- a/dma-theme/theme/page-gutscheine.php
++++ b/dma-theme/theme/page-gutscheine.php
+@@ -197,7 +197,7 @@ get_header(); ?>
+   $levels = dma_data()['levels'] ?? []; ?>
+ <section class="wrap sp-about" aria-labelledby="about-h">
+   <h2 id="about-h">Neu bei DMA? Das steckt drin</h2>
+-  <p class="sp-about__lead">DMA Dance Studios ist die Tanzschule in Augsburg und Landsberg am Lech. 7 Stile von Beginner bis Performer, dazu Classes für Kids ab 4. Einsteigen kann jeder, auch ohne Vorkenntnisse.</p>
++  <p class="sp-about__lead">DMA Dance Studios ist die Tanzschule in Augsburg und Landsberg am Lech. 7 Stile von Beginner bis Performer, dazu Classes für Kids ab 6. Einsteigen kann jeder, auch ohne Vorkenntnisse.</p>
+ 
+   <div class="sp-about__terms">
+     <div>
+@@ -222,7 +222,7 @@ get_header(); ?>
+     <li>
+       <img src="<?php echo esc_url("$up/2020/02/kinder-tanzkurse.jpg"); ?>" alt="" loading="lazy" width="500" height="500">
+       <strong>Kids und Teens</strong>
+-      <span>Spielerisch tanzen lernen, ab 4 Jahren</span>
++      <span>Spielerisch tanzen lernen, ab 6 Jahren</span>
+     </li>
+   </ul>
+ 
+diff --git a/dma-theme/theme/parts/quickstart.php b/dma-theme/theme/parts/quickstart.php
+index 4543013..1f45ec9 100644
+--- a/dma-theme/theme/parts/quickstart.php
++++ b/dma-theme/theme/parts/quickstart.php
+@@ -11,7 +11,7 @@ $locations = dma_locations();
+ if ($preset && !isset($locations[$preset])) $preset = '';
+ // Age groups of the booking assistant (ids must match AGES in dma-buchung/src/js/data.js).
+ $ages = [
+-  'minis' => ['Unter 6', 'Jahren'], 'kids6' => ['6 bis 8', 'Jahre'], 'kids9' => ['9 bis 11', 'Jahre'],
++  'kids6' => ['6 bis 8', 'Jahre'], 'kids9' => ['9 bis 11', 'Jahre'],
+   'teens' => ['12 bis 15', 'Jahre'], 'adult' => ['16 bis 29', 'Jahre'], 'u30' => ['Ab 30', 'Jahre'],
+ ];
+ ?>

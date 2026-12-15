@@ -68,3 +68,12 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Live: 1 Abruf der HTML von dma.dance/gutscheine/ um 07:52 Uhr (curl, Kennzeichen steht auf der Bot-Liste von PixelYourSite, kein Skript ausgeführt) und 1 Abruf von `pixelyoursite/dist/scripts/public.js`. Kein Durchlauf bis zur Kasse, kein Warenkorb, keine Test-Ereignisse ausgelöst. PixelYourSite ist jetzt 11.4.9.
 - Ergebnis: Ursache liegt in WordPress (PixelYourSite oder ein zweites Meta-Plugin), nicht im Repo. Vermutung, nicht belegt. Kein Zweig angelegt, weil die Behebung nicht im Repo liegt.
 - Playbook ergänzt (Gutschein-Tracking, Abschnitt "Purchase doppelt vom Server"). In `dma-agenten` nicht committet.
+
+## 2026-12-15 | AENDERUNG Minis raus | Stufe 1 | Status: OK
+
+- Auftrag Damian 15.12.: Minis Dance ab 4 ab 2027 nicht mehr bewerben, Kurs endet zu den Osterferien. Zweig `web/2026-12-15-minis-raus` von origin/main 68e3100, Commits 01d2f66 (buchung), 880f7f8 (theme), 77c6d6a (CLAUDE.md). Gepusht, Prüfung auf GitHub grün. Kein PR, kein Merge, kein Deploy.
+- Fundstellen im gebauten Teil des Repos: dma-buchung 7 (JSON 3, data.js 2, stundenplan.js 1, index.html 1), dma-theme 8 (quickstart 1, front-page 3, location-page 2, gutscheine 2), dazu 2 Regeln in CLAUDE.md. Ausnahmen: report.php (alte Herkunftsdaten), prototype/ (Archiv), api-notes.md (Verlauf).
+- Neue Untergrenze "ab 6" belegt durch JSON (Kids Dance ab 6, beide Standorte) und Notion DMA Kurssystem.
+- Geprüft: npm ci, npm run build (ok), php -l (0 Fehler), Suche im Build nach Minis, ab 4, Unter 6: 0 Treffer außer dist/api/report.php. Assistent lokal bis Terminwahl (Kids Dance ab 6), alte Links mit age=minis oder style=minis landen bei der Altersfrage, Englisch ok, Konsole ohne Fehler. SimplyBook und Make im Test gesperrt, nichts gebucht.
+- Live: Minis steht nur an Stellen aus dem Repo. Im WordPress-Backend keine Fundstelle (FAQ, Karriere, AGB, Meta-Texte von Yoast geprüft).
+- Bilder: `freigaben/2026-12-15-minis-raus/` (vorher live, nachher lokaler Build für probestunde, für dma.dance Simulation auf der Live-Seite, weil sich WordPress lokal nicht rendern lässt), `theme.diff`.
