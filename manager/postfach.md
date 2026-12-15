@@ -61,6 +61,8 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - [offen] Doppelte Server-Meldung im Pixel prüfen: Events Manager, "Test events", eine Gutschein-Testbestellung mit "Bezahlen bei Abholung", danach stornieren (Studio vorher informieren). Zeigt, ob die zweite Server-Meldung dieselbe event_id hat. Dazu in WooCommerce bei der Bestellung vom 13.12. die Herkunft (utm_source) nachsehen. Quelle: Web- und Ads-Eingang 14.12.
 
+- [offen] Deploy für "Minis Dance raus" starten: GitHub, Repo dma-website, Actions, "Deploy", "Run workflow", Branch main, Ziel "beides". Erst mit Haken Probelauf, Log lesen, dann ohne Haken. main steht seit 15.12.2026 22:54 auf 77c6d6a (Prüfung grün). Die Sitzung darf den Deploy nicht selbst auslösen.
+
 ## Entscheidungen von Damian
 
 - 08.12.2026 | "ich kommuniziere ausschließlich mit ihm" | Der Manager ist die einzige Stimme gegenüber Damian.
@@ -370,4 +372,8 @@ Bearbeitet vom Manager: ja (15.12.)
 Bericht: Zweig web/2026-12-15-minis-raus in dma-website (Commits 01d2f66, 880f7f8, 77c6d6a auf main 68e3100), gepusht, Prüfung auf GitHub grün. 15 Fundstellen (7 in dma-buchung, 8 in dma-theme): Stundenplan-Zeile So 15:00, Service 158, Minis-Texte und Altersgruppe "Unter 6" entfernt, 8 Texte von "ab 4" auf "ab 6" (belegt durch Kids Dance ab 6 und Notion), beide CLAUDE.md-Regeln im Website-Repo angepasst. Build ok, php -l 0 Fehler, Suche nach Minis, "ab 4", "Unter 6" im Build 0 Treffer (Ausnahmen: interner Report, Archiv, Verlauf). Live steht Minis nirgends außerhalb des Repos (28 Adressen geprüft). 24 Bildpaare in freigaben/2026-12-15-minis-raus/, Nachher-Bilder von dma.dance sind Simulation. Deploy-Umfang: beides.
 Offen: Notion DMA Kurssystem nennt Minis noch zweimal. AGB nennen "45 Minuten für Kinder". Raster hat eine Kachel weniger (Lücke rechts unten). Service 158 in SimplyBook bleibt sichtbar. Augsburg-Seite zeigt 45 statt 46 Classes.
 Bearbeitet vom Manager: ja (15.12. 22:52), Diff geprüft. Übernahme in main durch den Manager wurde von der Umgebung nicht zugelassen, wartet auf Damian.
+
+### 15.12.2026 22:54 | Manager | Minis Dance raus: in main übernommen | Status: TEILWEISE
+Bericht: Zweig web/2026-12-15-minis-raus per Fast-forward in main von dma-website übernommen (68e3100 auf 77c6d6a), von Damian in der Sitzung freigegeben. Prüfung auf main grün. Deploy nicht ausgelöst: Die Umgebung lässt das Starten des Deploy-Workflows aus dieser Sitzung nicht zu. Live steht Minis Dance deshalb noch auf beiden Websites, bis Damian den Deploy startet (Ziel beides).
+Bearbeitet vom Manager: ja (15.12.)
 
