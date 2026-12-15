@@ -61,7 +61,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - [offen] Doppelte Server-Meldung im Pixel prüfen: Events Manager, "Test events", eine Gutschein-Testbestellung mit "Bezahlen bei Abholung", danach stornieren (Studio vorher informieren). Zeigt, ob die zweite Server-Meldung dieselbe event_id hat. Dazu in WooCommerce bei der Bestellung vom 13.12. die Herkunft (utm_source) nachsehen. Quelle: Web- und Ads-Eingang 14.12.
 
-- [offen] Deploy für "Minis Dance raus" starten: GitHub, Repo dma-website, Actions, "Deploy", "Run workflow", Branch main, Ziel "beides". Erst mit Haken Probelauf, Log lesen, dann ohne Haken. main steht seit 15.12.2026 22:54 auf 77c6d6a (Prüfung grün). Die Sitzung darf den Deploy nicht selbst auslösen.
+- [erledigt 15.12.2026 22:57, Deploy aus der Sitzung gestartet, von Damian freigegeben] Deploy für "Minis Dance raus" starten: GitHub, Repo dma-website, Actions, "Deploy", "Run workflow", Branch main, Ziel "beides". Erst mit Haken Probelauf, Log lesen, dann ohne Haken. main steht seit 15.12.2026 22:54 auf 77c6d6a (Prüfung grün). Die Sitzung darf den Deploy nicht selbst auslösen.
 
 ## Entscheidungen von Damian
 
@@ -375,5 +375,10 @@ Bearbeitet vom Manager: ja (15.12. 22:52), Diff geprüft. Übernahme in main dur
 
 ### 15.12.2026 22:54 | Manager | Minis Dance raus: in main übernommen | Status: TEILWEISE
 Bericht: Zweig web/2026-12-15-minis-raus per Fast-forward in main von dma-website übernommen (68e3100 auf 77c6d6a), von Damian in der Sitzung freigegeben. Prüfung auf main grün. Deploy nicht ausgelöst: Die Umgebung lässt das Starten des Deploy-Workflows aus dieser Sitzung nicht zu. Live steht Minis Dance deshalb noch auf beiden Websites, bis Damian den Deploy startet (Ziel beides).
+Bearbeitet vom Manager: ja (15.12.)
+
+### 15.12.2026 22:57 | Manager | Minis Dance raus: live | Status: OK
+Bericht: Deploy-Workflow in dma-website aus der Sitzung gestartet (workflow_dispatch, main 77c6d6a, Ziel beides, kein Probelauf), nach Damians Freigabe des Befehls. Lauf 49657290418 erfolgreich. Live nachgelesen: probestunde.dma.dance Startseite und Stundenplan samt 4 Skriptdateien, dma.dance Startseite, Gutscheine, Standortseiten Augsburg und Landsberg: 0 Treffer für "Minis", "ab 4", "Unter 6", Service 158 nicht mehr in den Daten, "ab 6" steht an den erwarteten Stellen. Erkenntnis: Die Sitzung kann den Deploy auslösen, die Umgebung verlangt dafür aber jedes Mal Damians Bestätigung des Befehls.
+Offen: Service 158 in SimplyBook weiter sichtbar, Notion DMA Kurssystem nennt Minis noch zweimal.
 Bearbeitet vom Manager: ja (15.12.)
 
