@@ -349,3 +349,8 @@ Zahlen: Gutschein-Kampagne heute bis 19:45: 20,00 € von 50 €, 5.419 Impressi
 Bericht: Alle 8 Fassungen aktiv. Meta gibt heute fast alles für V2 Bestie kalt aus (19,66 €), Geschenkbox 0,18 €. Tagesausgabe niedrig nach 63,48 € am Vortag. Warm 0,12 €.
 Bearbeitet vom Manager: ja (14.12.)
 
+### 2026-12-15 07:50 | Manager | Stichproben | Status: OK
+Zahlen: SimplyBook Buchungen heute Augsburg 3, Landsberg 4, morgen Augsburg 9, Landsberg 6 (mit Foundation-Terminen). Schließzeit 24.12. bis 10.01.: 0. Metricool: 0 geplante Beiträge 15.12. bis 25.12. Meta gestern ganzer Tag: 42,40 € bei 50 € Tagesbudget, 10.791 Impressionen, 116 Link-Klicks (0,37 €), 105 Seitenaufrufe, 0 Käufe zugeschrieben. Heute bis 07:50: 7,20 €, 28 Klicks. Seit Start 09.12.: rund 260 €.
+Bericht: dma-agenten weiter öffentlich. dma-website main unverändert seit 08.12., drei Zweige unveröffentlicht, Deploy-Workflow nicht in main. Social-Freigabe (B1 wäre heute 20:00) wartet bis 12:00 auf Antwort.
+Bearbeitet vom Manager: ja (15.12.)
+
