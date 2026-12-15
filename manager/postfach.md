@@ -96,6 +96,8 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - 14.12.2026 08:04 | Damian: "A" (Foundation-Starts 15.12. bis 23.12. sperren) | Umsetzung: Kursplan-Agent SPERREN, 5 Sperren je Service gesetzt und zurückgelesen (139 am 15.12., 18.12., 22.12., 153 am 16.12., 23.12.), je 0 Buchungen, andere Classes der Tage buchbar, Services unverändert. Nächster Start laut SimplyBook: 139 Fr 15.01.2027, 153 Di 12.01.2027.
 
+- 15.12.2026 22:42 | Damian: "die minis dance ab 4 jahren müssen weg. diese werden ab 2027 nicht mehr aktiv beworben und ab osterferien wird der bestehende kurs abgeschafft." | Umsetzung: Web-Agent AENDERUNG, Minis Dance aus probestunde.dma.dance und dma.dance entfernen (Zweig, Bilder vorher und nachher). Gilt auch für Ads, Social und Newsletter: Minis Dance wird nicht mehr beworben. Der bestehende Kurs läuft bis zu den Osterferien 2027 weiter, bestehende Buchungen bleiben unberührt.
+
 ## Aufträge der Leitungen
 
 Format: `- TT.MM. HH:MM | Standort | Rolle | Stichwort | Einordnung | Status`
