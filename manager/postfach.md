@@ -63,6 +63,8 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - [erledigt 15.12.2026 22:57, Deploy aus der Sitzung gestartet, von Damian freigegeben] Deploy für "Minis Dance raus" starten: GitHub, Repo dma-website, Actions, "Deploy", "Run workflow", Branch main, Ziel "beides". Erst mit Haken Probelauf, Log lesen, dann ohne Haken. main steht seit 15.12.2026 22:54 auf 77c6d6a (Prüfung grün). Die Sitzung darf den Deploy nicht selbst auslösen.
 
+- [offen, DRINGEND, seit 16.12. 19:50] Buchungsassistent auf probestunde.dma.dance kaputt: Die GitHub-Secrets SB_PUBLIC_KEY (live 63 statt 64 Zeichen, SimplyBook antwortet "Wrong API key") und META_PIXEL_ID (live 53068528208679 statt 553068528208679) sind je um ein Zeichen zu kurz. Seit dem ersten Deploy über GitHub (15.12. 22:26) gehen sie in jeden Build. Schnellste Hilfe: am Rechner in dma-buchung "npm run deploy" (nimmt die richtige .env.local). Dauerhaft: beide Secrets in GitHub (Umgebung production) neu und vollständig einfügen, danach Deploy Ziel buchung. MAKE_WEBHOOK_URL bitte mitprüfen.
+
 ## Entscheidungen von Damian
 
 - 08.12.2026 | "ich kommuniziere ausschließlich mit ihm" | Der Manager ist die einzige Stimme gegenüber Damian.
@@ -387,5 +389,10 @@ Bearbeitet vom Manager: ja (15.12.)
 ### 2026-12-16 07:55 | Manager | Stichproben | Status: OK
 Zahlen: SimplyBook Buchungen heute Augsburg 15, Landsberg 7, morgen Augsburg 4, Landsberg 2 (mit Foundation-Terminen). Schließzeit 24.12. bis 10.01.: 0. Metricool: 0 geplante Beiträge 16.12. bis 26.12. Meta gestern ganzer Tag: 46,85 € bei 50 € Tagesbudget, 11.339 Impressionen, 147 Link-Klicks (0,32 €), 133 Seitenaufrufe, 0 Käufe zugeschrieben. Heute bis 07:50: 9,68 €. Seit Start 09.12.: 309,76 €, 874 Link-Klicks, 790 Seitenaufrufe.
 Bericht: dma-agenten weiter öffentlich. dma-website main auf 77c6d6a (Minis raus, live seit 15.12. abends). Budget-Frage zur Gutschein-Kampagne gestellt.
+Bearbeitet vom Manager: ja (16.12.)
+
+### 2026-12-16 19:50 | Manager | Abendbericht | Status: WARNUNG
+Zahlen: Gutschein-Kampagne heute bis 19:45: 25,57 € (Budget seit 10:51 30 €), 6.000 Impressionen, Reichweite 4.901, 77 Link-Klicks (0,33 €), 68 Seitenaufrufe, 0 Käufe zugeschrieben. Gestern ganzer Tag 47,00 €, 147 Link-Klicks, 133 Seitenaufrufe. Seit Start: 325,80 €, 920 Link-Klicks, 831 Seitenaufrufe, 1 echter Verkauf (399 €, 13.12.). SimplyBook: neu angelegte Buchungen heute 0 (14.12.: 11, 15.12.: 9).
+Bericht: Befund probestunde.dma.dance: Im ausgelieferten Code steht die Pixel-ID 53068528208679 (richtig 553068528208679) und ein SimplyBook-Schlüssel mit 63 statt 64 Zeichen, SimplyBook lehnt ihn ab ("Wrong API key", nur Anmeldung getestet, nichts gelesen). Der Deploy-Workflow schreibt die Secrets unverändert, die Werte in GitHub sind also je um ein Zeichen zu kurz. Pixel heute (nur Browser): ViewContent 2 statt rund 60, Lead 0, Kassenbeginn 0. Folge: seit 15.12. 22:26 vermutlich keine Online-Buchung über den Assistenten und kein Tracking auf probestunde. Damian per Push informiert.
 Bearbeitet vom Manager: ja (16.12.)
 
