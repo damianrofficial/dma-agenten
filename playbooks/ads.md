@@ -91,7 +91,7 @@ Achtung beim Wiedereinschalten: In den pausierten Kampagnen stehen Anzeigen und 
 
 ## Ziele und Budget
 
-- Tagesbudget gesamt: fehlt (Frage an Damian). Letzter Stand im Konto: 250 € je Tag im November, seit 01.12. 0 €, ab 10.12.2026 30 € je Tag, seit 10.12. 20:11 50 € je Tag (nur Gutschein-Kampagne, bis 22.12.).
+- Tagesbudget gesamt: fehlt (Frage an Damian). Letzter Stand im Konto: 250 € je Tag im November, seit 01.12. 0 €, ab 10.12.2026 30 € je Tag, seit 10.12. 20:11 50 € je Tag, seit 16.12. 10:51 30 € je Tag (nur Gutschein-Kampagne, bis 22.12.).
 - Zielkosten je Probestunde: fehlt (Frage an Damian).
 - Kennzahl des Geschäfts: Abschlussquote mindestens 50 %. Eine billige Probestunde, die nicht abschließt, ist nichts wert. Sobald Abschlüsse je Standort vorliegen, zusätzlich Kosten je Abschluss rechnen.
 

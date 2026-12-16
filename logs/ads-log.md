@@ -120,3 +120,6 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Aktivitätsprotokoll seit 12.12. 07:00: nur zwei Abbuchungen, keine Änderung. Frequenz aktive Anzeigen 1,02 bis 1,57, Audience Network 12,50 bei 1,89 €.
 - TEILWEISE, weil: Käufe je Attributionsfenster getrennt liefert der Connector nicht, Pixel nach URL kam leer, Aufteilung nach Adresse deckt nicht alle Ereignisse ab, PageView und ViewContent nach Adresse nur als Summe, Herkunft des Verkaufs nur in WooCommerce prüfbar.
 - Playbook ergänzt: Abschnitt "Auswertung 14.12.2026", Nachtrag Messung, Feldnamen.
+
+### 2026-12-16 10:51 | Manager | Budget Gutschein-Kampagne (Damian: ja)
+- Kampagne 52545430177106: Tagesbudget alt 50 €, neu 30 €. Warum: 309,76 € Ausgaben, 790 Seitenaufrufe, 1 Verkauf ohne Zuordnung zur Werbung. Zurückgelesen: 30 €, Ende 22.12. 23:59 unverändert.
