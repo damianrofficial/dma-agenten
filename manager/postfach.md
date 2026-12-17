@@ -63,7 +63,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 
 - [erledigt 15.12.2026 22:57, Deploy aus der Sitzung gestartet, von Damian freigegeben] Deploy für "Minis Dance raus" starten: GitHub, Repo dma-website, Actions, "Deploy", "Run workflow", Branch main, Ziel "beides". Erst mit Haken Probelauf, Log lesen, dann ohne Haken. main steht seit 15.12.2026 22:54 auf 77c6d6a (Prüfung grün). Die Sitzung darf den Deploy nicht selbst auslösen.
 
-- [offen, DRINGEND, seit 16.12. 19:50] Buchungsassistent auf probestunde.dma.dance kaputt: Die GitHub-Secrets SB_PUBLIC_KEY (live 63 statt 64 Zeichen, SimplyBook antwortet "Wrong API key") und META_PIXEL_ID (live 53068528208679 statt 553068528208679) sind je um ein Zeichen zu kurz. Seit dem ersten Deploy über GitHub (15.12. 22:26) gehen sie in jeden Build. Schnellste Hilfe: am Rechner in dma-buchung "npm run deploy" (nimmt die richtige .env.local). Dauerhaft: beide Secrets in GitHub (Umgebung production) neu und vollständig einfügen, danach Deploy Ziel buchung. MAKE_WEBHOOK_URL bitte mitprüfen.
+- [erledigt 17.12. 08:30, Damian: "Deploy erledigt"] Buchungsassistent auf probestunde.dma.dance kaputt: Die GitHub-Secrets SB_PUBLIC_KEY (live 63 statt 64 Zeichen, SimplyBook antwortet "Wrong API key") und META_PIXEL_ID (live 53068528208679 statt 553068528208679) sind je um ein Zeichen zu kurz. Seit dem ersten Deploy über GitHub (15.12. 22:26) gehen sie in jeden Build. Schnellste Hilfe: am Rechner in dma-buchung "npm run deploy" (nimmt die richtige .env.local). Dauerhaft: beide Secrets in GitHub (Umgebung production) neu und vollständig einfügen, danach Deploy Ziel buchung. MAKE_WEBHOOK_URL bitte mitprüfen.
 
 ## Entscheidungen von Damian
 
@@ -399,5 +399,9 @@ Bearbeitet vom Manager: ja (16.12.)
 ### 2026-12-17 07:55 | Manager | Stichproben | Status: WARNUNG
 Zahlen: Buchungsassistent probestunde weiter kaputt: live weiter Pixel-ID 53068528208679 und SimplyBook-Schlüssel mit 63 Zeichen, SimplyBook antwortet "Wrong API key". Neu angelegte Buchungen 16.12.: 0, 17.12. bis 07:50: 0 (14.12.: 11, 15.12.: 9). Kein Deploy seit 16.12. 15:45. Termine heute Augsburg 4, Landsberg 2, morgen Augsburg 0, Landsberg 1. Schließzeit 0. Metricool 0 geplant bis 27.12. Meta gestern 36,94 € (Budget 30 €, Tag der Umstellung), 107 Link-Klicks, 94 Seitenaufrufe, 0 Käufe zugeschrieben. Heute bis 07:50 5,38 €.
 Bericht: Damian erneut per Push informiert. Vorschlag für danach: Deploy-Workflow prüft Länge und Form der Secrets vor dem Build (SB_PUBLIC_KEY 64 Zeichen hex, META_PIXEL_ID 15 Ziffern), damit ein Kopierfehler den Deploy stoppt statt die Buchung.
+Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 09:46 | Manager | Buchungsassistent wieder live | Status: OK
+Bericht: Nach Damians Deploy (GitHub-Lauf auf 8e2e406, 17.12. 08:30 erfolgreich, ein Lauf davor um 08:16 fehlgeschlagen) live geprüft: Pixel-ID 553068528208679 richtig, SimplyBook-Schlüssel 64 Zeichen, Anmeldung bei SimplyBook ok (nur Token geholt, nichts gelesen), Minis weiter 0 Treffer. Ausfall vom 15.12. 22:26 bis 17.12. rund 08:30, rund 34 Stunden ohne Online-Buchung und ohne Tracking auf probestunde. Offen: Absicherung im Deploy-Workflow (Länge und Form der Secrets prüfen), nach Damians Wort.
 Bearbeitet vom Manager: ja (17.12.)
 
