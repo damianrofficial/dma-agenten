@@ -405,3 +405,7 @@ Bearbeitet vom Manager: ja (17.12.)
 Bericht: Nach Damians Deploy (GitHub-Lauf auf 8e2e406, 17.12. 08:30 erfolgreich, ein Lauf davor um 08:16 fehlgeschlagen) live geprüft: Pixel-ID 553068528208679 richtig, SimplyBook-Schlüssel 64 Zeichen, Anmeldung bei SimplyBook ok (nur Token geholt, nichts gelesen), Minis weiter 0 Treffer. Ausfall vom 15.12. 22:26 bis 17.12. rund 08:30, rund 34 Stunden ohne Online-Buchung und ohne Tracking auf probestunde. Offen: Absicherung im Deploy-Workflow (Länge und Form der Secrets prüfen), nach Damians Wort.
 Bearbeitet vom Manager: ja (17.12.)
 
+
+### 2026-12-17 10:00 | Manager | Absicherung Deploy (Damian: "Absicherung bauen") | Status: OK
+Bericht: Nicht neu gebaut, weil schon vorhanden: In dma-website main steckt seit PR #20 (Commit 20c8a74, 17.12. 08:09, aus Damians eigener Sitzung) eine Prüfung vor dem Build: Leerzeichen und Zeilenenden werden entfernt, SB_PUBLIC_KEY muss 64 Zeichen 0-9a-f sein, META_PIXEL_ID 15 oder 16 Ziffern, und SimplyBook muss den Schlüssel bei der Anmeldung annehmen. Sonst bricht der Deploy ab, ohne etwas hochzuladen. Der fehlgeschlagene Lauf 08:16 war vermutlich genau diese Prüfung. Gelesen und für passend befunden. Lücke: MAKE_WEBHOOK_URL wird im Workflow nicht verwendet, also auch nicht geprüft.
+Bearbeitet vom Manager: ja (17.12.)
