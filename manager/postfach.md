@@ -409,3 +409,7 @@ Bearbeitet vom Manager: ja (17.12.)
 ### 2026-12-17 10:00 | Manager | Absicherung Deploy (Damian: "Absicherung bauen") | Status: OK
 Bericht: Nicht neu gebaut, weil schon vorhanden: In dma-website main steckt seit PR #20 (Commit 20c8a74, 17.12. 08:09, aus Damians eigener Sitzung) eine Prüfung vor dem Build: Leerzeichen und Zeilenenden werden entfernt, SB_PUBLIC_KEY muss 64 Zeichen 0-9a-f sein, META_PIXEL_ID 15 oder 16 Ziffern, und SimplyBook muss den Schlüssel bei der Anmeldung annehmen. Sonst bricht der Deploy ab, ohne etwas hochzuladen. Der fehlgeschlagene Lauf 08:16 war vermutlich genau diese Prüfung. Gelesen und für passend befunden. Lücke: MAKE_WEBHOOK_URL wird im Workflow nicht verwendet, also auch nicht geprüft.
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-17 19:50 | Manager | Abendbericht | Status: OK
+Bericht: Gutschein-Kampagne heute bis 19:45: 16,76 € von 30 €, 3.900 Impressionen, Reichweite 3.342, 53 Klicks (0,32 € je Klick, Klickrate 1,74 %), 48 Seitenaufrufe, kein zugeschriebener Kauf. Gestern ganzer Tag 36,97 €, 108 Klicks zu 0,34 €, 94 Seitenaufrufe. Seit Start 09.12.: 354,02 €, 1.004 Klicks, 905 Seitenaufrufe, 1 Verkauf 399 € (13.12., keiner Anzeige zugeordnet). Pixel nur Browser: 0 Kauf, 0 Warenkorb, 7 Kassenbeginne, 3 Lead. Buchung probestunde wieder in Betrieb: 10 neue Buchungen heute angelegt (morgens 0).
+Bearbeitet vom Manager: ja (17.12.)
