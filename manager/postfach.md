@@ -396,3 +396,8 @@ Zahlen: Gutschein-Kampagne heute bis 19:45: 25,57 € (Budget seit 10:51 30 €)
 Bericht: Befund probestunde.dma.dance: Im ausgelieferten Code steht die Pixel-ID 53068528208679 (richtig 553068528208679) und ein SimplyBook-Schlüssel mit 63 statt 64 Zeichen, SimplyBook lehnt ihn ab ("Wrong API key", nur Anmeldung getestet, nichts gelesen). Der Deploy-Workflow schreibt die Secrets unverändert, die Werte in GitHub sind also je um ein Zeichen zu kurz. Pixel heute (nur Browser): ViewContent 2 statt rund 60, Lead 0, Kassenbeginn 0. Folge: seit 15.12. 22:26 vermutlich keine Online-Buchung über den Assistenten und kein Tracking auf probestunde. Damian per Push informiert.
 Bearbeitet vom Manager: ja (16.12.)
 
+### 2026-12-17 07:55 | Manager | Stichproben | Status: WARNUNG
+Zahlen: Buchungsassistent probestunde weiter kaputt: live weiter Pixel-ID 53068528208679 und SimplyBook-Schlüssel mit 63 Zeichen, SimplyBook antwortet "Wrong API key". Neu angelegte Buchungen 16.12.: 0, 17.12. bis 07:50: 0 (14.12.: 11, 15.12.: 9). Kein Deploy seit 16.12. 15:45. Termine heute Augsburg 4, Landsberg 2, morgen Augsburg 0, Landsberg 1. Schließzeit 0. Metricool 0 geplant bis 27.12. Meta gestern 36,94 € (Budget 30 €, Tag der Umstellung), 107 Link-Klicks, 94 Seitenaufrufe, 0 Käufe zugeschrieben. Heute bis 07:50 5,38 €.
+Bericht: Damian erneut per Push informiert. Vorschlag für danach: Deploy-Workflow prüft Länge und Form der Secrets vor dem Build (SB_PUBLIC_KEY 64 Zeichen hex, META_PIXEL_ID 15 Ziffern), damit ein Kopierfehler den Deploy stoppt statt die Buchung.
+Bearbeitet vom Manager: ja (17.12.)
+
