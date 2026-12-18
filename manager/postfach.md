@@ -413,3 +413,7 @@ Bearbeitet vom Manager: ja (17.12.)
 ### 2026-12-17 19:50 | Manager | Abendbericht | Status: OK
 Bericht: Gutschein-Kampagne heute bis 19:45: 16,76 € von 30 €, 3.900 Impressionen, Reichweite 3.342, 53 Klicks (0,32 € je Klick, Klickrate 1,74 %), 48 Seitenaufrufe, kein zugeschriebener Kauf. Gestern ganzer Tag 36,97 €, 108 Klicks zu 0,34 €, 94 Seitenaufrufe. Seit Start 09.12.: 354,02 €, 1.004 Klicks, 905 Seitenaufrufe, 1 Verkauf 399 € (13.12., keiner Anzeige zugeordnet). Pixel nur Browser: 0 Kauf, 0 Warenkorb, 7 Kassenbeginne, 3 Lead. Buchung probestunde wieder in Betrieb: 10 neue Buchungen heute angelegt (morgens 0).
 Bearbeitet vom Manager: ja (17.12.)
+
+### 2026-12-18 07:55 | Manager | Tageslauf Fr | Status: OK
+Bericht: Stichproben. SimplyBook Probestunden heute Augsburg 1, Landsberg 1, morgen 0 und 0, Schließzeit 24.12. bis 10.01. weiter 0. Gestern 10 neue Buchungen angelegt, Buchung auf probestunde läuft wieder. Meta gestern 28,35 € bei 30 € Budget (im Rahmen), 6.639 Impressionen, 93 Klicks zu 0,30 €, 84 Seitenaufrufe, kein zugeschriebener Kauf. Metricool 0 geplante Beiträge bis 28.12. Kein Unteragent aufgerufen (Freitag, kein Kanal für EINGANG). Frage Minis in SimplyBook läuft bis 18.12. 12:00.
+Bearbeitet vom Manager: ja (18.12.)
