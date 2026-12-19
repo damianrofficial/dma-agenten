@@ -21,3 +21,13 @@ Angelegt 08.12.2026. Ein Eintrag je Lauf, neueste unten.
 - Beste Zeiten jetzt je Wochentag verschieden (Instagram 19 bis 21 Uhr, Facebook 10 Uhr), ins Playbook.
 - Gebaut: 3 Grafiken (1 Feed, 2 Stories) in freigaben/2026-12-14-social-kw51/, mit Playwright gerendert, jede angesehen. Nichts in Metricool angelegt, auch kein Entwurf (Auftrag Manager).
 - Offen: wer postet, Materialordner, Einverständnis Kids, Story-Veröffentlichung und Link-Sticker über Metricool ungeprüft.
+
+### 2026-12-19 12:05 | Social-Agent | AENDERUNG | Status: OK
+
+- Auftrag: B2 und B3 als Instagram-Stories fest einplanen, Damians Freigabe 19.12. (Antwort "A"). Nichts sonst.
+- Gelesen: CLAUDE.md, playbooks/social.md, Log. getBrandSettings: Marke 8674590 "DMA Augsburg", Instagram dmadancestudios, Facebook 262952680387443, TikTok weiter "siprego" (nicht angefasst). Marken 7383922 und 7408163 nicht angefasst.
+- Vorher geplant 19.12. bis 31.12.: 0.
+- Bild-Weg: Metricool-Connector hat kein Upload-Werkzeug. Raw-URLs aus dem öffentlichen Repo damianrofficial/dma-agenten (main) genutzt, beide ohne Proxy mit 200 erreichbar, Dateien identisch mit lokal. Metricool hat sie auf static.metricool.com kopiert.
+- Angelegt: B2 Story Mo 21.12. 20:00, ID 475733386. B3 Story Mi 23.12. 19:00, ID 475733470. Beide nur Instagram, Typ STORY, ohne Text, mit Alt-Text, autoPublish true, draft false.
+- Zurückgelesen (getScheduledPosts 19.12. bis 31.12.): genau diese 2 Beiträge, Datum, Uhrzeit, Netzwerk instagram, Typ STORY, je 1 Bild, Status PENDING.
+- Story-Selbstveröffentlichung: von Metricool ohne Fehler angenommen, endgültig erst nach 21.12. 20:00 bestätigt. Ins Playbook.

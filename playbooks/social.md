@@ -10,6 +10,9 @@ Angelegt 08.12.2026. Der Social-Agent ergänzt, der Manager trägt Damians Entsc
 
 - Metricool-Marke "DMA Augsburg", Brand-ID **8674590**, Zeitzone Europe/Berlin, verbunden seit 08.12.2026.
 - Instagram: dmadancestudios (Creator-Konto, damit Trend-Sounds gehen, laut Videoguidelines). Ob Metricool bei diesem Kontotyp Reels und Stories selbst veröffentlicht oder nur erinnert: beim ersten Entwurf prüfen und hier eintragen.
+- Story-Veröffentlichung über Metricool (geprüft 19.12.2026): getBrandSettings nennt keinen Kontotyp und keine Story-Fähigkeit, nur "instagramData: dmadancestudios". Metricool hat zwei Instagram-Stories (Bild, ohne Text) mit autoPublish true angenommen, ohne Fehler und ohne Umstellung auf Erinnerung: Rücklesen zeigt autoPublish true, instagramData.autoPublish true, Typ STORY, Status PENDING. Endgültig bestätigt ist die Selbstveröffentlichung erst, wenn die Story vom 21.12. 20:00 (ID 475733386) auf veröffentlicht steht. Danach hier "bestätigt" oder "gescheitert" eintragen. Reels ungeprüft.
+- Bilder an Metricool: Es gibt kein Upload-Werkzeug im Metricool-Connector. Weg: Raw-URL aus dem öffentlichen GitHub-Repo damianrofficial/dma-agenten (Branch main, Datei muss gepusht sein), z. B. https://raw.githubusercontent.com/damianrofficial/dma-agenten/main/freigaben/... Metricool kopiert das Bild beim Anlegen auf static.metricool.com. Keine fremden Hosting-Dienste.
+- Story-Felder: text leer lassen (Story hat keine Caption), mediaAltText setzen, instagramData {"type": "STORY", "isAiGenerated": false} für typografische Grafiken.
 - Facebook-Seite: 262952680387443.
 - **TikTok: gesperrt.** An der Marke hängt als TikTok-Konto "siprego" (Stand 08.12.2026). Das ist das Konto der Pizzeria. Nichts für TikTok planen, bis Damian das DMA-TikTok verbunden hat und es hier steht.
 - Ein Instagram-Konto für beide Standorte (Augsburg und Landsberg).
@@ -83,6 +86,10 @@ Die Kurve ist jetzt je Wochentag verschieden. Instagram Spitze: Mo 20, Di 20, Mi
   - B2 Story Gutschein Last Call (Abholung bis 23.12., PDF bis 31.12.), Mo 21.12. 20:00, `b2-gutschein-last-call-story-1080x1920.png`
   - B3 Story Ab morgen Winterpause, Wiederstart Mo 11.01., Mi 23.12. 19:00, `b3-ab-morgen-pause-story-1080x1920.png`
   - Bildquellen: nur Typografie, DMA-Logo und Vorderseite des Druck-Gutscheins von dma.dance (Grafik, keine Personen). Keine Tanzbilder von dma.dance (KI-Frage offen).
+- 19.12.2026, fest eingeplant in Metricool Marke 8674590 auf Damians Freigabe (19.12., Antwort "A" auf: "Sollen die beiden fertigen Stories gepostet werden: Gutschein Last Call am Mo 21.12. und Ab morgen Winterpause am Mi 23.12.?"). Nur Instagram, nur Story, kein Facebook, kein TikTok, kein B1:
+  - B2 Story Gutschein Last Call, Mo 21.12.2026 20:00 Europe/Berlin, ID 475733386, uuid -1854632821779315775, autoPublish true, draft false, Status PENDING.
+  - B3 Story Ab morgen Winterpause, Mi 23.12.2026 19:00 Europe/Berlin, ID 475733470, uuid -6462293357664844812, autoPublish true, draft false, Status PENDING.
+  - B1 Feed-Post Winterpause: nicht angelegt.
 
 ## Notizen von Damian
 

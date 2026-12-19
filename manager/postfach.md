@@ -426,3 +426,7 @@ Bearbeitet vom Manager: ja (18.12.)
 ### 2026-12-19 07:55 | Manager | Tageslauf Sa | Status: OK
 Bericht: Stichproben. SimplyBook Probestunden heute Augsburg 0, Landsberg 0, morgen Augsburg 5, Landsberg 0, Schließzeit 24.12. bis 10.01. weiter 0. Meta gestern 27,21 € bei 30 € Budget (im Rahmen), 6.237 Impressionen, 64 Klicks zu 0,43 €, 58 Seitenaufrufe, kein zugeschriebener Kauf. Seit Start rund 393 €. Metricool 0 geplante Beiträge bis 29.12. Story B2 (Gutschein Last Call, 21.12.) braucht Damians Ja bis spätestens Sonntag. Kein Unteragent aufgerufen.
 Bearbeitet vom Manager: ja (19.12.)
+
+### 2026-12-19 12:05 | Social-Agent | AENDERUNG Stories B2 und B3 | Status: OK
+Bericht: B2 "Gutschein Last Call" Mo 21.12. 20:00 (Metricool-ID 475733386) und B3 "Ab morgen Winterpause" Mi 23.12. 19:00 (ID 475733470) in Marke 8674590 eingeplant, nur Instagram, Typ Story, autoPublish true, Status PENDING. Bilder über Raw-URL aus dem Repo, von Metricool auf static.metricool.com kopiert. Ob Metricool bei diesem Konto Stories selbst veröffentlicht, ist erst nach 21.12. 20:00 sicher. Vom Manager mit getScheduledPosts zurückgelesen (12:10): beide Beiträge, Zeiten, Typ und Bild stimmen. Prüfen im Lauf Di 22.12.: Steht ID 475733386 auf veröffentlicht? Wenn nicht: Damian bitten, B3 am 23.12. 19:00 von Hand zu posten.
+Bearbeitet vom Manager: ja (19.12.)
