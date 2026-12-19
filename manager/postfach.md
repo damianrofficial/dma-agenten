@@ -66,6 +66,7 @@ Startliste aus der Einrichtung am 08.12.2026 (Reihenfolge = Reihenfolge des Stel
 - [erledigt 17.12. 08:30, Damian: "Deploy erledigt"] Buchungsassistent auf probestunde.dma.dance kaputt: Die GitHub-Secrets SB_PUBLIC_KEY (live 63 statt 64 Zeichen, SimplyBook antwortet "Wrong API key") und META_PIXEL_ID (live 53068528208679 statt 553068528208679) sind je um ein Zeichen zu kurz. Seit dem ersten Deploy über GitHub (15.12. 22:26) gehen sie in jeden Build. Schnellste Hilfe: am Rechner in dma-buchung "npm run deploy" (nimmt die richtige .env.local). Dauerhaft: beide Secrets in GitHub (Umgebung production) neu und vollständig einfügen, danach Deploy Ziel buchung. MAKE_WEBHOOK_URL bitte mitprüfen.
 
 ## Entscheidungen von Damian
+- 19.12.2026 | A = Stories B2 "Gutschein Last Call" (Mo 21.12. 20:00) und B3 "Ab morgen Winterpause" (Mi 23.12. 19:00) posten. Social-Agent plant sie in Metricool (Marke 8674590, nur Instagram Story). Quelle: Frage vom 19.12. 07:55
 
 - 08.12.2026 | "ich kommuniziere ausschließlich mit ihm" | Der Manager ist die einzige Stimme gegenüber Damian.
 - 08.12.2026 | Auftrag Einrichtung | Agenten: Manager, kursplan, social, ads, newsletter, kommunikation, web. Leitungen sollen über einen eigenen Kanal außerhalb von Claude informiert werden und selbst Arbeiten in Auftrag geben können, möglichst kostenlos.
