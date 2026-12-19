@@ -421,3 +421,7 @@ Bearbeitet vom Manager: ja (18.12.)
 ### 2026-12-18 19:50 | Manager | Abendbericht | Status: OK
 Bericht: Gutschein-Kampagne heute bis 19:45: 15,81 € von 30 €, 3.560 Impressionen, Reichweite 3.127, 33 Klicks (0,48 € je Klick, Klickrate 1,43 %), 30 Seitenaufrufe, kein zugeschriebener Kauf. Gestern ganzer Tag 28,35 €, 93 Klicks zu 0,30 €, 84 Seitenaufrufe. Seit Start 09.12.: 381,48 €, 1.077 Klicks, 971 Seitenaufrufe, 1 Verkauf 399 € (13.12., keiner Anzeige zugeordnet). Pixel nur Browser seit 00:00: 0 Kauf, 0 Warenkorb, 7 Kassenbeginne (alle Besucher), 1 Lead. SimplyBook: 2 neue Buchungen heute angelegt. Frage Minis in SimplyBook um 12:00 ohne Antwort abgelaufen, vorsichtige Variante gilt.
 Bearbeitet vom Manager: ja (18.12.)
+
+### 2026-12-19 07:55 | Manager | Tageslauf Sa | Status: OK
+Bericht: Stichproben. SimplyBook Probestunden heute Augsburg 0, Landsberg 0, morgen Augsburg 5, Landsberg 0, Schließzeit 24.12. bis 10.01. weiter 0. Meta gestern 27,21 € bei 30 € Budget (im Rahmen), 6.237 Impressionen, 64 Klicks zu 0,43 €, 58 Seitenaufrufe, kein zugeschriebener Kauf. Seit Start rund 393 €. Metricool 0 geplante Beiträge bis 29.12. Story B2 (Gutschein Last Call, 21.12.) braucht Damians Ja bis spätestens Sonntag. Kein Unteragent aufgerufen.
+Bearbeitet vom Manager: ja (19.12.)
